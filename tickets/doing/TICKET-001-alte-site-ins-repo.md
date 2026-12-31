@@ -41,6 +41,11 @@ Design und Inhalte der Migration.
 - **Vollständigkeits-Check:** `diff -qr` zwischen Quelle und Kopie ohne
   Unterschiede. Beide Stände umfassen 351 Dateien und 197.736.621 Bytes in
   14 Verzeichnissen inklusive Wurzel; keine Symlinks.
+- **Git-Besonderheit:** `alt-site/pdf/Thumbs.db` wird durch die Regel
+  `Thumbs.db` in `.gitignore` erfasst. Weil die Altsite vollständig und 1:1
+  versioniert werden soll, wird diese eine Bestandsdatei ausnahmsweise mit
+  `git add -f` ausdrücklich getrackt; die allgemeine Ignore-Regel bleibt
+  unverändert.
 - **Dateien je Extension** (case-insensitiv): 98 JPG, 60 ICS, 53 WEBP,
   52 PNG, 33 PHP, 28 JPEG, 9 PDF, 9 SVG, 2 HTACCESS, 2 ODT, 1 CSS,
   1 DB, 1 ICO, 1 JS, 1 WEBMANIFEST; Summe 351. `.htaccess` und
