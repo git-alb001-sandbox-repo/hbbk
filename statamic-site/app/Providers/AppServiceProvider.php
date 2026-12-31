@@ -6,6 +6,7 @@ use App\Modifiers\GroupEventsByMonth;
 use App\Scopes\PastEvents;
 use App\Scopes\UpcomingEvents;
 use Illuminate\Support\Carbon;
+use Illuminate\Support\Facades\View;
 use Illuminate\Support\ServiceProvider;
 
 class AppServiceProvider extends ServiceProvider
@@ -24,6 +25,7 @@ class AppServiceProvider extends ServiceProvider
     public function boot(): void
     {
         Carbon::setLocale(config('app.locale'));
+        View::share('turnstile_site_key', config('services.turnstile.site_key'));
 
         UpcomingEvents::register();
         PastEvents::register();

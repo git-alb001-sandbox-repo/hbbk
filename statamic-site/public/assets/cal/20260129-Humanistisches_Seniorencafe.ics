@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gbs-bodensee.de//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:622b3979-e179-4c5c-b391-5394b3e64ed3@ics-generator
+DTSTAMP:20260125T201324Z
+DTSTART;TZID=Europe/Berlin:20260129T140000
+DTEND;TZID=Europe/Berlin:20260129T160000
+URL:https://hbbk-bodensee.org/events
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Humanistisches Seniorencafé
+TRIGGER:-PT1H
+END:VALARM
+SUMMARY:Humanistisches Seniorencafé
+DESCRIPTION:Wir laden Sie herzlich zu unserem humanistischen Seniorencafé 
+ im hbbk in Konstanz ein. Jeden letzten Donnerstag im Monat (außer August)
+  erwartet Sie neben leckerem Kaffee und Kuchen eine nette Runde aufgeschlo
+ ssener Menschen. Im geselligen Beisammensein haben Sie dann bei gemütlich
+ er Hintergrundmusik die Möglichkeit\, sich untereinander auszutauschen. W
+ enn Sie nicht in Gesprächslaune sind\, lädt Sie vielleicht unsere kleine
+ \, aber charmante Bibliothek zum Stöbern ein. Zusätzlich bieten wir ein 
+ facettenreiches Rahmenprogramm an\, sodass Sie sich bei jedem humanistisch
+ en Seniorencafé an einem wechselnden Angebot erfreuen können. So können
+  beispielsweise interessante Kurzvorträge (ca. 15 Minuten) zu unterschied
+ lichen Themen (z. B. Resilienz im Alter\, Sinnstiftung\, Ideologiekritik u
+ nd Sterbehilfe) oder Erzählcafés auf Sie warten. Neben Senioren sind auc
+ h jüngere Altersgruppen herzlich eingeladen. Die Veranstaltung ist für S
+ ie kostenfrei. Unsere ehrenamtlichen Mitarbeiter freuen sich sehr über Sp
+ enden zur Kostendeckung der Veranstaltung. Wenn möglich\, bitten wir um V
+ oranmeldung.
+LOCATION:Humanistisches Bildungs- und Begegnungszentrum Konstanz (hbbk)\nZ
+ ähringerplatz 32\, 78464 Konstanz\, Deutschland
+END:VEVENT
+END:VCALENDAR

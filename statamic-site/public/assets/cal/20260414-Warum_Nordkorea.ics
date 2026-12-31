@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gbs-bodensee.de//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:64ccbec1-c927-477b-bbc1-a92c6183e4da@ics-generator
+DTSTAMP:20260125T201324Z
+DTSTART;TZID=Europe/Berlin:20260414T190000
+DTEND;TZID=Europe/Berlin:20260414T210000
+URL:https://hbbk-bodensee.org/events
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Warum Nordkorea in der Ukraine kämpft (Nicolai Sprekels)
+TRIGGER:-PT1H
+END:VALARM
+SUMMARY:Warum Nordkorea in der Ukraine kämpft (Nicolai Sprekels)
+DESCRIPTION:Vortrag: Analyse von Nordkoreas Rolle im russisch-ukrainischen 
+ Krieg – geopolitische Motive\, militärische Unterstützung\, wirtschaft
+ liche Beziehungen und langfristige strategische Ziele. Einschätzung und D
+ iskussion\; Eintritt: 8 € (5 € ermäßigt\; frei für Premium-Mitglied
+ er).
+LOCATION:Humanistisches Bildungs- und Begegnungszentrum Konstanz (hbbk)\nZ
+ ähringerplatz 32\, 78464 Konstanz\, Deutschland
+END:VEVENT
+END:VCALENDAR

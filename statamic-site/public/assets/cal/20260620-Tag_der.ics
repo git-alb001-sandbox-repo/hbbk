@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gbs-bodensee.de//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d1ddd009-5a55-4d50-acca-9deeabb1c7e9@ics-generator
+DTSTAMP:20260125T201324Z
+DTSTART;TZID=Europe/Berlin:20260620T140000
+DTEND;TZID=Europe/Berlin:20260620T180000
+URL:https://hbbk-bodensee.org/events
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tag der Offenen Gesellschaft
+TRIGGER:-PT1H
+END:VALARM
+SUMMARY:Tag der Offenen Gesellschaft
+DESCRIPTION:Tag der Offenen Gesellschaft: Die GBS Bodensee lädt zum Progra
+ mm mit Vortrag um 14:30\, Kaffee & Kuchen und Kinderprogramm\; offen für 
+ alle.
+LOCATION:Humanistisches Bildungs- und Begegnungszentrum Konstanz (hbbk)\nZ
+ ähringerplatz 32\, 78464 Konstanz\, Deutschland
+END:VEVENT
+END:VCALENDAR

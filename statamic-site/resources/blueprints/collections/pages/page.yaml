@@ -5,6 +5,9 @@ fields:
     field:
       type: markdown
       display: Inhalt
+      automatic_line_breaks: false
+      escape_markup: false
+      antlers: true
   -
     handle: template
     field:

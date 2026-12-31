@@ -1,1 +1,1 @@
-// HBBK-Interaktionen werden mit dem Design in TICKET-003 migriert.
+// Die HBBK-Interaktionen liegen unter public/js/nav.js.

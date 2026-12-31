@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gbs-bodensee.de//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7d34005b-f959-4035-9bc6-0c2277350c7e@ics-generator
+DTSTAMP:20260125T201324Z
+DTSTART;TZID=Europe/Berlin:20260428T190000
+DTEND;TZID=Europe/Berlin:20260428T210000
+URL:https://hbbk-bodensee.org/events
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kritischer Rationalismus (Michael Roser)
+TRIGGER:-PT1H
+END:VALARM
+SUMMARY:Kritischer Rationalismus (Michael Roser)
+DESCRIPTION:Vortrag: 'Durch Irrtum zum Erfolg - was eine gute Theorie ausma
+ cht' – Einführung in den Kritischen Rationalismus\, Theorieentwicklung 
+ durch Falsifikation und Anwendung auf Alltagsfragen. Eintritt: 8 € (5 
+ € ermäßigt).
+LOCATION:Humanistisches Bildungs- und Begegnungszentrum Konstanz (hbbk)\nZ
+ ähringerplatz 32\, 78464 Konstanz\, Deutschland
+END:VEVENT
+END:VCALENDAR

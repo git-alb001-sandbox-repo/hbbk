@@ -12,10 +12,18 @@ fields:
       format: Y-m-d H:i
       timezone: Europe/Berlin
   -
+    handle: meta_title
+    field:
+      type: text
+      display: Browsertitel
+  -
     handle: content
     field:
       type: markdown
       display: Inhalt
+      automatic_line_breaks: false
+      escape_markup: false
+      antlers: true
   -
     handle: ics
     field:

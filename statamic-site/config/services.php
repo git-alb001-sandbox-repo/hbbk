@@ -28,6 +28,18 @@ return [
         'region' => env('AWS_DEFAULT_REGION', 'us-east-1'),
     ],
 
+    'turnstile' => [
+        'site_key' => env('TURNSTILE_SITE_KEY'),
+        'secret' => env('TURNSTILE_SECRET'),
+        'verify_url' => 'https://challenges.cloudflare.com/turnstile/v0/siteverify',
+    ],
+
+    'hbbk' => [
+        'mail_to' => env('HBBK_MAIL_TO', 'info@hbbk-bodensee.org'),
+        'contact_from' => env('HBBK_CONTACT_FROM', 'info@hbbk-bodensee.org'),
+        'membership_from' => env('HBBK_MEMBERSHIP_FROM', 'no-reply@hbbk-bodensee.org'),
+    ],
+
     'slack' => [
         'notifications' => [
             'bot_user_oauth_token' => env('SLACK_BOT_USER_OAUTH_TOKEN'),

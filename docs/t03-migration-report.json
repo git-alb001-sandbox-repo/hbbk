@@ -1,0 +1,986 @@
+{
+    "source": "alt-site",
+    "pages": {
+        "begegnung": {
+            "title": "hbbk - Begegnung",
+            "template": "begegnung.md",
+            "bytes": 3259
+        },
+        "beratung": {
+            "title": "hbbk - Beratung",
+            "template": "beratung.md",
+            "bytes": 6331
+        },
+        "bibliothek": {
+            "title": "hbbk - Bibliothek",
+            "template": "bibliothek.md",
+            "bytes": 3618
+        },
+        "bildung": {
+            "title": "hbbk - Bildung",
+            "template": "bildung.md",
+            "bytes": 7025
+        },
+        "esoterik": {
+            "title": "hbbk - Esoterik",
+            "template": "esoterik.md",
+            "bytes": 2255
+        },
+        "ethik": {
+            "title": "hbbk - Ethik und Moral",
+            "template": "ethik.md",
+            "bytes": 2330
+        },
+        "events": {
+            "title": "hbbk - Events und Veranstaltungen",
+            "template": "events.md",
+            "bytes": 3600
+        },
+        "events-archiv": {
+            "title": "hbbk - Ältere Events",
+            "template": "events-archiv.md",
+            "bytes": 1168
+        },
+        "events-buchen": {
+            "title": "hbbk - Events buchen",
+            "template": "events-buchen.md",
+            "bytes": 24261
+        },
+        "extremismus": {
+            "title": "hbbk - Religiöser Extremismus",
+            "template": "extremismus.md",
+            "bytes": 2164
+        },
+        "index": {
+            "title": "hbbk - Humanistisches Bildungs- und Begegnungszentrum Konstanz",
+            "template": "index.md",
+            "bytes": 27936
+        },
+        "kritisches-denken": {
+            "title": "hbbk - Kritisches Denken",
+            "template": "kritisches-denken.md",
+            "bytes": 1937
+        },
+        "lebenssinn": {
+            "title": "hbbk - Lebenssinn",
+            "template": "lebenssinn.md",
+            "bytes": 2241
+        },
+        "mitglied-werden": {
+            "title": "hbbk - Mitglied werden",
+            "template": "mitglied-werden.md",
+            "bytes": 10955
+        },
+        "okkultismus": {
+            "title": "hbbk - Okkultismus",
+            "template": "okkultismus.md",
+            "bytes": 2159
+        },
+        "pseudomedizin": {
+            "title": "hbbk - Pseudomedizin",
+            "template": "pseudomedizin.md",
+            "bytes": 2047
+        },
+        "pseudopaedagogik": {
+            "title": "hbbk - Pseudopädagogik",
+            "template": "pseudopaedagogik.md",
+            "bytes": 2628
+        },
+        "pseudowissenschaft": {
+            "title": "hbbk - Pseudowissenschaft",
+            "template": "pseudowissenschaft.md",
+            "bytes": 4574
+        },
+        "religion": {
+            "title": "hbbk - Religion",
+            "template": "religion.md",
+            "bytes": 2934
+        },
+        "sekten": {
+            "title": "hbbk - Sekten",
+            "template": "sekten.md",
+            "bytes": 2521
+        },
+        "spiritualitaet": {
+            "title": "hbbk - Spiritualität",
+            "template": "spiritualitaet.md",
+            "bytes": 2063
+        },
+        "stellen": {
+            "title": "hbbk - Humanistisches Bildungs- und Begegnungszentrum Konstanz",
+            "template": "stellen.md",
+            "bytes": 1759
+        },
+        "team": {
+            "title": "hbbk - Team",
+            "template": "team.md",
+            "bytes": 15612
+        },
+        "themen": {
+            "title": "hbbk - Humanistisches Bildungs- und Begegnungszentrum Konstanz",
+            "template": "themen.md",
+            "bytes": 16075
+        },
+        "touren": {
+            "title": "hbbk - Humanistisches Bildungs- und Begegnungszentrum Konstanz",
+            "template": "touren.md",
+            "bytes": 15622
+        },
+        "verschwoerungsideologie": {
+            "title": "hbbk - Verschwörungs-Ideologie",
+            "template": "verschwoerungsideologie.md",
+            "bytes": 2402
+        },
+        "werte": {
+            "title": "hbbk - Werte",
+            "template": "werte.md",
+            "bytes": 2029
+        }
+    },
+    "events": {
+        "future": 12,
+        "past": 72,
+        "total": 84,
+        "entries": [
+            {
+                "source": "future",
+                "anchor": "diskussion-2027-01-07",
+                "slug": "diskussion-2027-01-07",
+                "title": "Diskussionsnachmittag",
+                "date": "2027-01-07 17:00:00",
+                "ics": null,
+                "file": "2027-01-07-1700.diskussion-2027-01-07.md"
+            },
+            {
+                "source": "future",
+                "anchor": "vortrag-2027-01-26",
+                "slug": "vortrag-2027-01-26",
+                "title": "Die Entwicklungspsychologie des Basiswissens",
+                "date": "2027-01-26 19:00:00",
+                "ics": "cal/20270126-AlexanderWolber.ics",
+                "file": "2027-01-26-1900.vortrag-2027-01-26.md"
+            },
+            {
+                "source": "future",
+                "anchor": "diskussion-2027-02-04",
+                "slug": "diskussion-2027-02-04",
+                "title": "Diskussionsnachmittag",
+                "date": "2027-02-04 17:00:00",
+                "ics": null,
+                "file": "2027-02-04-1700.diskussion-2027-02-04.md"
+            },
+            {
+                "source": "future",
+                "anchor": "vortrag-2027-02-23",
+                "slug": "vortrag-2027-02-23",
+                "title": "Die unterschätzte Gewalt",
+                "date": "2027-02-23 19:00:00",
+                "ics": "cal/20270223-AnkeHoeffler.ics",
+                "file": "2027-02-23-1900.vortrag-2027-02-23.md"
+            },
+            {
+                "source": "future",
+                "anchor": "diskussion-2027-03-04",
+                "slug": "diskussion-2027-03-04",
+                "title": "Diskussionsnachmittag",
+                "date": "2027-03-04 17:00:00",
+                "ics": null,
+                "file": "2027-03-04-1700.diskussion-2027-03-04.md"
+            },
+            {
+                "source": "future",
+                "anchor": "film-2027-03-16",
+                "slug": "film-2027-03-16",
+                "title": "Sterben ohne Gott",
+                "date": "2027-03-16 00:00:00",
+                "ics": null,
+                "file": "2027-03-16-0000.film-2027-03-16.md"
+            },
+            {
+                "source": "future",
+                "anchor": "vortrag-2027-03-18",
+                "slug": "vortrag-2027-03-18",
+                "title": "Israel und Palästina",
+                "date": "2027-03-18 19:00:00",
+                "ics": "cal/20270318-jouanna-hassoun.ics",
+                "file": "2027-03-18-1900.vortrag-2027-03-18.md"
+            },
+            {
+                "source": "future",
+                "anchor": "vortrag-2027-04-06",
+                "slug": "vortrag-2027-04-06",
+                "title": "SMILEY VON HINTEN",
+                "date": "2027-04-06 19:00:00",
+                "ics": "cal/20270406-Ottitsch.ics",
+                "file": "2027-04-06-1900.vortrag-2027-04-06.md"
+            },
+            {
+                "source": "future",
+                "anchor": "diskussion-2027-04-08",
+                "slug": "diskussion-2027-04-08",
+                "title": "Diskussionsnachmittag",
+                "date": "2027-04-08 17:00:00",
+                "ics": null,
+                "file": "2027-04-08-1700.diskussion-2027-04-08.md"
+            },
+            {
+                "source": "future",
+                "anchor": "vortrag-2027-04-13",
+                "slug": "vortrag-2027-04-13",
+                "title": "KI-Systeme und Kritisches Denken",
+                "date": "2027-04-13 19:00:00",
+                "ics": "cal/20270413-Blessing-Barth.ics",
+                "file": "2027-04-13-1900.vortrag-2027-04-13.md"
+            },
+            {
+                "source": "future",
+                "anchor": "vortrag-2027-05-11",
+                "slug": "vortrag-2027-05-11",
+                "title": "Was bleibt vom Exegeten?",
+                "date": "2027-05-11 19:00:00",
+                "ics": "cal/20270511-Korbinian-Much.ics",
+                "file": "2027-05-11-1900.vortrag-2027-05-11.md"
+            },
+            {
+                "source": "future",
+                "anchor": "vortrag-2027-06-01",
+                "slug": "vortrag-2027-06-01",
+                "title": "Der kultivierte Schimpanse.",
+                "date": "2027-06-01 19:00:00",
+                "ics": "cal/20270601-VolkerSommer.ics",
+                "file": "2027-06-01-1900.vortrag-2027-06-01.md"
+            },
+            {
+                "source": "past",
+                "anchor": "diskussion-2026-12-16",
+                "slug": "diskussion-2026-12-16",
+                "title": "Diskussionsnachmittag",
+                "date": "2026-12-16 16:00:00",
+                "ics": null,
+                "file": "2026-12-16-1600.diskussion-2026-12-16.md"
+            },
+            {
+                "source": "past",
+                "anchor": "Schrottwichtelparty-2026-12-15",
+                "slug": "schrottwichtelparty-2026-12-15",
+                "title": "Schrottwichtelparty",
+                "date": "2026-12-15 19:00:00",
+                "ics": null,
+                "file": "2026-12-15-1900.schrottwichtelparty-2026-12-15.md"
+            },
+            {
+                "source": "past",
+                "anchor": "infoveranstaltung-2026-12-10",
+                "slug": "infoveranstaltung-2026-12-10",
+                "title": "REACH: Die Sektenaussteiger",
+                "date": "2026-12-10 18:00:00",
+                "ics": null,
+                "file": "2026-12-10-1800.infoveranstaltung-2026-12-10.md"
+            },
+            {
+                "source": "past",
+                "anchor": "diskussion-2026-12-09",
+                "slug": "diskussion-2026-12-09",
+                "title": "Diskussionsnachmittag",
+                "date": "2026-12-09 16:00:00",
+                "ics": null,
+                "file": "2026-12-09-1600.diskussion-2026-12-09.md"
+            },
+            {
+                "source": "past",
+                "anchor": "diskussion-2026-12-02",
+                "slug": "diskussion-2026-12-02",
+                "title": "Diskussionsnachmittag",
+                "date": "2026-12-02 16:00:00",
+                "ics": null,
+                "file": "2026-12-02-1600.diskussion-2026-12-02.md"
+            },
+            {
+                "source": "past",
+                "anchor": "seniorencafe-2026-11-26",
+                "slug": "seniorencafe-2026-11-26",
+                "title": "Humanistisches Seniorencafé",
+                "date": "2026-11-26 14:00:00",
+                "ics": null,
+                "file": "2026-11-26-1400.seniorencafe-2026-11-26.md"
+            },
+            {
+                "source": "past",
+                "anchor": "diskussion-2026-11-25",
+                "slug": "diskussion-2026-11-25",
+                "title": "Diskussionsnachmittag",
+                "date": "2026-11-25 16:00:00",
+                "ics": null,
+                "file": "2026-11-25-1600.diskussion-2026-11-25.md"
+            },
+            {
+                "source": "past",
+                "anchor": "bilderbuchkino-2026-11-19",
+                "slug": "bilderbuchkino-2026-11-19",
+                "title": "Big Family",
+                "date": "2026-11-19 16:00:00",
+                "ics": null,
+                "file": "2026-11-19-1600.bilderbuchkino-2026-11-19.md"
+            },
+            {
+                "source": "past",
+                "anchor": "diskussion-2026-11-18",
+                "slug": "diskussion-2026-11-18",
+                "title": "Diskussionsnachmittag",
+                "date": "2026-11-18 16:00:00",
+                "ics": null,
+                "file": "2026-11-18-1600.diskussion-2026-11-18.md"
+            },
+            {
+                "source": "past",
+                "anchor": "vortrag-2026-11-13",
+                "slug": "vortrag-2026-11-13",
+                "title": "Free Charly",
+                "date": "2026-11-13 19:00:00",
+                "ics": null,
+                "file": "2026-11-13-1900.vortrag-2026-11-13.md"
+            },
+            {
+                "source": "past",
+                "anchor": "diskussion-2026-11-11",
+                "slug": "diskussion-2026-11-11",
+                "title": "Diskussionsnachmittag",
+                "date": "2026-11-11 16:00:00",
+                "ics": null,
+                "file": "2026-11-11-1600.diskussion-2026-11-11.md"
+            },
+            {
+                "source": "past",
+                "anchor": "diskussion-2026-11-04",
+                "slug": "diskussion-2026-11-04",
+                "title": "Diskussionsnachmittag",
+                "date": "2026-11-04 16:00:00",
+                "ics": null,
+                "file": "2026-11-04-1600.diskussion-2026-11-04.md"
+            },
+            {
+                "source": "past",
+                "anchor": "seniorencafe-2026-10-29",
+                "slug": "seniorencafe-2026-10-29",
+                "title": "Humanistisches Seniorencafé",
+                "date": "2026-10-29 14:00:00",
+                "ics": null,
+                "file": "2026-10-29-1400.seniorencafe-2026-10-29.md"
+            },
+            {
+                "source": "past",
+                "anchor": "diskussion-2026-10-28",
+                "slug": "diskussion-2026-10-28",
+                "title": "Diskussionsnachmittag",
+                "date": "2026-10-28 16:00:00",
+                "ics": null,
+                "file": "2026-10-28-1600.diskussion-2026-10-28.md"
+            },
+            {
+                "source": "past",
+                "anchor": "vortrag-2026-10-27",
+                "slug": "vortrag-2026-10-27",
+                "title": "Waldorf: Zwischen Pädagogik und Esoterik",
+                "date": "2026-10-27 19:00:00",
+                "ics": null,
+                "file": "2026-10-27-1900.vortrag-2026-10-27.md"
+            },
+            {
+                "source": "past",
+                "anchor": "externes-event-2026-10-23",
+                "slug": "externes-event-2026-10-23",
+                "title": "Vortrag \"Rechtspopulismus & Esoterik\" von Alexander Wolber",
+                "date": "2026-10-23 18:00:00",
+                "ics": null,
+                "file": "2026-10-23-1800.externes-event-2026-10-23.md"
+            },
+            {
+                "source": "past",
+                "anchor": "diskussion-2026-10-21",
+                "slug": "diskussion-2026-10-21",
+                "title": "Spielenachmittag",
+                "date": "2026-10-21 16:00:00",
+                "ics": null,
+                "file": "2026-10-21-1600.diskussion-2026-10-21.md"
+            },
+            {
+                "source": "past",
+                "anchor": "open-hbbk-2026-10-20",
+                "slug": "open-hbbk-2026-10-20",
+                "title": "Open hbbk / Quartalstreff der GBS Bodensee",
+                "date": "2026-10-20 19:00:00",
+                "ics": null,
+                "file": "2026-10-20-1900.open-hbbk-2026-10-20.md"
+            },
+            {
+                "source": "past",
+                "anchor": "diskussion-2026-10-14",
+                "slug": "diskussion-2026-10-14",
+                "title": "Diskussionsnachmittag",
+                "date": "2026-10-14 16:00:00",
+                "ics": null,
+                "file": "2026-10-14-1600.diskussion-2026-10-14.md"
+            },
+            {
+                "source": "past",
+                "anchor": "vortrag-2026-10-13",
+                "slug": "vortrag-2026-10-13",
+                "title": "Filterblasenkinder verstehen und unterstützen",
+                "date": "2026-10-13 19:00:00",
+                "ics": null,
+                "file": "2026-10-13-1900.vortrag-2026-10-13.md"
+            },
+            {
+                "source": "past",
+                "anchor": "vortrag-2026-10-06",
+                "slug": "vortrag-2026-10-06",
+                "title": "Es wird immer schlimmer, oder?",
+                "date": "2026-10-06 19:00:00",
+                "ics": null,
+                "file": "2026-10-06-1900.vortrag-2026-10-06.md"
+            },
+            {
+                "source": "past",
+                "anchor": "infoveranstaltung-2026-09-24",
+                "slug": "infoveranstaltung-2026-09-24",
+                "title": "REACH: Die Sektenaussteiger",
+                "date": "2026-09-24 18:00:00",
+                "ics": null,
+                "file": "2026-09-24-1800.infoveranstaltung-2026-09-24.md"
+            },
+            {
+                "source": "past",
+                "anchor": "seniorencafe-2026-09-24",
+                "slug": "seniorencafe-2026-09-24",
+                "title": "Humanistisches Seniorencafé",
+                "date": "2026-09-24 14:00:00",
+                "ics": null,
+                "file": "2026-09-24-1400.seniorencafe-2026-09-24.md"
+            },
+            {
+                "source": "past",
+                "anchor": "vortrag-2026-09-22",
+                "slug": "vortrag-2026-09-22",
+                "title": "„Als Al Gore den Klimawandel erfand“",
+                "date": "2026-09-22 19:00:00",
+                "ics": null,
+                "file": "2026-09-22-1900.vortrag-2026-09-22.md"
+            },
+            {
+                "source": "past",
+                "anchor": "vortrag-2026-09-19",
+                "slug": "vortrag-2026-09-19",
+                "title": "„GOTT“ und der ärztlich assistierte Suizid",
+                "date": "2026-09-19 14:00:00",
+                "ics": null,
+                "file": "2026-09-19-1400.vortrag-2026-09-19.md"
+            },
+            {
+                "source": "past",
+                "anchor": "bilderbuchkino-2026-09-17",
+                "slug": "bilderbuchkino-2026-09-17",
+                "title": "Schokolade und Sahne",
+                "date": "2026-09-17 16:00:00",
+                "ics": null,
+                "file": "2026-09-17-1600.bilderbuchkino-2026-09-17.md"
+            },
+            {
+                "source": "past",
+                "anchor": "vortrag-2026-09-16",
+                "slug": "vortrag-2026-09-16",
+                "title": "Die letzte Freiheit: Selbstbestimmt sterben?",
+                "date": "2026-09-16 18:00:00",
+                "ics": null,
+                "file": "2026-09-16-1800.vortrag-2026-09-16.md"
+            },
+            {
+                "source": "past",
+                "anchor": "seniorencafe-2026-07-30",
+                "slug": "seniorencafe-2026-07-30",
+                "title": "Humanistisches Seniorencafé",
+                "date": "2026-07-30 14:00:00",
+                "ics": null,
+                "file": "2026-07-30-1400.seniorencafe-2026-07-30.md"
+            },
+            {
+                "source": "past",
+                "anchor": "open-hbbk-2026-07-21",
+                "slug": "open-hbbk-2026-07-21",
+                "title": "Open hbbk / Quartalstreff der GBS Bodensee",
+                "date": "2026-07-21 19:00:00",
+                "ics": null,
+                "file": "2026-07-21-1900.open-hbbk-2026-07-21.md"
+            },
+            {
+                "source": "past",
+                "anchor": "lesung-2026-07-14",
+                "slug": "lesung-2026-07-14",
+                "title": "Gemeinsam gegen die moderne Welt",
+                "date": "2026-07-14 19:00:00",
+                "ics": null,
+                "file": "2026-07-14-1900.lesung-2026-07-14.md"
+            },
+            {
+                "source": "past",
+                "anchor": "bilderbuchkino-2026-07-09",
+                "slug": "bilderbuchkino-2026-07-09",
+                "title": "Carlos und die Suche nach dem Glück",
+                "date": "2026-07-09 16:00:00",
+                "ics": null,
+                "file": "2026-07-09-1600.bilderbuchkino-2026-07-09.md"
+            },
+            {
+                "source": "past",
+                "anchor": "blackpill-2026-07-07",
+                "slug": "blackpill-2026-07-07",
+                "title": "Looksmaxxing - Männer nun auch unter Schönheitsdruck",
+                "date": "2026-07-07 19:00:00",
+                "ics": null,
+                "file": "2026-07-07-1900.blackpill-2026-07-07.md"
+            },
+            {
+                "source": "past",
+                "anchor": "vortrag-2026-06-30",
+                "slug": "vortrag-2026-06-30",
+                "title": "Wieso ich nicht mehr an Allah glaube",
+                "date": "2026-06-30 19:00:00",
+                "ics": null,
+                "file": "2026-06-30-1900.vortrag-2026-06-30.md"
+            },
+            {
+                "source": "past",
+                "anchor": "seniorencafe-2026-06-25",
+                "slug": "seniorencafe-2026-06-25",
+                "title": "Humanistisches Seniorencafé",
+                "date": "2026-06-25 14:00:00",
+                "ics": null,
+                "file": "2026-06-25-1400.seniorencafe-2026-06-25.md"
+            },
+            {
+                "source": "past",
+                "anchor": "infoveranstaltung-2026-06-25",
+                "slug": "infoveranstaltung-2026-06-25",
+                "title": "REACH: Die Sektenaussteiger",
+                "date": "2026-06-25 18:00:00",
+                "ics": null,
+                "file": "2026-06-25-1800.infoveranstaltung-2026-06-25.md"
+            },
+            {
+                "source": "past",
+                "anchor": "vortrag-2026-06-22",
+                "slug": "vortrag-2026-06-22",
+                "title": "20 Jahre hpd",
+                "date": "2026-06-22 19:00:00",
+                "ics": null,
+                "file": "2026-06-22-1900.vortrag-2026-06-22.md"
+            },
+            {
+                "source": "past",
+                "anchor": "offenes-haus-2026-06-20",
+                "slug": "offenes-haus-2026-06-20",
+                "title": "Tag der Offenen Gesellschaft",
+                "date": "2026-06-20 14:00:00",
+                "ics": null,
+                "file": "2026-06-20-1400.offenes-haus-2026-06-20.md"
+            },
+            {
+                "source": "past",
+                "anchor": "lesung-2026-06-02",
+                "slug": "lesung-2026-06-02",
+                "title": "Lesung: \"Jenseits von Woke und Böse\" (Mukerji / Sebastiani / Weig)",
+                "date": "2026-06-02 19:00:00",
+                "ics": null,
+                "file": "2026-06-02-1900.lesung-2026-06-02.md"
+            },
+            {
+                "source": "past",
+                "anchor": "seniorencafe-2026-05-28",
+                "slug": "seniorencafe-2026-05-28",
+                "title": "Humanistisches Seniorencafé",
+                "date": "2026-05-28 14:00:00",
+                "ics": null,
+                "file": "2026-05-28-1400.seniorencafe-2026-05-28.md"
+            },
+            {
+                "source": "past",
+                "anchor": "bilderbuchkino-2026-05-21",
+                "slug": "bilderbuchkino-2026-05-21",
+                "title": "Die Geschichte vom frechen Hund",
+                "date": "2026-05-21 16:00:00",
+                "ics": null,
+                "file": "2026-05-21-1600.bilderbuchkino-2026-05-21.md"
+            },
+            {
+                "source": "past",
+                "anchor": "vortrag-2026-05-12",
+                "slug": "vortrag-2026-05-12",
+                "title": "Gnadenlos Deutsch",
+                "date": "2026-05-12 19:00:00",
+                "ics": null,
+                "file": "2026-05-12-1900.vortrag-2026-05-12.md"
+            },
+            {
+                "source": "past",
+                "anchor": "seniorencafe-2026-04-30",
+                "slug": "seniorencafe-2026-04-30",
+                "title": "Humanistisches Seniorencafé",
+                "date": "2026-04-30 14:00:00",
+                "ics": null,
+                "file": "2026-04-30-1400.seniorencafe-2026-04-30.md"
+            },
+            {
+                "source": "past",
+                "anchor": "vortrag-2026-04-28",
+                "slug": "vortrag-2026-04-28",
+                "title": "Kritischer Rationalismus",
+                "date": "2026-04-28 19:00:00",
+                "ics": null,
+                "file": "2026-04-28-1900.vortrag-2026-04-28.md"
+            },
+            {
+                "source": "past",
+                "anchor": "vortrag-2026-04-23",
+                "slug": "vortrag-2026-04-23",
+                "title": "Die Kirche des fliegenden Spaghettimonsters",
+                "date": "2026-04-23 19:00:00",
+                "ics": null,
+                "file": "2026-04-23-1900.vortrag-2026-04-23.md"
+            },
+            {
+                "source": "past",
+                "anchor": "open-hbbk-2026-04-21",
+                "slug": "open-hbbk-2026-04-21",
+                "title": "Open hbbk / Quartalstreff der GBS Bodensee",
+                "date": "2026-04-21 19:00:00",
+                "ics": null,
+                "file": "2026-04-21-1900.open-hbbk-2026-04-21.md"
+            },
+            {
+                "source": "past",
+                "anchor": "vortrag-2026-04-14",
+                "slug": "vortrag-2026-04-14",
+                "title": "Warum Nordkorea in der Ukraine kämpft",
+                "date": "2026-04-14 19:00:00",
+                "ics": null,
+                "file": "2026-04-14-1900.vortrag-2026-04-14.md"
+            },
+            {
+                "source": "past",
+                "anchor": "bilderbuchkino-2026-04-09",
+                "slug": "bilderbuchkino-2026-04-09",
+                "title": "Wo bitte geht s zu Gott?, fragte das kleine Ferkel",
+                "date": "2026-04-09 16:00:00",
+                "ics": null,
+                "file": "2026-04-09-1600.bilderbuchkino-2026-04-09.md"
+            },
+            {
+                "source": "past",
+                "anchor": "heidenspass-2026-04-09",
+                "slug": "heidenspass-2026-04-09",
+                "title": "FORBIDDEN MOVES – Tanzen statt Tanzverbot!",
+                "date": "2026-04-03 22:00:00",
+                "ics": null,
+                "file": "2026-04-03-2200.heidenspass-2026-04-09.md"
+            },
+            {
+                "source": "past",
+                "anchor": "infoveranstaltung-2026-03-26",
+                "slug": "infoveranstaltung-2026-03-26",
+                "title": "REACH: Die Sektenaussteiger",
+                "date": "2026-03-26 18:00:00",
+                "ics": null,
+                "file": "2026-03-26-1800.infoveranstaltung-2026-03-26.md"
+            },
+            {
+                "source": "past",
+                "anchor": "seniorencafe-2026-03-26",
+                "slug": "seniorencafe-2026-03-26",
+                "title": "Humanistisches Seniorencafé",
+                "date": "2026-03-26 14:00:00",
+                "ics": null,
+                "file": "2026-03-26-1400.seniorencafe-2026-03-26.md"
+            },
+            {
+                "source": "past",
+                "anchor": "vortrag-2026-03-24",
+                "slug": "vortrag-2026-03-24",
+                "title": "Die offene Zukunft und ihre Freunde",
+                "date": "2026-03-24 19:00:00",
+                "ics": null,
+                "file": "2026-03-24-1900.vortrag-2026-03-24.md"
+            },
+            {
+                "source": "past",
+                "anchor": "vortrag-2026-03-10",
+                "slug": "vortrag-2026-03-10",
+                "title": "Pietkong",
+                "date": "2026-03-10 19:00:00",
+                "ics": null,
+                "file": "2026-03-10-1900.vortrag-2026-03-10.md"
+            },
+            {
+                "source": "past",
+                "anchor": "bilderbuchkino-2026-05-03",
+                "slug": "bilderbuchkino-2026-05-03",
+                "title": "Susi Neunmalklug erklärt die Evolution",
+                "date": "2026-03-05 16:00:00",
+                "ics": null,
+                "file": "2026-03-05-1600.bilderbuchkino-2026-05-03.md"
+            },
+            {
+                "source": "past",
+                "anchor": "seniorencafe-2026-02-26",
+                "slug": "seniorencafe-2026-02-26",
+                "title": "Humanistisches Seniorencafé",
+                "date": "2026-02-26 14:00:00",
+                "ics": null,
+                "file": "2026-02-26-1400.seniorencafe-2026-02-26.md"
+            },
+            {
+                "source": "past",
+                "anchor": "vortrag-2026-02-24",
+                "slug": "vortrag-2026-02-24",
+                "title": "Rituelle Gewalt / Mind Control",
+                "date": "2026-02-24 19:00:00",
+                "ics": null,
+                "file": "2026-02-24-1900.vortrag-2026-02-24.md"
+            },
+            {
+                "source": "past",
+                "anchor": "vortrag-2026-02-10",
+                "slug": "vortrag-2026-02-10",
+                "title": "Verstehen statt Verurteilen",
+                "date": "2026-02-10 19:00:00",
+                "ics": null,
+                "file": "2026-02-10-1900.vortrag-2026-02-10.md"
+            },
+            {
+                "source": "past",
+                "anchor": "vortrag-2026-01-30",
+                "slug": "vortrag-2026-01-30",
+                "title": "Alles Schwurbler oder einfach psychisch gestört?",
+                "date": "2026-01-30 19:00:00",
+                "ics": null,
+                "file": "2026-01-30-1900.vortrag-2026-01-30.md"
+            },
+            {
+                "source": "past",
+                "anchor": "seniorencafe-2026-01-29",
+                "slug": "seniorencafe-2026-01-29",
+                "title": "Humanistisches Seniorencafé",
+                "date": "2026-01-29 14:00:00",
+                "ics": null,
+                "file": "2026-01-29-1400.seniorencafe-2026-01-29.md"
+            },
+            {
+                "source": "past",
+                "anchor": "bilderbuchkino-2026-01-22",
+                "slug": "bilderbuchkino-2026-01-22",
+                "title": "Die bunten Elefanten und das große Buch",
+                "date": "2026-01-22 16:00:00",
+                "ics": null,
+                "file": "2026-01-22-1600.bilderbuchkino-2026-01-22.md"
+            },
+            {
+                "source": "past",
+                "anchor": "vortrag-2026-01-20",
+                "slug": "vortrag-2026-01-20",
+                "title": "Einblick in die Praxis der Suizidassistenz seit 2020",
+                "date": "2026-01-20 19:00:00",
+                "ics": null,
+                "file": "2026-01-20-1900.vortrag-2026-01-20.md"
+            },
+            {
+                "source": "past",
+                "anchor": "open-hbbk-2026-01-13",
+                "slug": "open-hbbk-2026-01-13",
+                "title": "Open hbbk / Quartalstreff der GBS Bodensee",
+                "date": "2026-01-13 19:00:00",
+                "ics": null,
+                "file": "2026-01-13-1900.open-hbbk-2026-01-13.md"
+            },
+            {
+                "source": "past",
+                "anchor": "openly",
+                "slug": "openly",
+                "title": "Die Offene Gesellschaft – Warum sie uns alle betrifft",
+                "date": "2025-12-09 19:00:00",
+                "ics": null,
+                "file": "2025-12-09-1900.openly.md"
+            },
+            {
+                "source": "past",
+                "anchor": "criminal",
+                "slug": "criminal",
+                "title": "Carlos",
+                "date": "2025-11-27 16:00:00",
+                "ics": null,
+                "file": "2025-11-27-1600.criminal.md"
+            },
+            {
+                "source": "past",
+                "anchor": "criminal",
+                "slug": "criminal-2",
+                "title": "Kriminalität: Es wird immer schlimmer, oder?",
+                "date": "2025-11-11 19:00:00",
+                "ics": null,
+                "file": "2025-11-11-1900.criminal-2.md"
+            },
+            {
+                "source": "past",
+                "anchor": "framing",
+                "slug": "framing",
+                "title": "Die Framing-Falle",
+                "date": "2025-10-14 19:00:00",
+                "ics": null,
+                "file": "2025-10-14-1900.framing.md"
+            },
+            {
+                "source": "past",
+                "anchor": "swurbler",
+                "slug": "swurbler",
+                "title": "Alles Schwurbler oder einfach psychisch gestört?",
+                "date": "2025-09-23 19:00:00",
+                "ics": null,
+                "file": "2025-09-23-1900.swurbler.md"
+            },
+            {
+                "source": "past",
+                "anchor": "natural",
+                "slug": "natural",
+                "title": "Naturalismus: Die Welt ohne Zauberei verstehen",
+                "date": "2025-09-09 19:00:00",
+                "ics": null,
+                "file": "2025-09-09-1900.natural.md"
+            },
+            {
+                "source": "past",
+                "anchor": "kritrat",
+                "slug": "kritrat",
+                "title": "Kritischer Rationalismus",
+                "date": "2025-07-08 19:00:00",
+                "ics": null,
+                "file": "2025-07-08-1900.kritrat.md"
+            },
+            {
+                "source": "past",
+                "anchor": "yahya",
+                "slug": "yahya",
+                "title": "Wer bin ich und wer darf ich sein?",
+                "date": "2025-06-24 19:00:00",
+                "ics": null,
+                "file": "2025-06-24-1900.yahya.md"
+            },
+            {
+                "source": "past",
+                "anchor": "secular",
+                "slug": "secular",
+                "title": "Säkularität als Werte stiftende und Kultur prägende Identität der modernen Gesellschaft",
+                "date": "2025-06-10 19:00:00",
+                "ics": null,
+                "file": "2025-06-10-1900.secular.md"
+            },
+            {
+                "source": "past",
+                "anchor": "fake",
+                "slug": "fake",
+                "title": "Fake News, Falschinformation und Propaganda",
+                "date": "2025-05-27 19:00:00",
+                "ics": null,
+                "file": "2025-05-27-1900.fake.md"
+            },
+            {
+                "source": "past",
+                "anchor": "evolutionary",
+                "slug": "evolutionary",
+                "title": "Evolutionärer Humanismus.",
+                "date": "2025-05-06 19:00:00",
+                "ics": null,
+                "file": "2025-05-06-1900.evolutionary.md"
+            }
+        ]
+    },
+    "assets": {
+        "css": {
+            "files": 1,
+            "bytes": 5627,
+            "skipped_os_files": 0
+        },
+        "img": {
+            "files": 236,
+            "bytes": 181852461,
+            "skipped_os_files": 0
+        },
+        "pdf": {
+            "files": 9,
+            "bytes": 15094814,
+            "skipped_os_files": 1
+        },
+        "rsc": {
+            "files": 2,
+            "bytes": 89995,
+            "skipped_os_files": 0
+        },
+        "cal": {
+            "files": 60,
+            "bytes": 68511,
+            "skipped_os_files": 0
+        },
+        "favicon.ico": {
+            "files": 1,
+            "bytes": 8254,
+            "skipped_os_files": 0
+        },
+        "icon.svg": {
+            "files": 1,
+            "bytes": 3291,
+            "skipped_os_files": 0
+        },
+        "apple-touch-icon.png": {
+            "files": 1,
+            "bytes": 11391,
+            "skipped_os_files": 0
+        },
+        "android-chrome-192x192.png": {
+            "files": 1,
+            "bytes": 13113,
+            "skipped_os_files": 0
+        },
+        "android-chrome-512x512.png": {
+            "files": 1,
+            "bytes": 62319,
+            "skipped_os_files": 0
+        },
+        "manifest.webmanifest": {
+            "files": 1,
+            "bytes": 238,
+            "skipped_os_files": 0
+        },
+        "css_sha256_source": "b2ec6bc3672758fed6c51f4a2866d73124691b6e1cda8ad1ce74b6d0b2490091",
+        "css_sha256_target": "b2ec6bc3672758fed6c51f4a2866d73124691b6e1cda8ad1ce74b6d0b2490091"
+    },
+    "url_fixes": {
+        "img/STERBEN-1q -> img/STERBEN-1q.png": 1,
+        "img/logo-kritisches-denken.webp -> img/logos/logo-kritisches-denken.webp": 4,
+        "img/tours/202605_SkepKon/SK3-UB-0-thumb.JPG -> img/tours/202605_SkepKon/SK3-UB-0-thumb.jpeg": 1,
+        "img/tours/202605_SkepKon/SK3-UB-0.JPG -> img/tours/202605_SkepKon/SK3-UB-0.jpeg": 1,
+        "img/tours/202605_SkepKon/SK4-UB1-thumb.JPG -> img/tours/202605_SkepKon/SK4-UB1-thumb.jpeg": 1,
+        "img/tours/202605_SkepKon/SK4-UB1.JPG -> img/tours/202605_SkepKon/SK4-UB1.jpeg": 1,
+        "img/tours/202605_SkepKon/SK5-UB2-thumb.JPG -> img/tours/202605_SkepKon/SK5-UB2-thumb.jpeg": 1,
+        "img/tours/202605_SkepKon/SK5-UB2.JPG -> img/tours/202605_SkepKon/SK5-UB2.jpeg": 1,
+        "img/tours/202605_SkepKon/SK6-Gruppe-thumb.JPG -> img/tours/202605_SkepKon/SK6-Gruppe-thumb.jpeg": 1,
+        "img/tours/202605_SkepKon/SK6-Gruppe.JPG -> img/tours/202605_SkepKon/SK6-Gruppe.jpeg": 1,
+        "img/tours/202606_Ebenalp/PXL_20260613_125051801-thumb.JPG -> img/tours/202606_Ebenalp/PXL_20260613_125051801-thumb.jpg": 1,
+        "img/tours/202606_Ebenalp/PXL_20260613_125051801.JPG -> img/tours/202606_Ebenalp/PXL_20260613_125051801.jpg": 1,
+        "img/tours/202606_Ebenalp/PXL_20260613_125324974-thumb.JPG -> img/tours/202606_Ebenalp/PXL_20260613_125324974-thumb.jpg": 1,
+        "img/tours/202606_Ebenalp/PXL_20260613_125324974.JPG -> img/tours/202606_Ebenalp/PXL_20260613_125324974.jpg": 1,
+        "img/tours/202606_Ebenalp/PXL_20260613_125759885-thumb.JPG -> img/tours/202606_Ebenalp/PXL_20260613_125759885-thumb.jpg": 1,
+        "img/tours/202606_Ebenalp/PXL_20260613_125759885.JPG -> img/tours/202606_Ebenalp/PXL_20260613_125759885.jpg": 1
+    },
+    "warnings": [
+        "future card 6 (film-2027-03-16): no visible time; technical date value set to 00:00.",
+        "past card 64: duplicate slug; suffixed to criminal-2.",
+        "past card 65 (framing): multiple event-title nodes; last node used as entry title."
+    ],
+    "errors": []
+}

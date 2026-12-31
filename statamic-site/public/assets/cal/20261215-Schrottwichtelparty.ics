@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vibe//ICS//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:schrottwichtelparty-2026-12-15@hbbk-bodensee.org
+DTSTAMP:20261127T000000Z
+DTSTART;TZID=Europe/Berlin:20261215T190000
+DTEND;TZID=Europe/Berlin:20261215T220000
+SUMMARY:Weinachtsfeier mit Schrottwichtelparty (hbbk)
+LOCATION:hbbk Konstanz\, Zähringerplatz 32\, 78464 Konstanz
+DESCRIPTION:Weinachtsfeier des hbbk mit Schrottwichtelparty. Jeder ist
+  eingeladen\, Mitgliedschaft nicht erforderlich. Bitte ein kleines Geschenk
+  (max. 5 €) mitbringen\, die Geschenke werden verlost. Eintritt frei\, Spend
+  en willkommen. Voranmeldung hilfreich\, aber nicht notwendig. Kontakt: inf
+ o@hbbk-bodensee.org
+URL:https://hbbk-bodensee.org/events#Schrottwichtelparty-2026-12-15
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:STANDARD
+DTSTART:19701025T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700329T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+TZNAME:CEST
+END:DAYLIGHT
+END:VTIMEZONE
+END:VEVENT
+END:VCALENDAR

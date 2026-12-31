@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vibe//hbbk-Bodensee Event//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:vortrag-2027-06-01@hbbk-bodensee.org
+DTSTAMP:20261130T120000Z
+DTSTART;TZID=Europe/Berlin:20270601T190000
+DTEND;TZID=Europe/Berlin:20270601T210000
+SUMMARY:Vortrag Prof. Dr. Volker Sommer: Der kultivierte Schimpanse
+LOCATION:Ort steht noch nicht fest (hbbk\, Konstanz)
+URL:https://hbbk-bodensee.org/events#vortrag-2027-06-01
+DESCRIPTION:Vortrag im Rahmen des hbbk-Programms: "Der kultivierte Schimp
+ anse. Zur Evolution des Wir-Gefühls."\nVolker Sommer ist Professor für Ev
+ olutionäre Anthropologie am University College London.\nDer Ort für dies
+ en Vortrag steht noch nicht fest.\nEintritt: 8 € (5 € für Mitglieder\, S
+ chüler & Studenten\, frei für Premium-Mitglieder).
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vortrag Prof. Dr. Volker Sommer im hbbk
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

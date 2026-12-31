@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gbs-bodensee.de//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d4cef2bb-1947-458d-abeb-bc6ac115c365@ics-generator
+DTSTAMP:20260125T201324Z
+DTSTART;TZID=Europe/Berlin:20260924T180000
+DTEND;TZID=Europe/Berlin:20260924T200000
+URL:https://hbbk-bodensee.org/events
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:REACH: Die Sektenaussteiger (Infoveranstaltung)
+TRIGGER:-PT1H
+END:VALARM
+SUMMARY:REACH: Die Sektenaussteiger (Infoveranstaltung)
+DESCRIPTION:Sie sind Mitglied einer Sekte\, sektenähnlichen oder religiös
+ en Sondergemeinschaft und fragen sich\, ob das das Richtige für Sie ist? 
+ Diese Infoveranstaltung des Projekts REACH bietet einen Kurzvortrag (10–
+ 15 Min.) über Erkennungsmerkmale sektenähnlicher Gemeinschaften\, Einbli
+ cke in Unterstützungsangebote und anschließend Zeit für Austausch\, Ver
+ netzung und Informationen über Beratungsangebote. Die Veranstaltung ist k
+ ostenfrei\; bei Interesse schreiben Sie an info@hbbk-bodensee.org oder kom
+ men spontan vorbei.
+LOCATION:Humanistisches Bildungs- und Begegnungszentrum Konstanz (hbbk)\nZ
+ ähringerplatz 32\, 78464 Konstanz\, Deutschland
+END:VEVENT
+END:VCALENDAR

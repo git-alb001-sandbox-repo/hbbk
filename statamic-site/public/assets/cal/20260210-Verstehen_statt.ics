@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gbs-bodensee.de//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3293218c-c40b-46f7-b2eb-91e4d1a2dcbc@ics-generator
+DTSTAMP:20260125T201324Z
+DTSTART;TZID=Europe/Berlin:20260210T190000
+DTEND;TZID=Europe/Berlin:20260210T210000
+URL:https://hbbk-bodensee.org/events
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Verstehen statt Verurteilen (Prof. Dr. Frank Best)
+TRIGGER:-PT1H
+END:VALARM
+SUMMARY:Verstehen statt Verurteilen (Prof. Dr. Frank Best)
+DESCRIPTION:Vortrag und Diskussion: Umgang mit Klimawandelskepsis im persö
+ nlichen Umfeld. Es wird auf die historischen Grundlagen der Klimaforschung
+ \, psychologische Ursachen der Ablehnung wissenschaftlicher Erkenntnisse u
+ nd konstruktive Kommunikationsstrategien eingegangen. Eintritt: 8 € (5 
+ € ermäßigt\; frei für Premium-Mitglieder).
+LOCATION:Humanistisches Bildungs- und Begegnungszentrum Konstanz (hbbk)\nZ
+ ähringerplatz 32\, 78464 Konstanz\, Deutschland
+END:VEVENT
+END:VCALENDAR

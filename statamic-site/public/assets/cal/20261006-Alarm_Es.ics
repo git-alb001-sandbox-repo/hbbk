@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gbs-bodensee.de//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:811dee95-d95a-44b6-9871-7c8dab9670a8@ics-generator
+DTSTAMP:20260125T201324Z
+DTSTART;TZID=Europe/Berlin:20261006T190000
+DTEND;TZID=Europe/Berlin:20261006T210000
+URL:https://hbbk-bodensee.org/events
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Es wird immer schlimmer, oder? (Jürgen Röder)
+TRIGGER:-PT1H
+END:VALARM
+SUMMARY:Es wird immer schlimmer, oder? (Jürgen Röder)
+DESCRIPTION:Der Eindruck, dass alles immer schlimmer wird, ist weit verbreitet.\
+ Die Medien sind voller Katastrophenmeldungen. Manche malen sogar einen Weltuntergang\
+ an die Wand – je nach Gruppierung in unterschiedlicher Form. Einige Wissenschaftler\
+ und Politiker betonen dagegen, dass es der Welt eigentlich gut geht.\
+ Eintritt: 8 € (5 € ermäßigt).
+LOCATION:Humanistisches Bildungs- und Begegnungszentrum Konstanz (hbbk)\nZ
+ ähringerplatz 32\, 78464 Konstanz\, Deutschland
+END:VEVENT
+END:VCALENDAR

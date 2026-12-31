@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gbs-bodensee.de//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dc1c6998-487b-4cd0-8df3-347437a341ff@ics-generator
+DTSTAMP:20260920T201324Z
+DTSTART;TZID=Europe/Berlin:20261023T180000
+DTEND;TZID=Europe/Berlin:20261023T210000
+URL:https://hbbk-bodensee.org/events
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Symposium "Rechtspopulismus & Esoterik"
+TRIGGER:-PT1H
+END:VALARM
+SUMMARY:Symposium "Rechtspopulismus & Esoterik"
+DESCRIPTION:Vortrag von M. Sc. Psychol. Alexander Wolber
+LOCATION:Siehe https://schopf2.info/
+END:VEVENT
+END:VCALENDAR

@@ -1,9 +1,10 @@
-<article>
-    <h1>{{ title }}</h1>
-    <time>{{ date iso_format="DD.MM.YYYY HH:mm" }} Uhr</time>
-    {{ content }}
-    {{ if ics }}
-        <p><a href="{{ ics:url }}">In Kalender eintragen</a></p>
-    {{ /if }}
-</article>
-<p><a href="/events">Zurück zu den Events</a></p>
+<main class="flex flex-col items-center min-h-screen pb-20 mt-12">
+    <div class="container mx-auto px-4 max-w-6xl mt-20">
+        <div class="grid grid-cols-1">
+            {{ partial:event-card }}
+        </div>
+        <nav aria-label="Event" class="flex justify-center mt-12">
+            <a href="/events" class="our-buttons">Zurück zu den Events</a>
+        </nav>
+    </div>
+</main>

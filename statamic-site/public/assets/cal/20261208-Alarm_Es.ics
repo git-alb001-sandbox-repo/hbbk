@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gbs-bodensee.de//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:811dee95-d95a-44b6-9871-7c8dab9670a8@ics-generator
+DTSTAMP:20260125T201324Z
+DTSTART;TZID=Europe/Berlin:20261208T190000
+DTEND;TZID=Europe/Berlin:20261208T210000
+URL:https://hbbk-bodensee.org/events
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Alarm! Es wird immer schlimmer! Oder? (Jürgen Röder)
+TRIGGER:-PT1H
+END:VALARM
+SUMMARY:Alarm! Es wird immer schlimmer! Oder? (Jürgen Röder)
+DESCRIPTION:Vortrag: Zwischen Weltuntergangs- und Erfolgsmeldungen – Ein 
+ faktenbasierter Blick auf Risiko\, langfristige Trends und gesellschaftlic
+ he Entwicklungen. Eintritt: 8 € (5 € ermäßigt).
+LOCATION:Humanistisches Bildungs- und Begegnungszentrum Konstanz (hbbk)\nZ
+ ähringerplatz 32\, 78464 Konstanz\, Deutschland
+END:VEVENT
+END:VCALENDAR

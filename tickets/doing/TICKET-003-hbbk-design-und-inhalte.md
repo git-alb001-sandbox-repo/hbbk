@@ -1,7 +1,6 @@
 # TICKET-003 – Komplettes HBBK-Design und komplette Inhalte aus der Altsite
 
-- **Status:** backlog (Version 2: erweitert auf die KOMPLETTE Site,
-  Andreas-Auftrag 31.12.2026)
+- **Status:** doing (Version 2: komplette Site, Andreas-Auftrag 31.12.2026)
 - **Datum:** 2026-12-31
 - **Autor:** Vibe (Andreas-Vorgaben bindend); Bearbeitung: CLI-Agent,
   Abnahme durch Andreas

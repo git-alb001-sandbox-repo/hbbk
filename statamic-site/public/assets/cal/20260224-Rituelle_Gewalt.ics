@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gbs-bodensee.de//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b3e56cb6-6797-4622-8ca2-ea78b973a5c6@ics-generator
+DTSTAMP:20260125T201324Z
+DTSTART;TZID=Europe/Berlin:20260224T190000
+DTEND;TZID=Europe/Berlin:20260224T210000
+URL:https://hbbk-bodensee.org/events
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rituelle Gewalt / Mind Control (Alexander Wolber)
+TRIGGER:-PT1H
+END:VALARM
+SUMMARY:Rituelle Gewalt / Mind Control (Alexander Wolber)
+DESCRIPTION:Anhänger der 'Rituelle Gewalt / Mind Control'-Verschwörung su
+ ggerieren ihren Patienten\, in der Kindheit Opfer ritueller Gewalt geworde
+ n zu sein. Der Vortrag beleuchtet die Hintergründe\, Differenzierung zur 
+ evidenzbasierten Traumatherapie\, typische narrative Strukturen und Konseq
+ uenzen für therapeutische Praxis und rechtliche Bewertung. Eintritt: 8 
+ € (5 € ermäßigt\; frei für Premium-Mitglieder).
+LOCATION:Humanistisches Bildungs- und Begegnungszentrum Konstanz (hbbk)\nZ
+ ähringerplatz 32\, 78464 Konstanz\, Deutschland
+END:VEVENT
+END:VCALENDAR

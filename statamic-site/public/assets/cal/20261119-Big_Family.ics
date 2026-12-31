@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gbs-bodensee.de//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c243850d-c5f3-4540-b762-234466fe65e4@ics-generator
+DTSTAMP:20260125T201324Z
+DTSTART;TZID=Europe/Berlin:20261119T160000
+DTEND;TZID=Europe/Berlin:20261119T163000
+URL:https://hbbk-bodensee.org/events
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Big Family (hbbkids Bilderbuchkino)
+TRIGGER:-PT1H
+END:VALARM
+SUMMARY:Big Family (hbbkids Bilderbuchkino)
+DESCRIPTION:Bilderbuchkino: 'Big Family' – phantastische Reise in die Ver
+ gangenheit\; Eintritt frei.
+LOCATION:Humanistisches Bildungs- und Begegnungszentrum Konstanz (hbbk)\nZ
+ ähringerplatz 32\, 78464 Konstanz\, Deutschland
+END:VEVENT
+END:VCALENDAR

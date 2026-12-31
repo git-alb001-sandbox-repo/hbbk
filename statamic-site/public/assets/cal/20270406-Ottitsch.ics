@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gbs-bodensee.de//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d5e39ace-75c1-44e8-814f-7e56f3f8a11b@ics-generator
+DTSTAMP:20260125T201324Z
+DTSTART;TZID=Europe/Berlin:20270406T190000
+DTEND;TZID=Europe/Berlin:20270406T210000
+URL:https://hbbk-bodensee.org/events
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Oliver Ottitsch - SMILEY VON HINTEN
+TRIGGER:-PT1H
+END:VALARM
+SUMMARY:Oliver Ottitsch - SMILEY VON HINTEN
+DESCRIPTION:Bekannt für böse Pointen, als Gegengift für die Zumutungen einer gnadenlosen Existenz, präsentiert der Cartoonist und Comiczeichner Oliver Ottitsch sein neues Buch 'Smiley von hinten'.
+LOCATION:Humanistisches Bildungs- und Begegnungszentrum Konstanz (hbbk)\nZ
+ ähringerplatz 32\, 78464 Konstanz\, Deutschland
+END:VEVENT
+END:VCALENDAR

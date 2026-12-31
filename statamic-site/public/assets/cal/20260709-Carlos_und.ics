@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gbs-bodensee.de//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:529f15b7-a900-4005-b262-7b4946ad97fd@ics-generator
+DTSTAMP:20260125T201324Z
+DTSTART;TZID=Europe/Berlin:20260709T160000
+DTEND;TZID=Europe/Berlin:20260709T163000
+URL:https://hbbk-bodensee.org/events
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Carlos und die Suche nach dem Glück (hbbkids Bilderbuchkino)
+TRIGGER:-PT1H
+END:VALARM
+SUMMARY:Carlos und die Suche nach dem Glück (hbbkids Bilderbuchkino)
+DESCRIPTION:Bilderbuchkino: 'Carlos und die Suche nach dem Glück' – eine
+  kindgerechte Geschichte über Wurzeln\, Mut und Gemeinschaft\; Eintritt f
+ rei.
+LOCATION:Humanistisches Bildungs- und Begegnungszentrum Konstanz (hbbk)\nZ
+ ähringerplatz 32\, 78464 Konstanz\, Deutschland
+END:VEVENT
+END:VCALENDAR

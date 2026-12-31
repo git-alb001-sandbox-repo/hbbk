@@ -1,13 +1,20 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="de">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>{{ title | sanitize }} | hbbk</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ if meta_title }}{{ meta_title }}{{ else }}{{ title }}{{ /if }}</title>
+    {{ partial:head }}
+    {{ if slug == "index" || slug == "mitglied-werden" }}
+        <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" defer></script>
+    {{ /if }}
 </head>
-<body>
-    <main>
-        {{ template_content }}
-    </main>
+<body class="bg-white">
+    {{ partial:header }}
+
+    {{ template_content }}
+
+    {{ partial:footer }}
+    <script src="/js/nav.js"></script>
 </body>
 </html>

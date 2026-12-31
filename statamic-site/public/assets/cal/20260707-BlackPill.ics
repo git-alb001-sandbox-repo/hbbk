@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gbs-bodensee.de//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e606252c-c1fa-427c-83ec-2703bda87284@ics-generator
+DTSTAMP:20260608T155424Z
+DTSTART;TZID=Europe/Berlin:20260707T190000
+DTEND;TZID=Europe/Berlin:20260707T210000
+URL:https://hbbk-bodensee.org/events/#blackpill-2026-07-07
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Black Pill: Sind Frauen schuld an männlicher Einsamkeit? (Scarlet Beierer)
+TRIGGER:-PT1H
+END:VALARM
+SUMMARY:Sind Frauen schuld an männlicher Einsamkeit? (Scarlet Beierer)
+DESCRIPTION:20/80-Rule\, Hypergamie\, “evil female humanoid”\, Incel – schonmal gehört? Wer nicht täglich stundenlang auf
+ TikTok\, Instagram und ähnlichen Plattformen unterwegs ist\, ist diesen Begriffen aus der sogenannten „Blackpill“-Szene
+ vermutlich noch nicht oft begegnet. Trotzdem sind sie längst Teil einer wachsenden OnlineDebatte über Dating\,
+ Attraktivität und Geschlechterrollen.
+LOCATION:Humanistisches Bildungs- und Begegnungszentrum Konstanz (hbbk)\nZ
+ ähringerplatz 32\, 78464 Konstanz\, Deutschland
+END:VEVENT
+END:VCALENDAR
