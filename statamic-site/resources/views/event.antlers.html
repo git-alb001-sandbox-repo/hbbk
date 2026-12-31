@@ -1,0 +1,9 @@
+<article>
+    <h1>{{ title }}</h1>
+    <time>{{ date iso_format="DD.MM.YYYY HH:mm" }} Uhr</time>
+    {{ content }}
+    {{ if ics }}
+        <p><a href="{{ ics:url }}">In Kalender eintragen</a></p>
+    {{ /if }}
+</article>
+<p><a href="/events">Zurück zu den Events</a></p>

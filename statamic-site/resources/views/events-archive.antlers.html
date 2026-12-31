@@ -1,0 +1,21 @@
+<h1>{{ title }}</h1>
+{{ content }}
+
+{{ collection:events query_scope="past_events" sort="date:desc|title:desc" as="events" }}
+    {{ if no_results }}
+        <p>Keine älteren Events.</p>
+    {{ else }}
+        {{ events | group_events_by_month }}
+            {{ groups }}
+                <section class="event-month">
+                    <h2>{{ group }}</h2>
+                    {{ items }}
+                        {{ partial:event-card }}
+                    {{ /items }}
+                </section>
+            {{ /groups }}
+        {{ /events }}
+    {{ /if }}
+{{ /collection:events }}
+
+<p><a href="/events">Aktuelle Events</a></p>

@@ -1,0 +1,12 @@
+title: Seite
+fields:
+  -
+    handle: content
+    field:
+      type: markdown
+      display: Inhalt
+  -
+    handle: template
+    field:
+      type: template
+      display: Template

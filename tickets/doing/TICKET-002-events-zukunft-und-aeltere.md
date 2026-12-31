@@ -102,3 +102,34 @@ bleibt nur in alt-site/ als Referenz liegen.
 - [ ] Altsite-Bildpfad-Bugs in der neuen Site korrigiert (alt-site/
       unangetastet).
 - [ ] URL /events erhalten; gerenderte Verifikation Desktop + mobil.
+
+## Vermerk CLI-Agent – technischer Umfang
+
+- **Basis:** Ausschließlich technische Dateien aus `gbslvbw` HEAD `f51efae`
+  übernommen; deren Design, Inhalte, Assets, Users und lokale Konfiguration
+  sind nicht enthalten. Basis-Commit: `d94bcf6`.
+- **Collection/Blueprint:** `events` mit nativem Datumsfeld inklusive Uhrzeit,
+  `Europe/Berlin`, Markdown-Inhalt und optionalem ICS-Asset. vergangene und
+  zukünftige Detail-Entries bleiben öffentlich; Drafts bleiben ausgeschlossen.
+- **Seiten:** `/events`, `/events-archiv` und `/events-buchen` als statische
+  Pages-Entries; Event-Details unter `/event/{slug}`. Die unstrukturierte
+  Pages-Collection vermeidet unnötige Tree-/UUID-Abhängigkeiten.
+- **Filter:** Eigene Query-Scopes `upcoming_events` (`date >= now`) und
+  `past_events` (`date < now`). Dadurch gibt es auch exakt bei `now` keine
+  Lücke. Hauptseite aufsteigend, Archiv absteigend; statisches Caching ist
+  deaktiviert. Die Scopes vermeiden String-Vergleiche mit dem Antlers-
+  Datumsformat.
+- **Darstellung:** Der HBBK-eigene Modifier `group_events_by_month` rechnet
+  Entry-Daten vor der Gruppierung nach `Europe/Berlin` um und gibt deutsche
+  Monatsnamen aus. Templates bleiben semantisch und ohne GBS- oder
+  HBBK-Design. ICS-Links erscheinen nur bei vorhandenem Asset; die Blueprint
+  validiert Kalender-MIME-Typen statt dateinamensabgeleiteter Extensions.
+- **Verifikation:** 10 Feature-Tests mit Fixtures für Zukunft/Vergangenheit,
+  Sortierung, Drafts, Detailrouten, statische Seiten, deutsche Monate,
+  Zeitzone/cache, Kalender-MIME-Typen und ICS. Abgedeckt sind früher/exakt/
+  später am 15.01.2027 sowie der 01.02.2027 um 00:30 Uhr (Berlin).
+  Ergebnis: 10 Tests mit 214 Assertions, Pint und Vite-Build erfolgreich.
+- **Bewusst offen für TICKET-003:** echte 84 Events und Buchungsinhalte,
+  ICS-Zuordnungen, HBBK-Design, globale Hinweisblöcke, Bildpfadkorrekturen
+  und Desktop-/Mobil-Screenshots. Die Akzeptanzhäkchen bleiben deshalb
+  unverändert offen; `done` erst nach Andreas' Abnahme.

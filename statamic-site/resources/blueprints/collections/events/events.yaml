@@ -1,0 +1,26 @@
+title: Event
+fields:
+  -
+    handle: date
+    field:
+      type: date
+      mode: single
+      required: true
+      display: Beginn (Datum und Uhrzeit)
+      time_enabled: true
+      time_seconds_enabled: false
+      format: Y-m-d H:i
+      timezone: Europe/Berlin
+  -
+    handle: content
+    field:
+      type: markdown
+      display: Inhalt
+  -
+    handle: ics
+    field:
+      type: assets
+      display: ICS-Kalenderdatei
+      container: assets
+      max_files: 1
+      validate: 'mimetypes:text/calendar,application/ics,text/x-vcalendar'

@@ -1,0 +1,24 @@
+<h1>{{ title }}</h1>
+{{ content }}
+
+{{ collection:events query_scope="upcoming_events" sort="date:asc|title:asc" as="events" }}
+    {{ if no_results }}
+        <p>Keine kommenden Events.</p>
+    {{ else }}
+        {{ events | group_events_by_month }}
+            {{ groups }}
+                <section class="event-month">
+                    <h2>{{ group }}</h2>
+                    {{ items }}
+                        {{ partial:event-card }}
+                    {{ /items }}
+                </section>
+            {{ /groups }}
+        {{ /events }}
+    {{ /if }}
+{{ /collection:events }}
+
+<nav aria-label="Events">
+    <a href="/events-archiv">Ältere</a>
+    <a href="/events-buchen">Events buchen</a>
+</nav>
