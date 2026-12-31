@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers;
 
+use App\Mail\FormSubmission;
 use App\Services\Turnstile;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
@@ -46,12 +47,14 @@ class ContactFormController extends Controller
             ."Nachricht:\n$message\n";
 
         try {
-            Mail::raw($body, function ($mail) use ($name, $email): void {
-                $mail->to(config('services.hbbk.mail_to'))
-                    ->from(config('services.hbbk.contact_from'), 'hbbk Kontaktformular')
-                    ->replyTo($email, $name)
-                    ->subject('Neue Nachricht via hbbk-bodensee.org');
-            });
+            Mail::to(config('services.hbbk.mail_to'))->send(new FormSubmission(
+                subjectLine: 'Neue Nachricht via hbbk-bodensee.org',
+                bodyText: $body,
+                replyToEmail: $email,
+                replyToName: $name,
+                fromEmail: config('services.hbbk.contact_from'),
+                fromName: 'hbbk Kontaktformular',
+            ));
         } catch (Throwable $error) {
             report($error);
 

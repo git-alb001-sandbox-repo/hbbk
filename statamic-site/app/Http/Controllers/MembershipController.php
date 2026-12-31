@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers;
 
+use App\Mail\FormSubmission;
 use App\Services\Turnstile;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
@@ -91,12 +92,14 @@ class MembershipController extends Controller
             .'Gesendet am: '.now()->format('d.m.Y, H:i')." Uhr\n";
 
         try {
-            Mail::raw($body, function ($mail) use ($vorname, $nachname, $email): void {
-                $mail->to(config('services.hbbk.mail_to'))
-                    ->from(config('services.hbbk.membership_from'), 'hbbk Website')
-                    ->replyTo($email, trim("$vorname $nachname"))
-                    ->subject("Mitgliedsantrag GBS-Bodensee e.V. - $vorname $nachname");
-            });
+            Mail::to(config('services.hbbk.mail_to'))->send(new FormSubmission(
+                subjectLine: "Mitgliedsantrag GBS-Bodensee e.V. - $vorname $nachname",
+                bodyText: $body,
+                replyToEmail: $email,
+                replyToName: trim("$vorname $nachname"),
+                fromEmail: config('services.hbbk.membership_from'),
+                fromName: 'hbbk Website',
+            ));
         } catch (Throwable $error) {
             report($error);
 
@@ -105,7 +108,7 @@ class MembershipController extends Controller
             ]);
         }
 
-        return redirect()->to('/mitglied-werden?success=1');
+        return redirect()->to('/mitglied-werden')->with('membership_success', true);
     }
 
     private function formError($validator = null, array $messages = []): RedirectResponse

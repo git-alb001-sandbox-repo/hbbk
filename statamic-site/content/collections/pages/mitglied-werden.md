@@ -33,7 +33,7 @@ template: 'default'
         </div>
 
 
-        {{ if get:success }}
+        {{ if membership_success }}
 <div class="container mx-auto max-w-2xl px-4">
     <div class="bg-white shadow-lg rounded-tl-3xl rounded-br-3xl border-1 border-gray-200 p-8 text-center">
         <h2 class="text-xl font-semibold gbs-petrol mb-4">Vielen Dank!</h2>
@@ -42,7 +42,7 @@ template: 'default'
         </p>
     </div>
 </div>
-{{ /if }}{{ if !get:success }}<div class="container mx-auto max-w-2xl px-4">
+{{ /if }}{{ if !membership_success }}<div class="container mx-auto max-w-2xl px-4">
             <div class="bg-white shadow-lg rounded-tl-3xl rounded-br-3xl border-1 border-gray-200 p-6 md:p-10 text-left">
 
 

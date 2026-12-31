@@ -1,0 +1,1217 @@
+{
+  "pages": [
+    {
+      "slug": "index",
+      "viewport": "desktop",
+      "images": [
+        "docs/t03-screenshots/index-desktop.jpg"
+      ],
+      "alt": {
+        "title": "",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 6407
+      },
+      "new": {
+        "title": "",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 6407
+      },
+      "alt_scaled_height": 3204,
+      "new_scaled_height": 3204,
+      "seconds": 0.63
+    },
+    {
+      "slug": "begegnung",
+      "viewport": "desktop",
+      "images": [
+        "docs/t03-screenshots/begegnung-desktop.jpg"
+      ],
+      "alt": {
+        "title": "",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 1798
+      },
+      "new": {
+        "title": "",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 1798
+      },
+      "alt_scaled_height": 899,
+      "new_scaled_height": 899,
+      "seconds": 0.16
+    },
+    {
+      "slug": "beratung",
+      "viewport": "desktop",
+      "images": [
+        "docs/t03-screenshots/beratung-desktop.jpg"
+      ],
+      "alt": {
+        "title": "",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 2362
+      },
+      "new": {
+        "title": "",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 2362
+      },
+      "alt_scaled_height": 1181,
+      "new_scaled_height": 1181,
+      "seconds": 0.21
+    },
+    {
+      "slug": "bibliothek",
+      "viewport": "desktop",
+      "images": [
+        "docs/t03-screenshots/bibliothek-desktop.jpg"
+      ],
+      "alt": {
+        "title": "",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 1252
+      },
+      "new": {
+        "title": "",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 1252
+      },
+      "alt_scaled_height": 626,
+      "new_scaled_height": 626,
+      "seconds": 0.11
+    },
+    {
+      "slug": "bildung",
+      "viewport": "desktop",
+      "images": [
+        "docs/t03-screenshots/bildung-desktop.jpg"
+      ],
+      "alt": {
+        "title": "",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 2614
+      },
+      "new": {
+        "title": "",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 2614
+      },
+      "alt_scaled_height": 1307,
+      "new_scaled_height": 1307,
+      "seconds": 0.22
+    },
+    {
+      "slug": "esoterik",
+      "viewport": "desktop",
+      "images": [
+        "docs/t03-screenshots/esoterik-desktop.jpg"
+      ],
+      "alt": {
+        "title": "",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 1562
+      },
+      "new": {
+        "title": "",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 1562
+      },
+      "alt_scaled_height": 781,
+      "new_scaled_height": 781,
+      "seconds": 0.14
+    },
+    {
+      "slug": "ethik",
+      "viewport": "desktop",
+      "images": [
+        "docs/t03-screenshots/ethik-desktop.jpg"
+      ],
+      "alt": {
+        "title": "",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 1551
+      },
+      "new": {
+        "title": "",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 1551
+      },
+      "alt_scaled_height": 776,
+      "new_scaled_height": 776,
+      "seconds": 0.12
+    },
+    {
+      "slug": "extremismus",
+      "viewport": "desktop",
+      "images": [
+        "docs/t03-screenshots/extremismus-desktop.jpg"
+      ],
+      "alt": {
+        "title": "",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 1525
+      },
+      "new": {
+        "title": "",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 1525
+      },
+      "alt_scaled_height": 762,
+      "new_scaled_height": 762,
+      "seconds": 0.13
+    },
+    {
+      "slug": "events",
+      "viewport": "desktop",
+      "images": [
+        "docs/t03-screenshots/events-desktop.jpg"
+      ],
+      "alt": {
+        "title": "",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 7610
+      },
+      "new": {
+        "title": "",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 7612
+      },
+      "alt_scaled_height": 3805,
+      "new_scaled_height": 3806,
+      "seconds": 0.67
+    },
+    {
+      "slug": "events-archiv",
+      "viewport": "desktop",
+      "images": [
+        "docs/t03-screenshots/events-archiv-desktop.jpg",
+        "docs/t03-screenshots/events-archiv-desktop-2.jpg"
+      ],
+      "alt": {
+        "title": "",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 32558
+      },
+      "new": {
+        "title": "",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 34619
+      },
+      "alt_scaled_height": 16279,
+      "new_scaled_height": 17310,
+      "seconds": 2.99
+    },
+    {
+      "slug": "events-buchen",
+      "viewport": "desktop",
+      "images": [
+        "docs/t03-screenshots/events-buchen-desktop.jpg"
+      ],
+      "alt": {
+        "title": "",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 2927
+      },
+      "new": {
+        "title": "",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 2977
+      },
+      "alt_scaled_height": 1464,
+      "new_scaled_height": 1488,
+      "seconds": 0.27
+    },
+    {
+      "slug": "kritisches-denken",
+      "viewport": "desktop",
+      "images": [
+        "docs/t03-screenshots/kritisches-denken-desktop.jpg"
+      ],
+      "alt": {
+        "title": "",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 1462
+      },
+      "new": {
+        "title": "",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 1462
+      },
+      "alt_scaled_height": 731,
+      "new_scaled_height": 731,
+      "seconds": 0.13
+    },
+    {
+      "slug": "lebenssinn",
+      "viewport": "desktop",
+      "images": [
+        "docs/t03-screenshots/lebenssinn-desktop.jpg"
+      ],
+      "alt": {
+        "title": "",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 1574
+      },
+      "new": {
+        "title": "",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 1574
+      },
+      "alt_scaled_height": 787,
+      "new_scaled_height": 787,
+      "seconds": 0.12
+    },
+    {
+      "slug": "mitglied-werden",
+      "viewport": "desktop",
+      "images": [
+        "docs/t03-screenshots/mitglied-werden-desktop.jpg"
+      ],
+      "alt": {
+        "title": "",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 2333
+      },
+      "new": {
+        "title": "",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 2333
+      },
+      "alt_scaled_height": 1166,
+      "new_scaled_height": 1166,
+      "seconds": 0.18
+    },
+    {
+      "slug": "okkultismus",
+      "viewport": "desktop",
+      "images": [
+        "docs/t03-screenshots/okkultismus-desktop.jpg"
+      ],
+      "alt": {
+        "title": "",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 1483
+      },
+      "new": {
+        "title": "",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 1483
+      },
+      "alt_scaled_height": 742,
+      "new_scaled_height": 742,
+      "seconds": 0.12
+    },
+    {
+      "slug": "pseudomedizin",
+      "viewport": "desktop",
+      "images": [
+        "docs/t03-screenshots/pseudomedizin-desktop.jpg"
+      ],
+      "alt": {
+        "title": "",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 1532
+      },
+      "new": {
+        "title": "",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 1532
+      },
+      "alt_scaled_height": 766,
+      "new_scaled_height": 766,
+      "seconds": 0.12
+    },
+    {
+      "slug": "pseudopaedagogik",
+      "viewport": "desktop",
+      "images": [
+        "docs/t03-screenshots/pseudopaedagogik-desktop.jpg"
+      ],
+      "alt": {
+        "title": "",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 1636
+      },
+      "new": {
+        "title": "",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 1636
+      },
+      "alt_scaled_height": 818,
+      "new_scaled_height": 818,
+      "seconds": 0.14
+    },
+    {
+      "slug": "pseudowissenschaft",
+      "viewport": "desktop",
+      "images": [
+        "docs/t03-screenshots/pseudowissenschaft-desktop.jpg"
+      ],
+      "alt": {
+        "title": "",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 2269
+      },
+      "new": {
+        "title": "",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 2269
+      },
+      "alt_scaled_height": 1134,
+      "new_scaled_height": 1134,
+      "seconds": 0.19
+    },
+    {
+      "slug": "religion",
+      "viewport": "desktop",
+      "images": [
+        "docs/t03-screenshots/religion-desktop.jpg"
+      ],
+      "alt": {
+        "title": "",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 1742
+      },
+      "new": {
+        "title": "",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 1742
+      },
+      "alt_scaled_height": 871,
+      "new_scaled_height": 871,
+      "seconds": 0.15
+    },
+    {
+      "slug": "sekten",
+      "viewport": "desktop",
+      "images": [
+        "docs/t03-screenshots/sekten-desktop.jpg"
+      ],
+      "alt": {
+        "title": "",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 1634
+      },
+      "new": {
+        "title": "",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 1634
+      },
+      "alt_scaled_height": 817,
+      "new_scaled_height": 817,
+      "seconds": 0.14
+    },
+    {
+      "slug": "spiritualitaet",
+      "viewport": "desktop",
+      "images": [
+        "docs/t03-screenshots/spiritualitaet-desktop.jpg"
+      ],
+      "alt": {
+        "title": "",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 1490
+      },
+      "new": {
+        "title": "",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 1490
+      },
+      "alt_scaled_height": 745,
+      "new_scaled_height": 745,
+      "seconds": 0.14
+    },
+    {
+      "slug": "stellen",
+      "viewport": "desktop",
+      "images": [
+        "docs/t03-screenshots/stellen-desktop.jpg"
+      ],
+      "alt": {
+        "title": "",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 1000
+      },
+      "new": {
+        "title": "",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 1000
+      },
+      "alt_scaled_height": 500,
+      "new_scaled_height": 500,
+      "seconds": 0.07
+    },
+    {
+      "slug": "team",
+      "viewport": "desktop",
+      "images": [
+        "docs/t03-screenshots/team-desktop.jpg"
+      ],
+      "alt": {
+        "title": "",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 5770
+      },
+      "new": {
+        "title": "",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 5770
+      },
+      "alt_scaled_height": 2885,
+      "new_scaled_height": 2885,
+      "seconds": 0.52
+    },
+    {
+      "slug": "themen",
+      "viewport": "desktop",
+      "images": [
+        "docs/t03-screenshots/themen-desktop.jpg"
+      ],
+      "alt": {
+        "title": "",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 2189
+      },
+      "new": {
+        "title": "",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 2189
+      },
+      "alt_scaled_height": 1094,
+      "new_scaled_height": 1094,
+      "seconds": 0.21
+    },
+    {
+      "slug": "touren",
+      "viewport": "desktop",
+      "images": [
+        "docs/t03-screenshots/touren-desktop.jpg"
+      ],
+      "alt": {
+        "title": "",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 2420
+      },
+      "new": {
+        "title": "",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 2420
+      },
+      "alt_scaled_height": 1210,
+      "new_scaled_height": 1210,
+      "seconds": 0.22
+    },
+    {
+      "slug": "verschwoerungsideologie",
+      "viewport": "desktop",
+      "images": [
+        "docs/t03-screenshots/verschwoerungsideologie-desktop.jpg"
+      ],
+      "alt": {
+        "title": "",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 1602
+      },
+      "new": {
+        "title": "",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 1602
+      },
+      "alt_scaled_height": 801,
+      "new_scaled_height": 801,
+      "seconds": 0.12
+    },
+    {
+      "slug": "werte",
+      "viewport": "desktop",
+      "images": [
+        "docs/t03-screenshots/werte-desktop.jpg"
+      ],
+      "alt": {
+        "title": "",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 1462
+      },
+      "new": {
+        "title": "",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 1462
+      },
+      "alt_scaled_height": 731,
+      "new_scaled_height": 731,
+      "seconds": 0.12
+    },
+    {
+      "slug": "index",
+      "viewport": "mobile",
+      "images": [
+        "docs/t03-screenshots/index-mobile.jpg"
+      ],
+      "alt": {
+        "title": "",
+        "width": 440,
+        "scrollWidth": 440,
+        "scrollHeight": 13330
+      },
+      "new": {
+        "title": "",
+        "width": 440,
+        "scrollWidth": 440,
+        "scrollHeight": 13330
+      },
+      "alt_scaled_height": 11815,
+      "new_scaled_height": 11815,
+      "seconds": 0.5
+    },
+    {
+      "slug": "begegnung",
+      "viewport": "mobile",
+      "images": [
+        "docs/t03-screenshots/begegnung-mobile.jpg"
+      ],
+      "alt": {
+        "title": "",
+        "width": 390,
+        "scrollWidth": 390,
+        "scrollHeight": 2337
+      },
+      "new": {
+        "title": "",
+        "width": 390,
+        "scrollWidth": 390,
+        "scrollHeight": 2337
+      },
+      "alt_scaled_height": 2337,
+      "new_scaled_height": 2337,
+      "seconds": 0.04
+    },
+    {
+      "slug": "beratung",
+      "viewport": "mobile",
+      "images": [
+        "docs/t03-screenshots/beratung-mobile.jpg"
+      ],
+      "alt": {
+        "title": "",
+        "width": 390,
+        "scrollWidth": 390,
+        "scrollHeight": 3266
+      },
+      "new": {
+        "title": "",
+        "width": 390,
+        "scrollWidth": 390,
+        "scrollHeight": 3266
+      },
+      "alt_scaled_height": 3266,
+      "new_scaled_height": 3266,
+      "seconds": 0.06
+    },
+    {
+      "slug": "bibliothek",
+      "viewport": "mobile",
+      "images": [
+        "docs/t03-screenshots/bibliothek-mobile.jpg"
+      ],
+      "alt": {
+        "title": "",
+        "width": 390,
+        "scrollWidth": 390,
+        "scrollHeight": 2180
+      },
+      "new": {
+        "title": "",
+        "width": 390,
+        "scrollWidth": 390,
+        "scrollHeight": 2180
+      },
+      "alt_scaled_height": 2180,
+      "new_scaled_height": 2180,
+      "seconds": 0.04
+    },
+    {
+      "slug": "bildung",
+      "viewport": "mobile",
+      "images": [
+        "docs/t03-screenshots/bildung-mobile.jpg"
+      ],
+      "alt": {
+        "title": "",
+        "width": 390,
+        "scrollWidth": 390,
+        "scrollHeight": 3663
+      },
+      "new": {
+        "title": "",
+        "width": 390,
+        "scrollWidth": 390,
+        "scrollHeight": 3663
+      },
+      "alt_scaled_height": 3663,
+      "new_scaled_height": 3663,
+      "seconds": 0.07
+    },
+    {
+      "slug": "esoterik",
+      "viewport": "mobile",
+      "images": [
+        "docs/t03-screenshots/esoterik-mobile.jpg"
+      ],
+      "alt": {
+        "title": "",
+        "width": 390,
+        "scrollWidth": 390,
+        "scrollHeight": 1812
+      },
+      "new": {
+        "title": "",
+        "width": 390,
+        "scrollWidth": 390,
+        "scrollHeight": 1812
+      },
+      "alt_scaled_height": 1812,
+      "new_scaled_height": 1812,
+      "seconds": 0.03
+    },
+    {
+      "slug": "ethik",
+      "viewport": "mobile",
+      "images": [
+        "docs/t03-screenshots/ethik-mobile.jpg"
+      ],
+      "alt": {
+        "title": "",
+        "width": 390,
+        "scrollWidth": 390,
+        "scrollHeight": 1858
+      },
+      "new": {
+        "title": "",
+        "width": 390,
+        "scrollWidth": 390,
+        "scrollHeight": 1858
+      },
+      "alt_scaled_height": 1858,
+      "new_scaled_height": 1858,
+      "seconds": 0.03
+    },
+    {
+      "slug": "extremismus",
+      "viewport": "mobile",
+      "images": [
+        "docs/t03-screenshots/extremismus-mobile.jpg"
+      ],
+      "alt": {
+        "title": "",
+        "width": 390,
+        "scrollWidth": 390,
+        "scrollHeight": 1677
+      },
+      "new": {
+        "title": "",
+        "width": 390,
+        "scrollWidth": 390,
+        "scrollHeight": 1677
+      },
+      "alt_scaled_height": 1677,
+      "new_scaled_height": 1677,
+      "seconds": 0.03
+    },
+    {
+      "slug": "events",
+      "viewport": "mobile",
+      "images": [
+        "docs/t03-screenshots/events-mobile.jpg",
+        "docs/t03-screenshots/events-mobile-2.jpg"
+      ],
+      "alt": {
+        "title": "",
+        "width": 390,
+        "scrollWidth": 390,
+        "scrollHeight": 13968
+      },
+      "new": {
+        "title": "",
+        "width": 390,
+        "scrollWidth": 390,
+        "scrollHeight": 14006
+      },
+      "alt_scaled_height": 13968,
+      "new_scaled_height": 14006,
+      "seconds": 0.31
+    },
+    {
+      "slug": "events-archiv",
+      "viewport": "mobile",
+      "images": [
+        "docs/t03-screenshots/events-archiv-mobile.jpg",
+        "docs/t03-screenshots/events-archiv-mobile-2.jpg",
+        "docs/t03-screenshots/events-archiv-mobile-3.jpg",
+        "docs/t03-screenshots/events-archiv-mobile-4.jpg",
+        "docs/t03-screenshots/events-archiv-mobile-5.jpg",
+        "docs/t03-screenshots/events-archiv-mobile-6.jpg"
+      ],
+      "alt": {
+        "title": "",
+        "width": 390,
+        "scrollWidth": 390,
+        "scrollHeight": 65566
+      },
+      "new": {
+        "title": "",
+        "width": 390,
+        "scrollWidth": 390,
+        "scrollHeight": 67733
+      },
+      "alt_scaled_height": 65566,
+      "new_scaled_height": 67733,
+      "seconds": 1.44
+    },
+    {
+      "slug": "events-buchen",
+      "viewport": "mobile",
+      "images": [
+        "docs/t03-screenshots/events-buchen-mobile.jpg"
+      ],
+      "alt": {
+        "title": "hbbk - Events und Veranstaltungen",
+        "width": 390,
+        "scrollWidth": 390,
+        "scrollHeight": 7126
+      },
+      "new": {
+        "title": "hbbk - Events buchen",
+        "width": 390,
+        "scrollWidth": 390,
+        "scrollHeight": 7212
+      },
+      "alt_scaled_height": 7126,
+      "new_scaled_height": 7212,
+      "seconds": 5.48
+    },
+    {
+      "slug": "kritisches-denken",
+      "viewport": "mobile",
+      "images": [
+        "docs/t03-screenshots/kritisches-denken-mobile.jpg"
+      ],
+      "alt": {
+        "title": "hbbk - Kritisches Denken",
+        "width": 390,
+        "scrollWidth": 390,
+        "scrollHeight": 1500
+      },
+      "new": {
+        "title": "hbbk - Kritisches Denken",
+        "width": 390,
+        "scrollWidth": 390,
+        "scrollHeight": 1500
+      },
+      "alt_scaled_height": 1500,
+      "new_scaled_height": 1500,
+      "seconds": 4.28
+    },
+    {
+      "slug": "lebenssinn",
+      "viewport": "mobile",
+      "images": [
+        "docs/t03-screenshots/lebenssinn-mobile.jpg"
+      ],
+      "alt": {
+        "title": "hbbk - Lebenssinn",
+        "width": 390,
+        "scrollWidth": 390,
+        "scrollHeight": 1752
+      },
+      "new": {
+        "title": "hbbk - Lebenssinn",
+        "width": 390,
+        "scrollWidth": 390,
+        "scrollHeight": 1752
+      },
+      "alt_scaled_height": 1752,
+      "new_scaled_height": 1752,
+      "seconds": 4.5
+    },
+    {
+      "slug": "mitglied-werden",
+      "viewport": "mobile",
+      "images": [
+        "docs/t03-screenshots/mitglied-werden-mobile.jpg"
+      ],
+      "alt": {
+        "title": "hbbk - Mitglied werden",
+        "width": 390,
+        "scrollWidth": 390,
+        "scrollHeight": 2748
+      },
+      "new": {
+        "title": "hbbk - Mitglied werden",
+        "width": 390,
+        "scrollWidth": 390,
+        "scrollHeight": 2748
+      },
+      "alt_scaled_height": 2748,
+      "new_scaled_height": 2748,
+      "seconds": 4.54
+    },
+    {
+      "slug": "okkultismus",
+      "viewport": "mobile",
+      "images": [
+        "docs/t03-screenshots/okkultismus-mobile.jpg"
+      ],
+      "alt": {
+        "title": "hbbk - Okkultismus",
+        "width": 390,
+        "scrollWidth": 390,
+        "scrollHeight": 1714
+      },
+      "new": {
+        "title": "hbbk - Okkultismus",
+        "width": 390,
+        "scrollWidth": 390,
+        "scrollHeight": 1714
+      },
+      "alt_scaled_height": 1714,
+      "new_scaled_height": 1714,
+      "seconds": 4.4
+    },
+    {
+      "slug": "pseudomedizin",
+      "viewport": "mobile",
+      "images": [
+        "docs/t03-screenshots/pseudomedizin-mobile.jpg"
+      ],
+      "alt": {
+        "title": "hbbk - Pseudomedizin",
+        "width": 390,
+        "scrollWidth": 390,
+        "scrollHeight": 1567
+      },
+      "new": {
+        "title": "hbbk - Pseudomedizin",
+        "width": 390,
+        "scrollWidth": 390,
+        "scrollHeight": 1567
+      },
+      "alt_scaled_height": 1567,
+      "new_scaled_height": 1567,
+      "seconds": 4.25
+    },
+    {
+      "slug": "pseudopaedagogik",
+      "viewport": "mobile",
+      "images": [
+        "docs/t03-screenshots/pseudopaedagogik-mobile.jpg"
+      ],
+      "alt": {
+        "title": "hbbk - Pseudopädagogik",
+        "width": 390,
+        "scrollWidth": 390,
+        "scrollHeight": 2061
+      },
+      "new": {
+        "title": "hbbk - Pseudopädagogik",
+        "width": 390,
+        "scrollWidth": 390,
+        "scrollHeight": 2061
+      },
+      "alt_scaled_height": 2061,
+      "new_scaled_height": 2061,
+      "seconds": 4.28
+    },
+    {
+      "slug": "pseudowissenschaft",
+      "viewport": "mobile",
+      "images": [
+        "docs/t03-screenshots/pseudowissenschaft-mobile.jpg"
+      ],
+      "alt": {
+        "title": "hbbk - Pseudowissenschaft",
+        "width": 390,
+        "scrollWidth": 390,
+        "scrollHeight": 3878
+      },
+      "new": {
+        "title": "hbbk - Pseudowissenschaft",
+        "width": 390,
+        "scrollWidth": 390,
+        "scrollHeight": 3878
+      },
+      "alt_scaled_height": 3878,
+      "new_scaled_height": 3878,
+      "seconds": 4.36
+    },
+    {
+      "slug": "religion",
+      "viewport": "mobile",
+      "images": [
+        "docs/t03-screenshots/religion-mobile.jpg"
+      ],
+      "alt": {
+        "title": "hbbk - Religion",
+        "width": 390,
+        "scrollWidth": 390,
+        "scrollHeight": 2368
+      },
+      "new": {
+        "title": "hbbk - Religion",
+        "width": 390,
+        "scrollWidth": 390,
+        "scrollHeight": 2368
+      },
+      "alt_scaled_height": 2368,
+      "new_scaled_height": 2368,
+      "seconds": 4.32
+    },
+    {
+      "slug": "sekten",
+      "viewport": "mobile",
+      "images": [
+        "docs/t03-screenshots/sekten-mobile.jpg"
+      ],
+      "alt": {
+        "title": "hbbk - Sekten",
+        "width": 390,
+        "scrollWidth": 390,
+        "scrollHeight": 1969
+      },
+      "new": {
+        "title": "hbbk - Sekten",
+        "width": 390,
+        "scrollWidth": 390,
+        "scrollHeight": 1969
+      },
+      "alt_scaled_height": 1969,
+      "new_scaled_height": 1969,
+      "seconds": 4.35
+    },
+    {
+      "slug": "spiritualitaet",
+      "viewport": "mobile",
+      "images": [
+        "docs/t03-screenshots/spiritualitaet-mobile.jpg"
+      ],
+      "alt": {
+        "title": "hbbk - Spiritualität",
+        "width": 390,
+        "scrollWidth": 390,
+        "scrollHeight": 1556
+      },
+      "new": {
+        "title": "hbbk - Spiritualität",
+        "width": 390,
+        "scrollWidth": 390,
+        "scrollHeight": 1556
+      },
+      "alt_scaled_height": 1556,
+      "new_scaled_height": 1556,
+      "seconds": 4.25
+    },
+    {
+      "slug": "stellen",
+      "viewport": "mobile",
+      "images": [
+        "docs/t03-screenshots/stellen-mobile.jpg"
+      ],
+      "alt": {
+        "title": "hbbk - Humanistisches Bildungs- und Begegnungszentrum Konstanz",
+        "width": 390,
+        "scrollWidth": 390,
+        "scrollHeight": 844
+      },
+      "new": {
+        "title": "hbbk - Humanistisches Bildungs- und Begegnungszentrum Konstanz",
+        "width": 390,
+        "scrollWidth": 390,
+        "scrollHeight": 844
+      },
+      "alt_scaled_height": 844,
+      "new_scaled_height": 844,
+      "seconds": 4.24
+    },
+    {
+      "slug": "team",
+      "viewport": "mobile",
+      "images": [
+        "docs/t03-screenshots/team-mobile.jpg"
+      ],
+      "alt": {
+        "title": "hbbk - Team",
+        "width": 390,
+        "scrollWidth": 390,
+        "scrollHeight": 10458
+      },
+      "new": {
+        "title": "hbbk - Team",
+        "width": 390,
+        "scrollWidth": 390,
+        "scrollHeight": 10458
+      },
+      "alt_scaled_height": 10458,
+      "new_scaled_height": 10458,
+      "seconds": 5.73
+    },
+    {
+      "slug": "themen",
+      "viewport": "mobile",
+      "images": [
+        "docs/t03-screenshots/themen-mobile.jpg"
+      ],
+      "alt": {
+        "title": "hbbk - Humanistisches Bildungs- und Begegnungszentrum Konstanz",
+        "width": 390,
+        "scrollWidth": 390,
+        "scrollHeight": 5722
+      },
+      "new": {
+        "title": "hbbk - Humanistisches Bildungs- und Begegnungszentrum Konstanz",
+        "width": 390,
+        "scrollWidth": 390,
+        "scrollHeight": 5722
+      },
+      "alt_scaled_height": 5722,
+      "new_scaled_height": 5722,
+      "seconds": 5.33
+    },
+    {
+      "slug": "touren",
+      "viewport": "mobile",
+      "images": [
+        "docs/t03-screenshots/touren-mobile.jpg"
+      ],
+      "alt": {
+        "title": "hbbk - Humanistisches Bildungs- und Begegnungszentrum Konstanz",
+        "width": 390,
+        "scrollWidth": 424,
+        "scrollHeight": 3040
+      },
+      "new": {
+        "title": "hbbk - Humanistisches Bildungs- und Begegnungszentrum Konstanz",
+        "width": 390,
+        "scrollWidth": 424,
+        "scrollHeight": 3040
+      },
+      "alt_scaled_height": 2796,
+      "new_scaled_height": 2796,
+      "seconds": 4.67
+    },
+    {
+      "slug": "verschwoerungsideologie",
+      "viewport": "mobile",
+      "images": [
+        "docs/t03-screenshots/verschwoerungsideologie-mobile.jpg"
+      ],
+      "alt": {
+        "title": "hbbk - Verschwörungs-Ideologie",
+        "width": 390,
+        "scrollWidth": 390,
+        "scrollHeight": 1920
+      },
+      "new": {
+        "title": "hbbk - Verschwörungs-Ideologie",
+        "width": 390,
+        "scrollWidth": 390,
+        "scrollHeight": 1920
+      },
+      "alt_scaled_height": 1920,
+      "new_scaled_height": 1920,
+      "seconds": 4.21
+    },
+    {
+      "slug": "werte",
+      "viewport": "mobile",
+      "images": [
+        "docs/t03-screenshots/werte-mobile.jpg"
+      ],
+      "alt": {
+        "title": "hbbk - Werte",
+        "width": 390,
+        "scrollWidth": 390,
+        "scrollHeight": 1612
+      },
+      "new": {
+        "title": "hbbk - Werte",
+        "width": 390,
+        "scrollWidth": 390,
+        "scrollHeight": 1612
+      },
+      "alt_scaled_height": 1612,
+      "new_scaled_height": 1612,
+      "seconds": 4.23
+    }
+  ],
+  "viewports": {
+    "desktop": {
+      "width": 1440,
+      "height": 1000,
+      "compare_width": 720
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "compare_width": 390
+    }
+  },
+  "blocked": [
+    "Matomo",
+    "Turnstile"
+  ],
+  "desktop_js_errors": [],
+  "mobile_js_errors": []
+}

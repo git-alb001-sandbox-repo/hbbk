@@ -25,7 +25,10 @@ class AppServiceProvider extends ServiceProvider
     public function boot(): void
     {
         Carbon::setLocale(config('app.locale'));
-        View::share('turnstile_site_key', config('services.turnstile.site_key'));
+        View::composer('*', function ($view): void {
+            $view->with('turnstile_site_key', config('services.turnstile.site_key'))
+                ->with('membership_success', session()->get('membership_success', false));
+        });
 
         UpcomingEvents::register();
         PastEvents::register();

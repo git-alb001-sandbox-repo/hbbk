@@ -1,0 +1,15 @@
+{
+    "base": "http://127.0.0.1:8902",
+    "pages": 111,
+    "internal_references": 4260,
+    "assets": 315,
+    "external_references": 1101,
+    "mailto_references": 19,
+    "warnings": [
+        "http://127.0.0.1:8902/events-archiv contains duplicate id=criminal (2 times)",
+        "http://127.0.0.1:8902/themen contains duplicate id=title (14 times)",
+        "http://127.0.0.1:8902/ missing anchor #a-oeffnung referenced from http://127.0.0.1:8902/bibliothek (also missing in the legacy site)",
+        "Legacy booking recipient without domain retained at http://127.0.0.1:8902/events-buchen"
+    ],
+    "errors": []
+}

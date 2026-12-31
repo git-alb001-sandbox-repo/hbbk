@@ -1,0 +1,889 @@
+[
+  {
+    "slug": "index",
+    "viewport": "desktop",
+    "alt_size": [
+      1440,
+      6407
+    ],
+    "new_size": [
+      1440,
+      6407
+    ],
+    "changed_pixels": 65531,
+    "total_pixels": 9226080,
+    "changed_ratio": 0.0071028,
+    "difference_bbox": [
+      1024,
+      1938,
+      1280,
+      2194
+    ]
+  },
+  {
+    "slug": "begegnung",
+    "viewport": "desktop",
+    "alt_size": [
+      1440,
+      1798
+    ],
+    "new_size": [
+      1440,
+      1798
+    ],
+    "changed_pixels": 0,
+    "total_pixels": 2589120,
+    "changed_ratio": 0.0,
+    "difference_bbox": null
+  },
+  {
+    "slug": "beratung",
+    "viewport": "desktop",
+    "alt_size": [
+      1440,
+      2362
+    ],
+    "new_size": [
+      1440,
+      2362
+    ],
+    "changed_pixels": 1203,
+    "total_pixels": 3401280,
+    "changed_ratio": 0.00035369,
+    "difference_bbox": [
+      393,
+      652,
+      1083,
+      1822
+    ]
+  },
+  {
+    "slug": "bibliothek",
+    "viewport": "desktop",
+    "alt_size": [
+      1440,
+      1252
+    ],
+    "new_size": [
+      1440,
+      1252
+    ],
+    "changed_pixels": 0,
+    "total_pixels": 1802880,
+    "changed_ratio": 0.0,
+    "difference_bbox": null
+  },
+  {
+    "slug": "bildung",
+    "viewport": "desktop",
+    "alt_size": [
+      1440,
+      2614
+    ],
+    "new_size": [
+      1440,
+      2614
+    ],
+    "changed_pixels": 0,
+    "total_pixels": 3764160,
+    "changed_ratio": 0.0,
+    "difference_bbox": null
+  },
+  {
+    "slug": "esoterik",
+    "viewport": "desktop",
+    "alt_size": [
+      1440,
+      1562
+    ],
+    "new_size": [
+      1440,
+      1562
+    ],
+    "changed_pixels": 0,
+    "total_pixels": 2249280,
+    "changed_ratio": 0.0,
+    "difference_bbox": null
+  },
+  {
+    "slug": "ethik",
+    "viewport": "desktop",
+    "alt_size": [
+      1440,
+      1551
+    ],
+    "new_size": [
+      1440,
+      1551
+    ],
+    "changed_pixels": 0,
+    "total_pixels": 2233440,
+    "changed_ratio": 0.0,
+    "difference_bbox": null
+  },
+  {
+    "slug": "extremismus",
+    "viewport": "desktop",
+    "alt_size": [
+      1440,
+      1525
+    ],
+    "new_size": [
+      1440,
+      1525
+    ],
+    "changed_pixels": 0,
+    "total_pixels": 2196000,
+    "changed_ratio": 0.0,
+    "difference_bbox": null
+  },
+  {
+    "slug": "events",
+    "viewport": "desktop",
+    "alt_size": [
+      1440,
+      7610
+    ],
+    "new_size": [
+      1440,
+      7612
+    ],
+    "changed_ratio": null,
+    "difference_bbox": null
+  },
+  {
+    "slug": "events-archiv",
+    "viewport": "desktop",
+    "alt_size": [
+      1440,
+      32558
+    ],
+    "new_size": [
+      1440,
+      34619
+    ],
+    "changed_ratio": null,
+    "difference_bbox": null
+  },
+  {
+    "slug": "events-buchen",
+    "viewport": "desktop",
+    "alt_size": [
+      1440,
+      2927
+    ],
+    "new_size": [
+      1440,
+      2977
+    ],
+    "changed_ratio": null,
+    "difference_bbox": null
+  },
+  {
+    "slug": "kritisches-denken",
+    "viewport": "desktop",
+    "alt_size": [
+      1440,
+      1462
+    ],
+    "new_size": [
+      1440,
+      1462
+    ],
+    "changed_pixels": 0,
+    "total_pixels": 2105280,
+    "changed_ratio": 0.0,
+    "difference_bbox": null
+  },
+  {
+    "slug": "lebenssinn",
+    "viewport": "desktop",
+    "alt_size": [
+      1440,
+      1574
+    ],
+    "new_size": [
+      1440,
+      1574
+    ],
+    "changed_pixels": 200,
+    "total_pixels": 2266560,
+    "changed_ratio": 8.824e-05,
+    "difference_bbox": [
+      661,
+      621,
+      788,
+      639
+    ]
+  },
+  {
+    "slug": "mitglied-werden",
+    "viewport": "desktop",
+    "alt_size": [
+      1440,
+      2333
+    ],
+    "new_size": [
+      1440,
+      2333
+    ],
+    "changed_pixels": 0,
+    "total_pixels": 3359520,
+    "changed_ratio": 0.0,
+    "difference_bbox": null
+  },
+  {
+    "slug": "okkultismus",
+    "viewport": "desktop",
+    "alt_size": [
+      1440,
+      1483
+    ],
+    "new_size": [
+      1440,
+      1483
+    ],
+    "changed_pixels": 0,
+    "total_pixels": 2135520,
+    "changed_ratio": 0.0,
+    "difference_bbox": null
+  },
+  {
+    "slug": "pseudomedizin",
+    "viewport": "desktop",
+    "alt_size": [
+      1440,
+      1532
+    ],
+    "new_size": [
+      1440,
+      1532
+    ],
+    "changed_pixels": 0,
+    "total_pixels": 2206080,
+    "changed_ratio": 0.0,
+    "difference_bbox": null
+  },
+  {
+    "slug": "pseudopaedagogik",
+    "viewport": "desktop",
+    "alt_size": [
+      1440,
+      1636
+    ],
+    "new_size": [
+      1440,
+      1636
+    ],
+    "changed_pixels": 0,
+    "total_pixels": 2355840,
+    "changed_ratio": 0.0,
+    "difference_bbox": null
+  },
+  {
+    "slug": "pseudowissenschaft",
+    "viewport": "desktop",
+    "alt_size": [
+      1440,
+      2269
+    ],
+    "new_size": [
+      1440,
+      2269
+    ],
+    "changed_pixels": 0,
+    "total_pixels": 3267360,
+    "changed_ratio": 0.0,
+    "difference_bbox": null
+  },
+  {
+    "slug": "religion",
+    "viewport": "desktop",
+    "alt_size": [
+      1440,
+      1742
+    ],
+    "new_size": [
+      1440,
+      1742
+    ],
+    "changed_pixels": 0,
+    "total_pixels": 2508480,
+    "changed_ratio": 0.0,
+    "difference_bbox": null
+  },
+  {
+    "slug": "sekten",
+    "viewport": "desktop",
+    "alt_size": [
+      1440,
+      1634
+    ],
+    "new_size": [
+      1440,
+      1634
+    ],
+    "changed_pixels": 0,
+    "total_pixels": 2352960,
+    "changed_ratio": 0.0,
+    "difference_bbox": null
+  },
+  {
+    "slug": "spiritualitaet",
+    "viewport": "desktop",
+    "alt_size": [
+      1440,
+      1490
+    ],
+    "new_size": [
+      1440,
+      1490
+    ],
+    "changed_pixels": 0,
+    "total_pixels": 2145600,
+    "changed_ratio": 0.0,
+    "difference_bbox": null
+  },
+  {
+    "slug": "stellen",
+    "viewport": "desktop",
+    "alt_size": [
+      1440,
+      1000
+    ],
+    "new_size": [
+      1440,
+      1000
+    ],
+    "changed_pixels": 444,
+    "total_pixels": 1440000,
+    "changed_ratio": 0.00030833,
+    "difference_bbox": [
+      98,
+      113,
+      339,
+      274
+    ]
+  },
+  {
+    "slug": "team",
+    "viewport": "desktop",
+    "alt_size": [
+      1440,
+      5770
+    ],
+    "new_size": [
+      1440,
+      5770
+    ],
+    "changed_pixels": 0,
+    "total_pixels": 8308800,
+    "changed_ratio": 0.0,
+    "difference_bbox": null
+  },
+  {
+    "slug": "themen",
+    "viewport": "desktop",
+    "alt_size": [
+      1440,
+      2189
+    ],
+    "new_size": [
+      1440,
+      2189
+    ],
+    "changed_pixels": 0,
+    "total_pixels": 3152160,
+    "changed_ratio": 0.0,
+    "difference_bbox": null
+  },
+  {
+    "slug": "touren",
+    "viewport": "desktop",
+    "alt_size": [
+      1440,
+      2420
+    ],
+    "new_size": [
+      1440,
+      2420
+    ],
+    "changed_pixels": 143133,
+    "total_pixels": 3484800,
+    "changed_ratio": 0.04107352,
+    "difference_bbox": [
+      112,
+      1540,
+      1328,
+      2156
+    ]
+  },
+  {
+    "slug": "verschwoerungsideologie",
+    "viewport": "desktop",
+    "alt_size": [
+      1440,
+      1602
+    ],
+    "new_size": [
+      1440,
+      1602
+    ],
+    "changed_pixels": 0,
+    "total_pixels": 2306880,
+    "changed_ratio": 0.0,
+    "difference_bbox": null
+  },
+  {
+    "slug": "werte",
+    "viewport": "desktop",
+    "alt_size": [
+      1440,
+      1462
+    ],
+    "new_size": [
+      1440,
+      1462
+    ],
+    "changed_pixels": 0,
+    "total_pixels": 2105280,
+    "changed_ratio": 0.0,
+    "difference_bbox": null
+  },
+  {
+    "slug": "index",
+    "viewport": "mobile",
+    "alt_size": [
+      440,
+      13330
+    ],
+    "new_size": [
+      440,
+      13330
+    ],
+    "changed_pixels": 26565,
+    "total_pixels": 5865200,
+    "changed_ratio": 0.00452926,
+    "difference_bbox": [
+      211,
+      2675,
+      374,
+      2838
+    ]
+  },
+  {
+    "slug": "begegnung",
+    "viewport": "mobile",
+    "alt_size": [
+      390,
+      2337
+    ],
+    "new_size": [
+      390,
+      2337
+    ],
+    "changed_pixels": 0,
+    "total_pixels": 911430,
+    "changed_ratio": 0.0,
+    "difference_bbox": null
+  },
+  {
+    "slug": "beratung",
+    "viewport": "mobile",
+    "alt_size": [
+      390,
+      3266
+    ],
+    "new_size": [
+      390,
+      3266
+    ],
+    "changed_pixels": 0,
+    "total_pixels": 1273740,
+    "changed_ratio": 0.0,
+    "difference_bbox": null
+  },
+  {
+    "slug": "bibliothek",
+    "viewport": "mobile",
+    "alt_size": [
+      390,
+      2180
+    ],
+    "new_size": [
+      390,
+      2180
+    ],
+    "changed_pixels": 0,
+    "total_pixels": 850200,
+    "changed_ratio": 0.0,
+    "difference_bbox": null
+  },
+  {
+    "slug": "bildung",
+    "viewport": "mobile",
+    "alt_size": [
+      390,
+      3663
+    ],
+    "new_size": [
+      390,
+      3663
+    ],
+    "changed_pixels": 0,
+    "total_pixels": 1428570,
+    "changed_ratio": 0.0,
+    "difference_bbox": null
+  },
+  {
+    "slug": "esoterik",
+    "viewport": "mobile",
+    "alt_size": [
+      390,
+      1812
+    ],
+    "new_size": [
+      390,
+      1812
+    ],
+    "changed_pixels": 0,
+    "total_pixels": 706680,
+    "changed_ratio": 0.0,
+    "difference_bbox": null
+  },
+  {
+    "slug": "ethik",
+    "viewport": "mobile",
+    "alt_size": [
+      390,
+      1858
+    ],
+    "new_size": [
+      390,
+      1858
+    ],
+    "changed_pixels": 0,
+    "total_pixels": 724620,
+    "changed_ratio": 0.0,
+    "difference_bbox": null
+  },
+  {
+    "slug": "extremismus",
+    "viewport": "mobile",
+    "alt_size": [
+      390,
+      1677
+    ],
+    "new_size": [
+      390,
+      1677
+    ],
+    "changed_pixels": 0,
+    "total_pixels": 654030,
+    "changed_ratio": 0.0,
+    "difference_bbox": null
+  },
+  {
+    "slug": "events",
+    "viewport": "mobile",
+    "alt_size": [
+      390,
+      13968
+    ],
+    "new_size": [
+      390,
+      14006
+    ],
+    "changed_ratio": null,
+    "difference_bbox": null
+  },
+  {
+    "slug": "events-archiv",
+    "viewport": "mobile",
+    "alt_size": [
+      390,
+      65566
+    ],
+    "new_size": [
+      390,
+      67733
+    ],
+    "changed_ratio": null,
+    "difference_bbox": null
+  },
+  {
+    "slug": "events-buchen",
+    "viewport": "mobile",
+    "alt_size": [
+      390,
+      7126
+    ],
+    "new_size": [
+      390,
+      7212
+    ],
+    "changed_ratio": null,
+    "difference_bbox": null
+  },
+  {
+    "slug": "kritisches-denken",
+    "viewport": "mobile",
+    "alt_size": [
+      390,
+      1500
+    ],
+    "new_size": [
+      390,
+      1500
+    ],
+    "changed_pixels": 0,
+    "total_pixels": 585000,
+    "changed_ratio": 0.0,
+    "difference_bbox": null
+  },
+  {
+    "slug": "lebenssinn",
+    "viewport": "mobile",
+    "alt_size": [
+      390,
+      1752
+    ],
+    "new_size": [
+      390,
+      1752
+    ],
+    "changed_pixels": 0,
+    "total_pixels": 683280,
+    "changed_ratio": 0.0,
+    "difference_bbox": null
+  },
+  {
+    "slug": "mitglied-werden",
+    "viewport": "mobile",
+    "alt_size": [
+      390,
+      2748
+    ],
+    "new_size": [
+      390,
+      2748
+    ],
+    "changed_pixels": 0,
+    "total_pixels": 1071720,
+    "changed_ratio": 0.0,
+    "difference_bbox": null
+  },
+  {
+    "slug": "okkultismus",
+    "viewport": "mobile",
+    "alt_size": [
+      390,
+      1714
+    ],
+    "new_size": [
+      390,
+      1714
+    ],
+    "changed_pixels": 0,
+    "total_pixels": 668460,
+    "changed_ratio": 0.0,
+    "difference_bbox": null
+  },
+  {
+    "slug": "pseudomedizin",
+    "viewport": "mobile",
+    "alt_size": [
+      390,
+      1567
+    ],
+    "new_size": [
+      390,
+      1567
+    ],
+    "changed_pixels": 0,
+    "total_pixels": 611130,
+    "changed_ratio": 0.0,
+    "difference_bbox": null
+  },
+  {
+    "slug": "pseudopaedagogik",
+    "viewport": "mobile",
+    "alt_size": [
+      390,
+      2061
+    ],
+    "new_size": [
+      390,
+      2061
+    ],
+    "changed_pixels": 0,
+    "total_pixels": 803790,
+    "changed_ratio": 0.0,
+    "difference_bbox": null
+  },
+  {
+    "slug": "pseudowissenschaft",
+    "viewport": "mobile",
+    "alt_size": [
+      390,
+      3878
+    ],
+    "new_size": [
+      390,
+      3878
+    ],
+    "changed_pixels": 0,
+    "total_pixels": 1512420,
+    "changed_ratio": 0.0,
+    "difference_bbox": null
+  },
+  {
+    "slug": "religion",
+    "viewport": "mobile",
+    "alt_size": [
+      390,
+      2368
+    ],
+    "new_size": [
+      390,
+      2368
+    ],
+    "changed_pixels": 0,
+    "total_pixels": 923520,
+    "changed_ratio": 0.0,
+    "difference_bbox": null
+  },
+  {
+    "slug": "sekten",
+    "viewport": "mobile",
+    "alt_size": [
+      390,
+      1969
+    ],
+    "new_size": [
+      390,
+      1969
+    ],
+    "changed_pixels": 0,
+    "total_pixels": 767910,
+    "changed_ratio": 0.0,
+    "difference_bbox": null
+  },
+  {
+    "slug": "spiritualitaet",
+    "viewport": "mobile",
+    "alt_size": [
+      390,
+      1556
+    ],
+    "new_size": [
+      390,
+      1556
+    ],
+    "changed_pixels": 0,
+    "total_pixels": 606840,
+    "changed_ratio": 0.0,
+    "difference_bbox": null
+  },
+  {
+    "slug": "stellen",
+    "viewport": "mobile",
+    "alt_size": [
+      390,
+      844
+    ],
+    "new_size": [
+      390,
+      844
+    ],
+    "changed_pixels": 0,
+    "total_pixels": 329160,
+    "changed_ratio": 0.0,
+    "difference_bbox": null
+  },
+  {
+    "slug": "team",
+    "viewport": "mobile",
+    "alt_size": [
+      390,
+      10458
+    ],
+    "new_size": [
+      390,
+      10458
+    ],
+    "changed_pixels": 0,
+    "total_pixels": 4078620,
+    "changed_ratio": 0.0,
+    "difference_bbox": null
+  },
+  {
+    "slug": "themen",
+    "viewport": "mobile",
+    "alt_size": [
+      390,
+      5722
+    ],
+    "new_size": [
+      390,
+      5722
+    ],
+    "changed_pixels": 0,
+    "total_pixels": 2231580,
+    "changed_ratio": 0.0,
+    "difference_bbox": null
+  },
+  {
+    "slug": "touren",
+    "viewport": "mobile",
+    "alt_size": [
+      424,
+      3040
+    ],
+    "new_size": [
+      424,
+      3040
+    ],
+    "changed_pixels": 87582,
+    "total_pixels": 1288960,
+    "changed_ratio": 0.0679478,
+    "difference_bbox": [
+      32,
+      2064,
+      358,
+      2744
+    ]
+  },
+  {
+    "slug": "verschwoerungsideologie",
+    "viewport": "mobile",
+    "alt_size": [
+      390,
+      1920
+    ],
+    "new_size": [
+      390,
+      1920
+    ],
+    "changed_pixels": 0,
+    "total_pixels": 748800,
+    "changed_ratio": 0.0,
+    "difference_bbox": null
+  },
+  {
+    "slug": "werte",
+    "viewport": "mobile",
+    "alt_size": [
+      390,
+      1612
+    ],
+    "new_size": [
+      390,
+      1612
+    ],
+    "changed_pixels": 0,
+    "total_pixels": 628680,
+    "changed_ratio": 0.0,
+    "difference_bbox": null
+  }
+]

@@ -93,6 +93,18 @@ function repairLegacyEventHtml(string $html): string
 
 function document(string $html): DOMDocument
 {
+    // libxml knows HTML4 entities only. Decode HTML5 named entities to
+    // UTF-8 before parsing so e.g. &leftarrow; does not become visible
+    // "&amp;leftarrow;". Keep the five markup-sensitive entities intact.
+    $html = preg_replace_callback('/&([a-zA-Z][a-zA-Z0-9]+);/', function (array $match): string {
+        if (in_array(strtolower($match[1]), ['amp', 'lt', 'gt', 'quot', 'apos'], true)) {
+            return $match[0];
+        }
+        $decoded = html_entity_decode($match[0], ENT_QUOTES | ENT_HTML5, 'UTF-8');
+
+        return $decoded === $match[0] ? $match[0] : $decoded;
+    }, $html);
+
     $doc = new DOMDocument('1.0', 'UTF-8');
     $previous = libxml_use_internal_errors(true);
     $doc->loadHTML(
@@ -282,6 +294,17 @@ function normalizeDocument(DOMDocument $doc, string $source, array &$report): vo
 
 function extractBodyContent(DOMDocument $doc): string
 {
+    // Malformed legacy lists can pull the shared footer into <main>.
+    // Remove shared elements globally, not only as direct body children,
+    // so the layout never renders a second header/footer or inline script.
+    $shared = iterator_to_array(xpath($doc)->query(
+        '//header | //footer | //script | //*[@id="mobile-menu"] | '
+        .'//*[contains(concat(" ", normalize-space(@class), " "), " wave-shape ")]'
+    ));
+    foreach ($shared as $node) {
+        removeNode($node);
+    }
+
     $body = $doc->getElementsByTagName('body')->item(0);
     if (! $body) {
         throw new RuntimeException('Rendered page has no body element.');
@@ -289,16 +312,9 @@ function extractBodyContent(DOMDocument $doc): string
 
     $content = '';
     foreach ($body->childNodes as $child) {
-        if (! $child instanceof DOMElement) {
-            continue;
+        if ($child instanceof DOMElement) {
+            $content .= outerHtml($child)."\n";
         }
-        if (in_array(strtolower($child->tagName), ['header', 'footer', 'script'], true)) {
-            continue;
-        }
-        if ($child->getAttribute('id') === 'mobile-menu' || classHas($child, 'wave-shape')) {
-            continue;
-        }
-        $content .= outerHtml($child)."\n";
     }
 
     return trim($content);
@@ -358,7 +374,7 @@ HTML;
     $card = $form->parentNode;
     $container = $card->parentNode;
     $success = <<<'HTML'
-{{ if get:success }}
+{{ if membership_success }}
 <div class="container mx-auto max-w-2xl px-4">
     <div class="bg-white shadow-lg rounded-tl-3xl rounded-br-3xl border-1 border-gray-200 p-8 text-center">
         <h2 class="text-xl font-semibold gbs-petrol mb-4">Vielen Dank!</h2>
@@ -370,7 +386,7 @@ HTML;
 {{ /if }}
 HTML;
     insertFragmentBefore($doc, $container, $success);
-    $container->parentNode->insertBefore($doc->createTextNode('{{ if !get:success }}'), $container);
+    $container->parentNode->insertBefore($doc->createTextNode('{{ if !membership_success }}'), $container);
     $container->parentNode->insertBefore($doc->createTextNode('{{ /if }}'), $container->nextSibling);
 }
 
@@ -390,8 +406,8 @@ function deterministicUuid(string $value): string
 {
     $hash = sha1('hbbk-alt-site:'.$value);
     $bytes = hex2bin(substr($hash, 0, 32));
-    $bytes[6] = chr((ord($bytes[6]) & 0x0f) | 0x50);
-    $bytes[8] = chr((ord($bytes[8]) & 0x3f) | 0x80);
+    $bytes[6] = chr((ord($bytes[6]) & 0x0F) | 0x50);
+    $bytes[8] = chr((ord($bytes[8]) & 0x3F) | 0x80);
     $hex = bin2hex($bytes);
 
     return sprintf('%s-%s-%s-%s-%s',
@@ -584,6 +600,7 @@ function migrateEventCards(string $type, string $source, string $site, array &$r
             $report['warnings'][] = "$type card $number ($anchor): no visible time; technical date value set to 00:00.";
         } else {
             $report['errors'][] = "$type card $number: no date/time in header: $header";
+
             continue;
         }
 
@@ -698,6 +715,7 @@ function copyTree(string $from, string $to, string $name, array &$report): void
         }
         if (in_array($file->getFilename(), ['Thumbs.db', '.DS_Store'], true)) {
             $skipped++;
+
             continue;
         }
         $relative = substr($file->getPathname(), strlen($from) + 1);
@@ -724,6 +742,7 @@ try {
             foreach (['events', 'events-archiv', 'events-buchen'] as $eventPage) {
                 migrateEventsPage($eventPage, $source, $site, $report);
             }
+
             continue;
         }
 

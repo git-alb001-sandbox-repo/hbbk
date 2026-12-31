@@ -6,6 +6,7 @@ use Illuminate\Support\Facades\Route;
 
 Route::statamic('/', 'default', ['load' => '/index']);
 Route::get('/index', fn () => redirect()->to('/', 301));
+Route::get('/index.php', fn () => redirect()->to('/', 301));
 
 Route::any('/contact-form.php', ContactFormController::class);
 Route::any('/mitglied-werden.php', MembershipController::class);

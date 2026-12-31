@@ -1,0 +1,86 @@
+{
+  "navigation": {
+    "desktop": [
+      [
+        "Events",
+        "/events"
+      ],
+      [
+        "Leitbild",
+        "/#a-leitbild"
+      ],
+      [
+        "Angebot",
+        "/#a-angebot"
+      ],
+      [
+        "Themen",
+        "/themen"
+      ],
+      [
+        "Touren",
+        "/touren"
+      ],
+      [
+        "Team",
+        "/team"
+      ],
+      [
+        "Bibliothek",
+        "/bibliothek"
+      ],
+      [
+        "Stellen",
+        "/stellen"
+      ],
+      [
+        "Kontakt",
+        "/#a-kontakt"
+      ]
+    ],
+    "mobile": [
+      [
+        "Events",
+        "/events"
+      ],
+      [
+        "Leitbild",
+        "/#a-leitbild"
+      ],
+      [
+        "Angebot",
+        "/#a-angebot"
+      ],
+      [
+        "Themen",
+        "/themen"
+      ],
+      [
+        "Touren",
+        "/touren"
+      ],
+      [
+        "Team",
+        "/team"
+      ],
+      [
+        "Bibliothek",
+        "/bibliothek"
+      ],
+      [
+        "Stellen",
+        "/stellen"
+      ],
+      [
+        "Kontakt",
+        "/#a-kontakt"
+      ]
+    ]
+  },
+  "event_expand": "open and close passed",
+  "send_mail": "reservation and pre-registration mailto bodies passed",
+  "tour_lightbox": "open and Escape close passed",
+  "desktop_js_errors": [],
+  "mobile_menu": "390px viewport, open and close passed",
+  "mobile_js_errors": []
+}

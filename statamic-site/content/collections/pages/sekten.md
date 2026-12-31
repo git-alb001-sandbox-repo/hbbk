@@ -13,7 +13,7 @@ template: 'default'
         <div class="container mx-auto max-w-6xl px-4 text-center text-xl gbs-petrol">
 
             <div class="text-left mt-5">
-                <a href="/themen">&amp;leftarrow; Zurück zur Themenübersicht</a>
+                <a href="/themen">← Zurück zur Themenübersicht</a>
             </div>
 
             <div class="relative flex items-center mt-10 md:mt-30 mb-16 max-w-md mx-auto">

@@ -4,12 +4,12 @@
         "begegnung": {
             "title": "hbbk - Begegnung",
             "template": "begegnung.md",
-            "bytes": 3259
+            "bytes": 3247
         },
         "beratung": {
             "title": "hbbk - Beratung",
             "template": "beratung.md",
-            "bytes": 6331
+            "bytes": 5662
         },
         "bibliothek": {
             "title": "hbbk - Bibliothek",
@@ -19,17 +19,17 @@
         "bildung": {
             "title": "hbbk - Bildung",
             "template": "bildung.md",
-            "bytes": 7025
+            "bytes": 6356
         },
         "esoterik": {
             "title": "hbbk - Esoterik",
             "template": "esoterik.md",
-            "bytes": 2255
+            "bytes": 2243
         },
         "ethik": {
             "title": "hbbk - Ethik und Moral",
             "template": "ethik.md",
-            "bytes": 2330
+            "bytes": 2318
         },
         "events": {
             "title": "hbbk - Events und Veranstaltungen",
@@ -49,7 +49,7 @@
         "extremismus": {
             "title": "hbbk - Religiöser Extremismus",
             "template": "extremismus.md",
-            "bytes": 2164
+            "bytes": 2152
         },
         "index": {
             "title": "hbbk - Humanistisches Bildungs- und Begegnungszentrum Konstanz",
@@ -59,52 +59,52 @@
         "kritisches-denken": {
             "title": "hbbk - Kritisches Denken",
             "template": "kritisches-denken.md",
-            "bytes": 1937
+            "bytes": 1925
         },
         "lebenssinn": {
             "title": "hbbk - Lebenssinn",
             "template": "lebenssinn.md",
-            "bytes": 2241
+            "bytes": 2229
         },
         "mitglied-werden": {
             "title": "hbbk - Mitglied werden",
             "template": "mitglied-werden.md",
-            "bytes": 10955
+            "bytes": 10969
         },
         "okkultismus": {
             "title": "hbbk - Okkultismus",
             "template": "okkultismus.md",
-            "bytes": 2159
+            "bytes": 2147
         },
         "pseudomedizin": {
             "title": "hbbk - Pseudomedizin",
             "template": "pseudomedizin.md",
-            "bytes": 2047
+            "bytes": 2035
         },
         "pseudopaedagogik": {
             "title": "hbbk - Pseudopädagogik",
             "template": "pseudopaedagogik.md",
-            "bytes": 2628
+            "bytes": 2616
         },
         "pseudowissenschaft": {
             "title": "hbbk - Pseudowissenschaft",
             "template": "pseudowissenschaft.md",
-            "bytes": 4574
+            "bytes": 4562
         },
         "religion": {
             "title": "hbbk - Religion",
             "template": "religion.md",
-            "bytes": 2934
+            "bytes": 2922
         },
         "sekten": {
             "title": "hbbk - Sekten",
             "template": "sekten.md",
-            "bytes": 2521
+            "bytes": 2509
         },
         "spiritualitaet": {
             "title": "hbbk - Spiritualität",
             "template": "spiritualitaet.md",
-            "bytes": 2063
+            "bytes": 2051
         },
         "stellen": {
             "title": "hbbk - Humanistisches Bildungs- und Begegnungszentrum Konstanz",
@@ -129,12 +129,12 @@
         "verschwoerungsideologie": {
             "title": "hbbk - Verschwörungs-Ideologie",
             "template": "verschwoerungsideologie.md",
-            "bytes": 2402
+            "bytes": 2390
         },
         "werte": {
             "title": "hbbk - Werte",
             "template": "werte.md",
-            "bytes": 2029
+            "bytes": 2017
         }
     },
     "events": {

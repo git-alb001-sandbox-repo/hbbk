@@ -13,7 +13,7 @@ template: 'default'
         <div class="container mx-auto max-w-6xl px-4 text-center text-xl gbs-petrol">
 
             <div class="text-left mt-5">
-                <a href="/#a-angebot">&amp;leftarrow; Zurück zur Übersicht</a>
+                <a href="/#a-angebot">← Zurück zur Übersicht</a>
             </div>
 
             <div class="relative flex items-center mt-10 md:mt-30 mb-16 max-w-md mx-auto">
@@ -91,15 +91,8 @@ template: 'default'
             </ul>
 
 
-    <div class="wave-shape" style="height:200px;"></div>
 
-    <footer class="w-full bg-gbs-petrol text-white py-3">
-        <div class="container mx-auto px-4 flex flex-col sm:flex-row justify-between text-left">
-            <p class="mb-2 sm:mb-0">© 2026 <a href="https://www.gbs-bodensee.de" target="_blank">GBS-Bodensee e.V.</a></p>
-            <div class="flex flex-col sm:flex-row items-start">
-                <a href="/pdf/datenschutzerklaerung.pdf" target="_blank" rel="noopener" class="text-white hover:underline mr-0 sm:mr-4">Datenschutzerklärung</a>
-            </div>
-        </div>
-    </footer>    <script src="/js/nav.js"></script>
+
+
 
 </div></main>
