@@ -1,53 +1,97 @@
-# TICKET-002 – Events: eine Seite, nur zukünftige Termine, "Ältere"-Archiv
+# TICKET-002 – Events: eine Seite, nur zukünftige Termine, "Ältere"-Archiv, "Events buchen" statisch
 
-- **Status:** backlog (Vorgaben stehen; Feinheiten nach TICKET-001-Inventur
-  und Design-Migration zu verfeinern)
-- **Datum:** 2026-12-31
-- **Autor:** Vibe (Andreas-Vorgabe 31.12.2026, bindend)
-- **Bearbeitung:** CLI-Agent; Abnahme durch Andreas
+- **Status:** backlog (verfeinert, umsetzungsreif nach Design-Migration)
+- **Datum:** 2026-12-31 (Version 2, Verfeinerung mit Andreas abgestimmt)
+- **Autor:** Vibe (Andreas-Vorgaben bindend); Bearbeitung: CLI-Agent, Abnahme durch Andreas
 
-## Vorgabe (Andreas)
+## Ausgangslage (aus TICKET-001-Inventur)
 
-Die bisherigen Events-Seiten der Altsite werden mit GLEICHEM Design zu EINER
-Events-Seite zusammengeführt:
+Die Altsite hat EINE Events-Seite (events.php, URL /events) mit DREI Tabs:
 
-1. Angezeigt werden automatisch nur noch ZUKÜNFTIGE Termine.
-2. Abgelaufene Termine verschwinden automatisch (kein manueller
-   Pflegeaufwand), bleiben aber über einen Link "Ältere" erreichbar
-   (Archiv-Ansicht, gleiches Design).
-3. Die Seite "Events buchen" wird eine STATISCHE Seite, getrennt von den
+| Altsite-Bestand | Datei | Umfang |
+|---|---|---|
+| Tab "Aktuelle Events" | inc/future-events.php | 12 Event-Cards |
+| Tab "Vergangene Events" | inc/past-events.php | 72 Event-Cards |
+| Tab "Events Buchen" | inc/book-events.php | Bilderbuchkino-Angebote + Vorträge mit mailto-Buchungslinks |
+
+Dazu: cal/ mit 60 ICS-Kalenderdateien ("In Kalender eintragen", je Event
+eine Datei), Preistabelle (8 € / 5 € / 0 €), YouTube-Hinweis,
+Newsletter-Formular, Programm-PDFs (Erstes/Zweites Halbjahr), Aufklapp-
+Elemente (▼ Mehr ... / more-less-btn).
+
+**Nicht migrieren:** inc/past-events_ohne_Eventlinks.php (29 Cards) wird
+von der Altsite nicht eingebunden (nicht referenzierte Altfassung). Sie
+bleibt nur in alt-site/ als Referenz liegen.
+
+## Vorgaben (Andreas, bindend)
+
+1. **Nur zukünftige Termine:** Die Events-Hauptseite zeigt automatisch nur
+   noch zukünftige Termine. Abgelaufene verschwinden automatisch, ohne
+   manuellen Pflegeaufwand.
+2. **"Ältere"-Link:** Abgelaufene Termine bleiben über einen Link "Ältere"
+   erreichbar (Archiv-Ansicht, gleiches Design).
+3. **"Events buchen"** wird eine eigene STATISCHE Seite, getrennt von den
    Events.
+4. **Design 1:1:** Optik der Event-Cards, Monats-Blöcke, Aufklapp-Elemente,
+   Preistabelle und Hinweis-Blöcke bleiben wie in der Altsite. EINZIGE
+   bewusste Abweichung: Die Tab-Leiste entfällt, weil ihre Funktion durch
+   die getrennten Seiten und den "Ältere"-Link ersetzt wird.
 
-## Fachlicher Lösungsweg (Statamic)
+## Umsetzung (Statamic)
 
-- Collection `events` mit Datumsfeld (Datum/Uhrzeit der Veranstaltung).
-  Monats-Gruppierung ("Januar 2027" usw.) und Darstellung der Altsite
-  beibehalten.
-- Events-Seite: Filter `future:today`, aufsteigend sortiert. Ein abgelaufener
-  Termin verschwindet damit automatisch von der Hauptseite.
-- "Ältere"-Link (unten auf der Events-Seite) auf eine Archiv-Ansicht:
-  Filter `past:today`, absteigend sortiert, gleiches Design.
-- "Events buchen": statischer Pages-Entry, unabhängig von der Collection.
+- **Eine Collection `events`** mit Datumsfeld (Datum + Uhrzeit). Es werden
+  ALLE 84 Events aus BEIDEN Partials migriert (future-events.php UND
+  past-events.php). Die Zuordnung Zukunft/Vergangenheit macht afterwards
+  allein das Datumsfeld, nicht die Altsite-Partialeinteilung.
+- **Events-Hauptseite (/events):** Filter `future:today`, aufsteigend
+  sortiert, Monats-Gruppierung wie Altsite. Enthält die globalen Blöcke der
+  Altsite (Preistabelle, YouTube-Hinweis, Newsletter, Programm-PDF-Links).
+- **Archiv-Seite ("Ältere"):** Filter `past:today`, absteigend sortiert,
+  gleiche Card-Optik. Unten auf der Events-Hauptseite ein "Ältere"-Link
+  dorthin (URL-Vorschlag: /events/aeltere, CLI entscheidet technisch).
+- **"Events buchen":** statischer Pages-Entry, Inhalt wortgetreu aus
+  inc/book-events.php inklusive der mailto-Buchungslinks, erreichbar über
+  einen Link von der Events-Seite (analog der bisherigen Tab-Erreichbarkeit).
+- **ICS:** je Event die Kalenderdatei anbieten wie in der Altsite
+  ("In Kalender eintragen"); nur wo in der Altsite eine ICS existiert.
+- **Bildpfad-Korrekturen:** Die dokumentierten Altsite-Bugs (img/STERBEN-1q
+  ohne Endung; Logo-Pfade ohne logos/-Unterordner) sind in der NEUEN Site
+  zu korrigieren. alt-site/ selbst bleibt unangetastet. Korrekturen als
+  Regeln in den Konverter (gbsbod-Lehre: Fixes nie nur in Einzeldateien,
+  sonst gehen sie bei Re-Konvertierung verloren).
+- **URL /events bleibt erhalten** (Nav-Link in inc/header.php zeigt dorthin).
 
-## Schritte (nach Design-Migration)
+## Schritte (nach Design-Migration; Design-Übernahme ist eigenes Ticket)
 
-1. Events-Inventur aus alt-site/: alle Events-Seiten und "Events buchen"
-   exakt identifizieren (Dateinamen aus docs/inhalts-inventur.md).
-2. Design der Events-Seite(n) 1:1 in das Statamic-Template übernehmen
-   (CSS, Monats-Blöcke, Aufklapp-Elemente, Buttons, Preistabelle).
-3. Collection + Blueprint anlegen, alle Events als Entries migrieren
-   (inkl. Datum, Inhalte wortgetreu).
-4. Zukunft-Filterung + "Ältere"-Link + statische "Events buchen"-Seite
-   umsetzen.
-5. Gerenderte Verifikation (Screenshot-Runde Desktop + mobil; Grenzfall:
-  Termin von heute).
+1. Optik aus alt-site/css/styles.css und den Event-Partials in das
+   Statamic-Template übernehmen (.tab, .event-title, .event-description,
+   .more-less-btn, Monats-Blöcke).
+2. Collection events + Blueprint anlegen (Einfachheitsprinzip: title,
+   Datum, ein Inhalt-Feld, ICS je Event).
+3. 84 Entries migrieren: wortgetreue Inhalte, Datum/Uhrzeit je Event aus
+   den Altsite-Angaben, Bildpfad-Korrekturen im Konverter.
+4. Hauptseite, Archiv-Seite, "Ältere"-Link und statische "Events buchen"-
+   Seite umsetzen.
+5. ICS-Anbindung je Event.
+6. Gerenderte Verifikation mit Screenshots (Desktop + mobil), Grenzfall:
+   Termin von heute.
 
 ## Akzeptanzkriterien
 
-- [ ] Events-Seite zeigt automatisch NUR zukünftige Termine (Design wie
-      Altsite).
-- [ ] Abgelaufene Termine verschwinden automatisch, ohne CP-Eingriff.
-- [ ] "Ältere"-Link führt zu den abgelaufenen Terminen (gleiches Design,
-      absteigend sortiert).
-- [ ] "Events buchen" ist eine statische Seite, getrennt von den Events.
-- [ ] Newsletter-/Programm-PDF-/Preis-Hinweise der Altsite bleiben erhalten.
+- [ ] /events zeigt automatisch NUR zukünftige Termine, aufsteigend, in
+      Altsite-Optik (Cards, Monats-Blöcke, Aufklapper, Preistabelle,
+      PDF-/Newsletter-/YouTube-Hinweise).
+- [ ] Abgelaufene Termine verschwinden automatisch, sobald ihr Datum
+      vorbei ist (ohne CP-Eingriff); Grenzfall "heute" geprüft und
+      dokumentiert.
+- [ ] "Ältere"-Link führt zum Archiv aller abgelaufenen Termine,
+      absteigend sortiert, gleiches Design.
+- [ ] Alle 84 Events als Entries migriert (wortgetreu); Orphan-Datei
+      nicht migriert.
+- [ ] "Events buchen" ist eine statische Seite mit mailto-Links 1:1,
+      getrennt von der Collection, von der Events-Seite verlinkt.
+- [ ] ICS-"In Kalender eintragen" funktioniert je Event wie in der
+      Altsite (wo ICS vorhanden).
+- [ ] Altsite-Bildpfad-Bugs in der neuen Site korrigiert (alt-site/
+      unangetastet).
+- [ ] URL /events erhalten; gerenderte Verifikation Desktop + mobil.
