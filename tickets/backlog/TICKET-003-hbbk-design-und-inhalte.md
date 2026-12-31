@@ -1,61 +1,138 @@
-# TICKET-003 – HBBK-Design und Inhalte aus der Altsite migrieren
+# TICKET-003 – Komplettes HBBK-Design und komplette Inhalte aus der Altsite
 
-- **Status:** backlog
+- **Status:** backlog (Version 2: erweitert auf die KOMPLETTE Site,
+  Andreas-Auftrag 31.12.2026)
 - **Datum:** 2026-12-31
-- **Autor:** Vibe (Andreas-Vorgabe); Bearbeitung: CLI-Agent, Abnahme durch Andreas
-- **Vorgänger:** TICKET-001 (Altsite/Inventur), TICKET-002 (technische Basis und Events-Logik)
+- **Autor:** Vibe (Andreas-Vorgaben bindend); Bearbeitung: CLI-Agent,
+  Abnahme durch Andreas
+- **Vorgänger:** TICKET-001 (alt-site/ + Inventur), TICKET-002
+  (technische Basis + Events-Logik)
 
-## Auftrag
+## Grundregel (bindend, Andreas-Stop 31.12.2026)
 
-Die in TICKET-002 geschaffene technische Statamic-Basis wird mit dem
-**HBBK-Design und den HBBK-Inhalten aus `alt-site/`** befüllt. Design und
-Inhalte aus `gbslvbw` dürfen nicht übernommen werden. `alt-site/` bleibt
-unangetastet und ist die alleinige optische/inhaltliche Referenz.
+Design UND Inhalt kommen AUSSCHLIESSLICH aus `alt-site/`. Kein gbs-Design,
+kein gbs-Inhalt, kein gbs-Template, kein gbs-Blueprint, auch nicht aus
+gbslvbw. Aus gbslvbw darf nur die bereits in TICKET-002 übernommene
+Installationstechnik genutzt werden. `alt-site/` bleibt unangetastet und
+ist die alleinige Referenz. EINZIGE bewusste Design-Abweichung: Die
+Tab-Leiste der Events-Seite entfällt; ihre Funktion übernehmen /events,
+/events-archiv und /events-buchen.
 
 ## Umfang
 
-1. **Design 1:1:** Event-Cards, Monats-Blöcke, Aufklapp-Elemente, Buttons,
-   Preistabelle und Hinweis-Blöcke aus `alt-site/css/styles.css` und den
-   Event-Partials in Statamic-Templates/Assets übernehmen. Die alte Tab-Leiste
-   entfällt; ihre Funktion ersetzen `/events`, `/events-archiv` und
-   `/events-buchen`.
-2. **84 Events migrieren:** alle 12 Cards aus `inc/future-events.php` und
-   alle 72 Cards aus `inc/past-events.php` wortgetreu inklusive Datum/Uhrzeit
-   und Inhalten. Die vorhandene Collection/Blueprint aus TICKET-002 verwenden.
-   Die Zuordnung aktuell/archiviert erfolgt allein über das Datumsfeld.
-3. **Orphan nicht migrieren:** `inc/past-events_ohne_Eventlinks.php` mit ihren
-   29 Cards bleibt nur als unveränderte Referenz in `alt-site/` liegen.
-4. **Events buchen:** statischen Pages-Entry mit dem Inhalt aus
-   `inc/book-events.php` einschließlich aller mailto-Buchungslinks wortgetreu
-   befüllen; von `/events` verlinken und von der Events-Collection trennen.
-5. **Globale Blöcke erhalten:** Preistabelle (8 € / 5 € / 0 €), YouTube-Hinweis,
-   Newsletter, Programm-PDF-Links (erstes/zweites Halbjahr) und sonstige
-   Hinweis-Inhalte der Altsite übernehmen.
-6. **ICS:** vorhandene Kalenderdateien aus `alt-site/cal/` zuordnen und je
-   Event genau dann „In Kalender eintragen“ anbieten, wenn die Altsite eine
-   ICS-Datei verlinkt. Das ICS-Feld und die Link-Ausgabe aus TICKET-002 nutzen.
-7. **Bildpfade:** dokumentierte Altsite-Fehler in der neuen Site korrigieren
-   (`img/STERBEN-1q` → vorhandene PNG-Datei; Logo-Pfade mit `logos/`-Ordner).
-   Korrekturen als wiederholbare Regeln im Migrationskonverter hinterlegen,
-   nicht nur in einzelnen Ergebnisdateien. `alt-site/` nicht verändern.
-8. **Verifikation:** vorhandene technische Tests weiter grün halten;
-   Vollständigkeit der 84 Events und Buchungslinks prüfen; gerenderte
-   Screenshots Desktop und mobil sowie den Grenzfall „Termin von heute“ mit
-   echten Inhalten wiederholen. `/events` bleibt erreichbar.
+### A. Design-Fundament (gilt für alle Seiten)
+
+1. `css/styles.css` inhaltlich UNVERÄNDERT übernehmen (Einbindungsweg,
+   z. B. Vite, ist technische Entscheidung der CLI).
+2. Layout 1:1 nachbauen aus `inc/head.php` (head, meta, Favicons,
+   manifest.webmanifest), `inc/header.php` (Desktop- UND Mobil-
+   Navigation) und `inc/footer.php` als Statamic-Layout/Partials.
+3. `js/` (1 Datei) übernehmen (Navigations-/Aufklapp-Funktionen).
+   Tab-Logik der Altsite entfällt ersatzlos zugunsten der drei
+   Events-Seiten.
+4. Favicon-Set übernehmen: favicon.ico, icon.svg, apple-touch-icon.png,
+   android-chrome-192x192.png, android-chrome-512x512.png,
+   manifest.webmanifest.
+5. Assets übernehmen: `img/` komplett (inkl. logos/ und tours/),
+   `pdf/` (inkl. Programmflyer), `rsc/`.
+
+### B. Events (Logik steht aus TICKET-002; jetzt Design + echte Inhalte)
+
+1. **84 Events wortgetreu migrieren:** alle 12 Cards aus
+   `inc/future-events.php` und alle 72 Cards aus `inc/past-events.php`,
+   jeweils mit Datum/Uhrzeit, Titeln, Beschreibungen, Aufklapp-Texten
+   (▼ Mehr ...), Eintrittspreisen und Links. Bestehende Collection/
+   Blueprint aus TICKET-002 verwenden; Zukunft/Vergangenheit entscheidet
+   allein das Datumsfeld.
+2. **Event-Card-Design 1:1** aus `alt-site/css/styles.css` und den
+   Partials (Monats-Blöcke mit deutschen Monatsnamen, event-title,
+   event-description, more-less-btn, Buttons).
+3. **Globale Blöcke erhalten** (Preistabelle 8 €/5 €/0 €, YouTube-Hinweis,
+   Newsletter-Formular, Programm-PDF-Links Erstes/Zweites Halbjahr) im
+   Altsite-Look auf der Events-Hauptseite.
+4. **Orphan nicht migrieren:** `inc/past-events_ohne_Eventlinks.php`
+   (29 Cards) bleibt nur als Referenz in `alt-site/` liegen.
+5. **Events buchen:** statischen Pages-Entry mit dem Inhalt aus
+   `inc/book-events.php` befüllen, alle mailto-Buchungslinks wortgetreu;
+   gleiche Optik, von /events verlinkt.
+6. **ICS:** vorhandene Dateien aus `cal/` den Events zuordnen und je
+   Event genau dann "In Kalender eintragen" anbieten, wenn die Altsite
+   eine ICS anbietet. ICS-Feld aus TICKET-002 nutzen.
+7. **Reservierungs-/Voranmelde-Funktion** (sendMail() aus inc/head.php)
+   funktionsfähig übernehmen.
+
+### C. Alle übrigen Seiten (24 weitere Root-Seiten)
+
+1. **Jede Altsite-Seite als Pages-Entry**, Slug = Altsite-URL:
+   index, begegnung, beratung, bibliothek, bildung, esoterik, ethik,
+   extremismus, kritisches-denken, lebenssinn, okkultismus,
+   pseudomedizin, pseudopaedagogik, pseudowissenschaft, religion, sekten,
+   spiritualitaet, stellen, team, themen, touren,
+   verschwoerungsideologie, werte, mitglied-werden (+ die drei
+   Events-Seiten aus B).
+   URL-Schema der Altsite (ohne Endung, z. B. /beratung) bleibt erhalten.
+2. **Einfachheitsprinzip:** jede Seite = EIN Markdown-Feld, Inhalte
+   wortgetreu, inklusive Überschriften, Listen, Links, eingebetteter
+   Bilder. Ausnahmen nur, wo technisch nötig (z. B. Startseite mit
+   dynamischen Event-Ankerlinks); jede Ausnahme im Vermerk dokumentieren.
+3. **themen.php** bleibt Übersichtsseite mit Links auf die 14
+   Themenseiten (esoterik bis werte), Struktur und Optik 1:1.
+4. **Startseite (index.php):** alle Abschnitte (Angerag/3 Bs, Events und
+   Meldungen, hbbk-Begegnungscafé, Leitbild, Kooperationen, Unterstützung,
+   Kontakt/Impressum) wortgetreu und im Altsite-Look.
+5. **Kontaktformular** der Startseite (Name, E-Mail-Adresse, Nachricht,
+   Checkbox "Datenschutzerklärung gelesen"): Felder und Optik 1:1,
+   FUNKTION übernehmen: Turnstile-Prüfung plus Mailversand. Umsetzungsweg
+   ist technische Entscheidung der CLI (z. B. Statamic-Formular mit
+   eigener Turnstile-Verifikation analog contact-form.php). Turnstile-
+   Schlüssel gehören in .env, NIEMALS committen. Erfolgsmeldung wie
+   Altsite.
+6. **PFLICHT: /mitglied-werden** bleibt unter exakt dieser URL erreichbar
+   (gbs-bodensee.de verlinkt darauf). Mitgliedswillige dürfen nach der
+   Umstellung nichts von der Umstellung merken.
+7. **Bildpfad-Korrekturen als Konverter-Regeln** (gbsbod-Lehre: Fixes in
+   den Konverter, nicht in Einzeldateien): img/STERBEN-1q → vorhandene
+   PNG-Datei; Logo-Referenzen ohne logos/-Unterordner → korrigierte Pfade.
+   Dokumentieren, welche Regeln wirken.
+8. **Titles:** je Seite den Altsite-<title> übernehmen. BEWUSSTE
+   Abweichung zur Abstimmung mit Andreas: index, themen, stellen und
+   touren tragen in der Altsite denselben generischen Titel. Vorschlag:
+   für diese 4 Seiten singuläre, inhaltsbasierte Titel als dokumentierte
+   Normalisierung. Andreas entscheidet; Standard = 1:1 wie Altsite.
+
+### D. Verifikation
+
+1. Gerenderte Screenshots ALLER Seiten Desktop + mobil, Side-by-Side
+   gegen die Altsite (alt-site/ bzw. Live-Site).
+2. Link-Check: Navigation (Desktop + Mobil), Footer-Links,
+   Themen-Übersicht, Event-Anker der Startseite, mailto-Buchungslinks,
+   ICS-Links, PDF-Links.
+3. Grenzfall "Termin von heute" mit echten Inhalten (Event verschwindet
+   rechtzeitig von /events, erscheint im Archiv).
+4. Kontaktformular-Testlauf (Turnstile + Test-Mailversand) in der VM.
+5. Vollständigkeit: 84 Events, alle 25 Altsite-Seiten, alle Assets
+   erreichbar.
+6. Feature-Tests aus TICKET-002 bleiben grün.
+7. Zwischenstände wie immer sofort committen (max. 30 Minuten);
+   Akzeptanzprüfung am Ende gegen DIESES Ticket.
 
 ## Akzeptanzkriterien
 
-- [ ] HBBK-Design entspricht der Altsite; kein GBS-Design oder GBS-Content
-      wurde übernommen.
-- [ ] Alle 84 Events sind wortgetreu als Entries migriert; die Orphan-Datei
-      wurde nicht migriert.
-- [ ] Zukunft/Archiv, Sortierung, Monatsgruppen und „Ältere“-Link funktionieren
-      mit echten Inhalten automatisch und im HBBK-Design.
-- [ ] „Events buchen“ ist eine separate statische Seite mit vollständigen
-      mailto-Links.
-- [ ] Preis-, YouTube-, Newsletter- und Programm-PDF-Hinweise sind erhalten.
-- [ ] ICS-Links funktionieren genau dort, wo die Altsite Kalenderdateien
-      anbietet.
-- [ ] Bildpfadkorrekturen sind als Konverter-Regeln dokumentiert und wirksam.
-- [ ] Technische Tests sowie Desktop-/Mobil-Screenshots und Heute-Grenzfall
-      sind erfolgreich dokumentiert.
+- [ ] Die komplette Site erscheint im Altsite-Design; kein gbs-Element
+      (Design, Inhalt, Template, Blueprint) ist übernommen.
+- [ ] Alle 25 Altsite-Seiten sind unter ihren Altsite-URLs erreichbar,
+      Inhalte wortgetreu; /mitglied-werden funktioniert unter gleicher
+      URL.
+- [ ] Alle 84 Events migriert; Zukunft/Archiv/Ältere-Link,
+      Monatsblöcke, Aufklapper, Buttons im Altsite-Look und automatisch;
+      Orphan nicht migriert.
+- [ ] Events buchen: statische Seite mit allen mailto-Links, getrennt
+      von der Collection.
+- [ ] Preistabelle, YouTube-Hinweis, Newsletter und Programm-PDF-Links
+      erhalten.
+- [ ] ICS-Links genau dort, wo die Altsite sie anbietet.
+- [ ] Kontaktformular und Reservierungs-/Voranmeldefunktion funktionieren
+      (Turnstile + Mailversand nachgewiesen); Schlüssel nur in .env.
+- [ ] Bildpfad-Fixes wirken als dokumentierte Konverter-Regeln.
+- [ ] Screenshots aller Seiten (Desktop + mobil), Link-Check,
+      Heute-Grenzfall und TICKET-002-Tests grün dokumentiert.
