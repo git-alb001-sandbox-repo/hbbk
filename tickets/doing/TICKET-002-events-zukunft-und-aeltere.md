@@ -1,8 +1,15 @@
 # TICKET-002 – Events: eine Seite, nur zukünftige Termine, "Ältere"-Archiv, "Events buchen" statisch
 
-- **Status:** backlog (verfeinert, umsetzungsreif nach Design-Migration)
+- **Status:** doing (technische Basis und Events-Logik; HBBK-Design und
+  Inhalte werden in TICKET-003 migriert)
 - **Datum:** 2026-12-31 (Version 2, Verfeinerung mit Andreas abgestimmt)
 - **Autor:** Vibe (Andreas-Vorgaben bindend); Bearbeitung: CLI-Agent, Abnahme durch Andreas
+
+> **Aktueller Arbeitsauftrag (neuere Andreas-Vorgabe):** TICKET-002 umfasst
+> die technische Statamic-Basis und die Events-Logik mit Test-Fixtures.
+> HBBK-Design und echte Inhalte – einschließlich der 84 Events, Buchungstexte
+> und ICS-Zuordnungen – werden in TICKET-003 migriert. Die folgenden
+> fachlichen Anforderungen bleiben dafür verbindlich.
 
 ## Ausgangslage (aus TICKET-001-Inventur)
 
