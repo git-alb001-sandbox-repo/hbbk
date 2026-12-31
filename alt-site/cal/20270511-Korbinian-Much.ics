@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hbbk Bodensee//Vortragskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:vortrag-2027-05-11@hbbk-bodensee.org
+DTSTAMP:20261225T183236Z
+DTSTART;TZID=Europe/Berlin:20270511T190000
+DTEND;TZID=Europe/Berlin:20270511T210000
+SUMMARY:hbbk-Vortrag Korbinian Much: Was bleibt vom Exegeten? 200 Jahre Bib
+ elwissenschaft im Spiegel Künstlicher Intelligenz
+LOCATION:hbbk Konstanz\, Zähringerplatz 32\, 78464 Konstanz\, Deutschland
+DESCRIPTION:Vortrag von Korbinian Much (Dipl. Kath. Theologie\, M.A. Applie
+ d Artificial Intelligence): Algorithmen identifizieren dieselben Textschi
+ chten im Pentateuch\, die 200 Jahre historisch-kritische Exegese erarbeit
+ et haben - ohne theologisches Vorwissen\, ohne Sprachkenntnisse\, in Seku
+ nden. Der Vortragende entwickelt ein Stufenmodell\, das zeigt\, wie masch
+ inelle Verfahren klassische exegetische Methoden schrittweise ersetzen.\n
+ Eintritt: 8 EUR (Normalpreis)\, 5 EUR (Schüler/Studenten/Azubis und Vere
+ insmitglieder)\, frei für Premium-Vereinsmitglieder und Presse.\nHinweis
+ : Die Vorträge werden zur Veröffentlichung auf dem YouTube-Kanal des hb
+ bk gefilmt.
+URL:https://hbbk-bodensee.org/events#vortrag-2027-05-11
+STATUS:CONFIRMED
+CATEGORIES:Vortrag
+END:VEVENT
+END:VCALENDAR

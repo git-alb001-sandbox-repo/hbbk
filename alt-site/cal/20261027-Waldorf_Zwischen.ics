@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gbs-bodensee.de//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d4c0ab4f-a1bd-4d3f-aa28-af49b330cbac@ics-generator
+DTSTAMP:20260125T201324Z
+DTSTART;TZID=Europe/Berlin:20261027T190000
+DTEND;TZID=Europe/Berlin:20261027T210000
+URL:https://hbbk-bodensee.org/events
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Waldorf: Zwischen Pädagogik und Esoterik (Isabell Schulz)
+TRIGGER:-PT1H
+END:VALARM
+SUMMARY:Waldorf: Zwischen Pädagogik und Esoterik (Isabell Schulz)
+DESCRIPTION:Vortrag: Anthroposophie und Waldorfpädagogik – Hintergründe
+ \, Kritik und Perspektiven\; Eintritt: 8 € (5 € ermäßigt).
+LOCATION:Humanistisches Bildungs- und Begegnungszentrum Konstanz (hbbk)\nZ
+ ähringerplatz 32\, 78464 Konstanz\, Deutschland
+END:VEVENT
+END:VCALENDAR

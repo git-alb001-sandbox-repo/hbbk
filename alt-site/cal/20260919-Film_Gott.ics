@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gbs-bodensee.de//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c0a3676c-86dd-438c-9ad1-0f59c725dc99@ics-generator
+DTSTAMP:20260624T120000Z
+DTSTART;TZID=Europe/Berlin:20260919T140000
+DTEND;TZID=Europe/Berlin:20260919T160000
+SUMMARY:„GOTT“ und der ärztlich assistierte Suizid – Filmvorführung
+DESCRIPTION:Kinofilm „GOTT“ von Ferdinand von Schirach\n\nEintritt: 8 € / 5 € Zebra Kino Konstanz, gbs-Bodensee e. V., Deutsche Gesellschaft für Humanes Sterben (DGHS).\nim Zebra Kino e.V., Joseph-Belli-Weg 5, 78467 Konstanz.\n\nAnschließend Diskussion mit Ursula Bonnekoh (DGHS-Präsidiumsmitglied)
+LOCATION:Zebra Kino e.V., Joseph-Belli-Weg 5, 78467 Konstanz
+ORGANIZER:mailto:info@gbs-bodensee.de
+END:VEVENT
+END:VCALENDAR

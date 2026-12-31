@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gbs-bodensee.de//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6b8cf1a6-67e0-45e7-b672-a5900424c76f@ics-generator
+DTSTAMP:20260125T201324Z
+DTSTART;TZID=Europe/Berlin:20260310T190000
+DTEND;TZID=Europe/Berlin:20260310T210000
+URL:https://hbbk-bodensee.org/events
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pietkong (Bernd Fleißner)
+TRIGGER:-PT1H
+END:VALARM
+SUMMARY:Pietkong (Bernd Fleißner)
+DESCRIPTION:Vortrag: Kritische Auseinandersetzung mit der evangelikalen Bew
+ egung. Der Referent zeichnet Entstehung\, religiöse Annahmen und gesellsc
+ haftliche Konsequenzen der Bewegung nach und diskutiert aktuelle Strategie
+ n der Ansprache und der Prävention. Eintritt: 8 € (5 € ermäßigt\; f
+ rei für Premium-Mitglieder).
+LOCATION:Humanistisches Bildungs- und Begegnungszentrum Konstanz (hbbk)\nZ
+ ähringerplatz 32\, 78464 Konstanz\, Deutschland
+END:VEVENT
+END:VCALENDAR

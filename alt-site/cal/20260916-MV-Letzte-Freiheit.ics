@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gbs-bodensee.de//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:offene-mitgliederversammlung-infoabend-20260916@ics-generator
+DTSTAMP:20260826T120000Z
+DTSTART;TZID=Europe/Berlin:20260916T180000
+DTEND;TZID=Europe/Berlin:20260916T200000
+SUMMARY:Offene Mitgliederversammlung & Infoabend – Letzte Freiheit e.V.
+DESCRIPTION:Letzte Freiheit e.V. im hbbk - Mitgliederversammlung mit Abstimmungen & Infoabend.
+LOCATION:Konstanz
+ORGANIZER:mailto:info@letzte-freiheit.de
+END:VEVENT
+END:VCALENDAR

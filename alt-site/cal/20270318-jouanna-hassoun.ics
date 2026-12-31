@@ -1,0 +1,53 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hbbk Bodensee//Vortragskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:STANDARD
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+TZNAME:CET
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+TZNAME:CEST
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:vortrag-2027-03-18-jouanna-hassoun@hbbk-bodensee.org
+DTSTAMP:20261226T120000Z
+DTSTART;TZID=Europe/Berlin:20270318T190000
+DTEND;TZID=Europe/Berlin:20270318T210000
+SUMMARY:Vortrag Jouanna Hassoun: Israel und Palästina - Wie bleiben wir menschli
+ ch\, wenn die Welt sich spaltet?
+LOCATION:hbbk - Humanistisches Bildungs- und Begegnungszentrum\, Zähringerplat
+ z 32b\, 78464 Konstanz
+DESCRIPTION:Ein Gespräch über Schmerz\, Menschlichkeit\, humanitäre Verantwo
+ rtung und die Herausforderung\, trotz allem Brücken zu bauen.\n\nJouanna Hass
+ oun gibt Einblicke in ihre langjährige politische Bildungsarbeit und die hum
+ anitäre Arbeit von Transaidency. Im Mittelpunkt steht die Frage\, wie wir auc
+ h in Zeiten von Krieg und gesellschaftlicher Spaltung für die universelle G
+ eltung der Menschenrechte einstehen können.\n\nReferentin: Jouanna Hassoun i
+ st deutsch-palästinensische Menschenrechtsaktivistin\, Autorin\, politische 
+ Bildnerin sowie Mitgründerin und Geschäftsführerin von Transaidency e. V.\n
+ \nEintritt: 8 Euro (ermäßigt 5 Euro für Schüler/Studenten/Azubis und Verein
+ smitglieder\, Premium-Vereinsmitglieder und Presse frei).\n\nHinweis: Die Vo
+ rträge werden zur späteren Veröffentlichung auf dem YouTube-Kanal des hbbk g
+ efilmt.\n\nQuelle: https://hbbk-bodensee.org/events#vortrag-2027-03-18
+URL:https://hbbk-bodensee.org/events#vortrag-2027-03-18
+STATUS:CONFIRMED
+CATEGORIES:VORTRAG
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vortrag Jouanna Hassoun im hbbk Konstanz
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

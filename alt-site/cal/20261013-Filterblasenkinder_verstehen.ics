@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gbs-bodensee.de//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dffb9a07-1d38-4645-a663-08a672ac434c@ics-generator
+DTSTAMP:20260125T201324Z
+DTSTART;TZID=Europe/Berlin:20261013T190000
+DTEND;TZID=Europe/Berlin:20261013T210000
+URL:https://hbbk-bodensee.org/events
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Filterblasenkinder verstehen und unterstützen (Dr. Sarah Pohl)
+TRIGGER:-PT1H
+END:VALARM
+SUMMARY:Filterblasenkinder verstehen und unterstützen (Dr. Sarah Pohl)
+DESCRIPTION:Vortrag: Unterstützung für Kinder in Filterblasen\, Erziehung
+ sfragen und pädagogische Konzepte\; Eintritt: 8 € (5 € ermäßigt).
+LOCATION:Humanistisches Bildungs- und Begegnungszentrum Konstanz (hbbk)\nZ
+ ähringerplatz 32\, 78464 Konstanz\, Deutschland
+END:VEVENT
+END:VCALENDAR

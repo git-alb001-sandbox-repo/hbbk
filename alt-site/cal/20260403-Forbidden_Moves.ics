@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gbs-bodensee.de//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8ef3c373-fd86-4a28-ade2-91dca1bc1485@ics-generator
+DTSTAMP:20260125T201324Z
+DTSTART;TZID=Europe/Berlin:20260403T220000
+DTEND;TZID=Europe/Berlin:20260404T050000
+URL:https://hbbk-bodensee.org/events
+SUMMARY:Forbidden Moves / Tanzparty an Karfreitag
+DESCRIPTION:Wenn andere schweigen, tanzt du hier frei. Die einzige legale Tanzfläche in Konstanz am Karfreitag.\nErhalte den humanistischen Tanzsegen, tauche ein in kontroverse Diskussionen über Freiheit vor Dogmen und feiere mit House und groovigem Techno als Ausdruck deiner Selbstbestimmung.
+LOCATION:Kantine KN\nSiehe https://www.kantine-kn.de/kontakt/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Forbidden Moves / Tanzparty an Karfreitag
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
+

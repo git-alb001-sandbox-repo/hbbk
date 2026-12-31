@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gbs-bodensee.de//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e606252c-c1fa-427c-83ec-2703bda85f69@ics-generator
+DTSTAMP:20260125T201324Z
+DTSTART;TZID=Europe/Berlin:20260324T190000
+DTEND;TZID=Europe/Berlin:20260324T210000
+URL:https://hbbk-bodensee.org/events
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Die offene Zukunft und ihre Freunde (Florian Chefai)
+TRIGGER:-PT1H
+END:VALARM
+SUMMARY:Die offene Zukunft und ihre Freunde (Florian Chefai)
+DESCRIPTION:Klimakatastrophe\, KI-Apokalypse\, Kriege – die Welt erschein
+ t bedrohlich. Der Vortrag fragt\, ob und wie realistische Zukunftsmodelle 
+ aussehen können\, welche Rolle Unsicherheit und kritischer Rationalismus 
+ spielen und welche narrativen Strategien es gibt\, Zuversicht und Handlung
+ sfähigkeit zu fördern. Eintritt: 8 € (5 € ermäßigt).
+LOCATION:Humanistisches Bildungs- und Begegnungszentrum Konstanz (hbbk)\nZ
+ ähringerplatz 32\, 78464 Konstanz\, Deutschland
+END:VEVENT
+END:VCALENDAR

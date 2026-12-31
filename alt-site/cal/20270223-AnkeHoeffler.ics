@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hbbk Konstanz//Vortrag//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:vortrag-2027-02-23@hbbk-bodensee.org
+DTSTAMP:20261103T120000Z
+DTSTART;TZID=Europe/Berlin:20270223T190000
+DTEND;TZID=Europe/Berlin:20270223T210000
+SUMMARY:Vortrag Prof. Dr. Anke Hoeffler: Die unterschätzte Gewalt
+DESCRIPTION:Was die Daten über Krieg\\, Alltag und Familie verraten.\n\nKriege und
+  Terroranschläge beherrschen die Schlagzeilen – doch die meisten Menschen erl
+ eben Gewalt nicht im Krieg\\, sondern im Alltag\\, in der Partnerschaft und s
+ chon in der Kindheit. Anke Hoeffler stellt zentrale Ergebnisse aus "Worse than
+  War" vor (gemeinsam mit James Fearon verfasst) und zeigt\\, welche Präventions
+ ansätze tatsächlich wirken.\n\nEintritt: 8 € (5 € Schüler/Studenten/Azubis u
+ nd Vereinsmitglieder\\, frei für Premium-Mitglieder und Presse).\n\nEs wird für
+  die spätere Veröffentlichung auf dem YouTube-Kanal gefilmt.\n\nhttps://hbbk-b
+ odensee.org/events#vortrag-2027-02-23
+LOCATION:Humanistisches Bildungs- und Begegnungszentrum Konstanz (hbbk)\nZähr
+ ingerplatz 32\n78464 Konstanz
+URL:https://hbbk-bodensee.org/events#vortrag-2027-02-23
+END:VEVENT
+END:VCALENDAR

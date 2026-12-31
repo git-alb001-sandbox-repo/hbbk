@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gbs-bodensee.de//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d1a3f7e2-6c8b-4e5a-8f1c-9d4e0a1b2c3d@ics-generator
+DTSTAMP:20260125T201324Z
+DTSTART;TZID=Europe/Berlin:20260423T190000
+DTEND;TZID=Europe/Berlin:20260423T210000
+URL:https://hbbk-bodensee.org/events
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kirche des Fliegenden Spaghettimonsters
+TRIGGER:-PT1H
+END:VALARM
+SUMMARY:Kirche des Fliegenden Spaghettimonsters
+DESCRIPTION:Vortrag: Kirche des Fliegenden Spaghettimonsters, Vortrag mit Holger Ahrens. Eintritt: 8 € (5 € ermäßigt).
+LOCATION:Humanistisches Bildungs- und Begegnungszentrum Konstanz (hbbk)\nZähringerplatz 32, 78464 Konstanz, Deutschland
+END:VEVENT
+END:VCALENDAR

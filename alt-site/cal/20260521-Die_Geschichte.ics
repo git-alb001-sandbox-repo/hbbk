@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gbs-bodensee.de//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:49d88d06-d718-4c3e-9f84-888279d31102@ics-generator
+DTSTAMP:20260125T201324Z
+DTSTART;TZID=Europe/Berlin:20260521T160000
+DTEND;TZID=Europe/Berlin:20260521T163000
+URL:https://hbbk-bodensee.org/events
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Die Geschichte vom frechen Hund (hbbkids Bilderbuchkino)
+TRIGGER:-PT1H
+END:VALARM
+SUMMARY:Die Geschichte vom frechen Hund (hbbkids Bilderbuchkino)
+DESCRIPTION:Bilderbuchkino: 'Die Geschichte vom frechen Hund' – für Kind
+ er von 3–6 Jahren\; Dauer ca. 30 Minuten\; Eintritt frei.
+LOCATION:Humanistisches Bildungs- und Begegnungszentrum Konstanz (hbbk)\nZ
+ ähringerplatz 32\, 78464 Konstanz\, Deutschland
+END:VEVENT
+END:VCALENDAR

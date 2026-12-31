@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gbs-bodensee.de//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1b5d3864-14fb-43c5-bbd1-3344ea5d7f4d@ics-generator
+DTSTAMP:20260125T201324Z
+DTSTART;TZID=Europe/Berlin:20260714T190000
+DTEND;TZID=Europe/Berlin:20260714T210000
+URL:https://hbbk-bodensee.org/events
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Gemeinsam gegen die moderne Welt (Sebastian Schnelle)
+TRIGGER:-PT1H
+END:VALARM
+SUMMARY:Gemeinsam gegen die moderne Welt (Sebastian Schnelle)
+DESCRIPTION:Vortrag/Lesung: Schnittmengen zwischen Neuer Rechter\, Alt-Righ
+ t und Islamismus\; Analyse ideologischer Gemeinsamkeiten und Auswirkungen 
+ auf Demokratie. Eintritt: 8 € (5 € ermäßigt).
+LOCATION:Humanistisches Bildungs- und Begegnungszentrum Konstanz (hbbk)\nZ
+ ähringerplatz 32\, 78464 Konstanz\, Deutschland
+END:VEVENT
+END:VCALENDAR

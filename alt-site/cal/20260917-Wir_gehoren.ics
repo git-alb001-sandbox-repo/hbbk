@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gbs-bodensee.de//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9a9b0a7f-fd1b-4dbf-b4d6-08448e8ffba3@ics-generator
+DTSTAMP:20260125T201324Z
+DTSTART;TZID=Europe/Berlin:20260917T160000
+DTEND;TZID=Europe/Berlin:20260917T163000
+URL:https://hbbk-bodensee.org/events
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wir gehören dazu! (hbbkids Bilderbuchkino)
+TRIGGER:-PT1H
+END:VALARM
+SUMMARY:Wir gehören dazu! (hbbkids Bilderbuchkino)
+DESCRIPTION:Bilderbuchkino: 'Wir gehören dazu!' – für Kinder\; Eintritt
+  frei.
+LOCATION:Humanistisches Bildungs- und Begegnungszentrum Konstanz (hbbk)\nZ
+ ähringerplatz 32\, 78464 Konstanz\, Deutschland
+END:VEVENT
+END:VCALENDAR

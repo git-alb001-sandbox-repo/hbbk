@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gbs-bodensee.de//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fb81ad20-0c26-4cfa-a7e5-5e33afee9b67@ics-generator
+DTSTAMP:20260125T201324Z
+DTSTART;TZID=Europe/Berlin:20260130T190000
+DTEND;TZID=Europe/Berlin:20260130T210000
+URL:https://hbbk-bodensee.org/events
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Alles Schwurbler oder einfach psychisch gestört? Eine differen
+ zierte Betrachtung pseudowissenschaftlicher Überzeugungen
+TRIGGER:-PT1H
+END:VALARM
+SUMMARY:Alles Schwurbler oder einfach psychisch gestört? Eine differenzier
+ te Betrachtung pseudowissenschaftlicher Überzeugungen
+DESCRIPTION:Eine differenzierte Betrachtung pseudowissenschaftlicher Überz
+ eugungen: Warum glauben manche Menschen absurde Dinge und warum halten sie
+  hartnäckig daran fest? Der Vortrag nähert sich der Frage aus klinisch-p
+ sychologischer Sicht\, diskutiert Persönlichkeitsmerkmale\, soziokulturel
+ le Einflüsse\, kognitive Verzerrungen und praktische Konsequenzen für Au
+ fklärung und Therapie. Eintritt: 5 € (frei für Premium-Mitglieder).
+LOCATION:Humanistisches Bildungs- und Begegnungszentrum Konstanz (hbbk)\nZ
+ ähringerplatz 32\, 78464 Konstanz\, Deutschland
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gbs-bodensee.de//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a8a6efde-c641-4bc4-a9d3-0b55145f8f70@ics-generator
+DTSTAMP:20260125T201324Z
+DTSTART;TZID=Europe/Berlin:20260622T190000
+DTEND;TZID=Europe/Berlin:20260622T210000
+URL:https://hbbk-bodensee.org/events
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:20 Jahre hpd\, Was ist säkularer Journalismus? (Gisa Bodenstei
+ n)
+TRIGGER:-PT1H
+END:VALARM
+SUMMARY:20 Jahre hpd\, Was ist säkularer Journalismus? (Gisa Bodenstein)
+DESCRIPTION:Vortrag: '20 Jahre hpd – Was ist säkularer Journalismus?' Ei
+ nblick in Recherche\, Publizistik und Herausforderungen säkularer Medien.
+  Eintritt: 8 € (5 € ermäßigt).
+LOCATION:Humanistisches Bildungs- und Begegnungszentrum Konstanz (hbbk)\nZ
+ ähringerplatz 32\, 78464 Konstanz\, Deutschland
+END:VEVENT
+END:VCALENDAR

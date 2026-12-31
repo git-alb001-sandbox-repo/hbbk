@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gbs-bodensee.de//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d5e39ace-75c1-44e8-814f-7e56f3f8a11b@ics-generator
+DTSTAMP:20260125T201324Z
+DTSTART;TZID=Europe/Berlin:20260409T160000
+DTEND;TZID=Europe/Berlin:20260409T163000
+URL:https://hbbk-bodensee.org/events
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wo bitte geht s zu Gott? (hbbkids Bilderbuchkino)
+TRIGGER:-PT1H
+END:VALARM
+SUMMARY:Wo bitte geht s zu Gott? (hbbkids Bilderbuchkino)
+DESCRIPTION:Bilderbuchkino: 'Wo bitte geht's zu Gott?' – für Kinder ab 6
+ \, eine humorvolle Suche nach religiösen Antworten\; Dauer ca. 30 Minuten
+ \, Eintritt frei.
+LOCATION:Humanistisches Bildungs- und Begegnungszentrum Konstanz (hbbk)\nZ
+ ähringerplatz 32\, 78464 Konstanz\, Deutschland
+END:VEVENT
+END:VCALENDAR

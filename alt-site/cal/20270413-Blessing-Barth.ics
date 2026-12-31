@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hbbk-bodensee.org//Events//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:vortrag-2027-04-13@hbbk-bodensee.org
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Berlin:20270413T190000
+DTEND;TZID=Europe/Berlin:20270413T210000
+SUMMARY;LANGUAGE=de:Vortrag hbbk: KI-Systeme und Kritisches Denken - Plau
+ sibel ist nicht dasselbe wie wahr
+LOCATION;LANGUAGE=de:hbbk - Humanistisches Bildungs- und Begegnungszentru
+ m\, Konstanz
+URL:https://hbbk-bodensee.org/events#vortrag-2027-04-13
+DESCRIPTION;LANGUAGE=de:Vortrag von Andreas Blessing und Philip Barth: 'K
+ I-Systeme und Kritisches Denken - Plausibel ist nicht dasselbe wie wahr'
+ .\n\nKI-Systeme liefern in Sekunden Antworten\, die flüssig und überze
+ ugend klingen. Aber plausibel ist nicht dasselbe wie wahr. Der Vortrag z
+ eigt\, wie man mit KI kritisch denkt\, wie man über KI kritisch denkt u
+ nd wie man ihren Output prüft\, statt ihm einfach zu glauben. Und er st
+ ellt die unbequeme Frage: Macht KI uns klüger oder nur bequemer?\n\nAnd
+ reas Blessing: promovierter Psychologe\, Neuropsychologe und Psychothera
+ peut\, eigene Praxis. Philip Barth: promovierter Biologe und Physiker\, 
+ ETH Zürich (Curriculumsentwicklung).\n\nEintritt: 8 € (5 € Schüler
+ /Studenten/Azubis/Vereinsmitglieder\, frei für Premium-Mitglieder und P
+ resse). Der Vortrag wird zur späteren Veröffentlichung auf dem YouTube
+ -Kanal des hbbk aufgezeichnet.\n\nEndzeit ca. 21:00 Uhr\n\n
+ https://hbbk-bodensee.org/events#vort
+ rag-2027-04-13
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR

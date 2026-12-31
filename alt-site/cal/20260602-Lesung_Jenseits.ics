@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gbs-bodensee.de//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dd60ba51-f33d-4668-9d6c-d96cbdd0632d@ics-generator
+DTSTAMP:20260125T201324Z
+DTSTART;TZID=Europe/Berlin:20260602T190000
+DTEND;TZID=Europe/Berlin:20260602T210000
+URL:https://hbbk-bodensee.org/events
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lesung: Jenseits von Woke und Böse (Dr. Nikil Mukerji & Stefan
+ ie Weig)
+TRIGGER:-PT1H
+END:VALARM
+SUMMARY:Lesung: Jenseits von Woke und Böse (Dr. Nikil Mukerji & Stefanie W
+ eig)
+DESCRIPTION:Lesung und Diskussion: 'Jenseits von Woke und Böse' – Debatt
+ en um Woke und Gegenstrategien\; Vortrag mit anschließender Diskussion. E
+ intritt: 8 € (5 € ermäßigt).
+LOCATION:Humanistisches Bildungs- und Begegnungszentrum Konstanz (hbbk)\nZ
+ ähringerplatz 32\, 78464 Konstanz\, Deutschland
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gbs-bodensee.de//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c0a3676c-84fd-438c-9ad1-0f49c725cd99@ics-generator
+DTSTAMP:20260125T201324Z
+DTSTART;TZID=Europe/Berlin:20260512T190000
+DTEND;TZID=Europe/Berlin:20260512T210000
+URL:https://hbbk-bodensee.org/events
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Gnadenlos Deutsch (Lesung Helmut Ortner)
+TRIGGER:-PT1H
+END:VALARM
+SUMMARY:Gnadenlos Deutsch (Lesung Helmut Ortner)
+DESCRIPTION:Lesung: 'Gnadenlos Deutsch' – Essays über Täter\, Helfer un
+ d Zuschauer in der NS-Zeit\; Reflexionen zur Erinnerungskultur und Gegenwa
+ rt. Eintritt: 8 € (5 € ermäßigt).
+LOCATION:Humanistisches Bildungs- und Begegnungszentrum Konstanz (hbbk)\nZ
+ ähringerplatz 32\, 78464 Konstanz\, Deutschland
+END:VEVENT
+END:VCALENDAR

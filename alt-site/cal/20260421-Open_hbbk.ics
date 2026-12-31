@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gbs-bodensee.de//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8ef3c373-fd86-4a28-ade2-91dca1bc1485@ics-generator
+DTSTAMP:20260125T201324Z
+DTSTART;TZID=Europe/Berlin:20260421T190000
+DTEND;TZID=Europe/Berlin:20260421T210000
+URL:https://hbbk-bodensee.org/events
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Open hbbk / Quartalstreff der GBS Bodensee
+TRIGGER:-PT1H
+END:VALARM
+SUMMARY:Open hbbk / Quartalstreff der GBS Bodensee
+DESCRIPTION:Open hbbk: Quartalstreff des Vereins GBS-Bodensee e.V. – Mitg
+ liederversammlung\, danach gemeinsames Essen und Austausch\; Gelegenheit\,
+  die Arbeit des Vereins kennenzulernen.
+LOCATION:Humanistisches Bildungs- und Begegnungszentrum Konstanz (hbbk)\nZ
+ ähringerplatz 32\, 78464 Konstanz\, Deutschland
+END:VEVENT
+END:VCALENDAR
