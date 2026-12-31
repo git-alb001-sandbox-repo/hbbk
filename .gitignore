@@ -1,0 +1,13 @@
+# Betriebs-/Temporärdateien
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+
+# Deploy-Pakete niemals committen
+*.tar.gz
+*.zip
+
+# Die statamic-site bringt ihre eigene .gitignore mit
+# (vendor, node_modules, .env, storage, public/build etc.)
