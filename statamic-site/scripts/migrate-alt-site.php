@@ -193,6 +193,22 @@ function recordFix(array &$report, string $from, string $to): void
 
 function normalizeUrl(string $url, string $source, array &$report): string
 {
+    $absoluteFixes = [
+        // The visible link text identifies the 11.11.2025 lecture. Use its
+        // unambiguous detail route instead of the duplicated legacy anchor.
+        'https://hbbk-bodensee.org/events#criminal' => '/event/criminal-2',
+    ];
+    if (isset($absoluteFixes[$url])) {
+        $key = $url.' -> '.$absoluteFixes[$url];
+        // Event panels pass through normalization several times; report the
+        // content correction once rather than once per migration pass.
+        if (! isset($report['url_fixes'][$key])) {
+            recordFix($report, $url, $absoluteFixes[$url]);
+        }
+
+        return $absoluteFixes[$url];
+    }
+
     if ($url === '' || preg_match('/^(?:[a-z][a-z0-9+.-]*:|\/\/|#|\?)/i', $url)) {
         return $url;
     }
@@ -471,11 +487,34 @@ HTML;
     $after->parentNode->insertBefore($doc->importNode($node, true), $after->nextSibling);
 }
 
+function normalizeBookingRecipients(DOMDocument $doc, array &$report): void
+{
+    foreach (xpath($doc)->query('//a[starts-with(@href, "mailto:")]') as $link) {
+        $url = $link->getAttribute('href');
+        $fixed = preg_replace(
+            '/^mailto:info@hbbk-bodensee(?=\?|$)/i',
+            'mailto:info@hbbk-bodensee.org',
+            $url,
+            1,
+            $count
+        );
+        if ($count) {
+            $link->setAttribute('href', $fixed);
+            recordFix($report, 'mailto:info@hbbk-bodensee', 'mailto:info@hbbk-bodensee.org');
+        }
+    }
+}
+
 function migrateEventsPage(string $slug, string $source, string $site, array &$report): void
 {
     $rendered = renderPhp($source.'/events.php');
     $doc = document(repairLegacyEventHtml($rendered['html']));
     normalizeDocument($doc, $source, $report);
+    if ($slug === 'events-buchen') {
+        // Andreas explicitly approved this technical recipient correction;
+        // all visible booking text and every subject/body remain untouched.
+        normalizeBookingRecipients($doc, $report);
+    }
     $xp = xpath($doc);
 
     foreach (iterator_to_array($xp->query('//button[@data-tab]/parent::div')) as $tabBar) {
@@ -594,8 +633,9 @@ function migrateEventCards(string $type, string $source, string $site, array &$r
             $date = sprintf('%s-%s-%s %s:%s:00', $dateMatch[3], $dateMatch[2], $dateMatch[1], $dateMatch[4], $dateMatch[5]);
         } elseif (preg_match('/(\d{2})\.(\d{2})\.(\d{4})/s', $header, $dateMatch)) {
             // "Sterben ohne Gott" explicitly says that its time will be
-            // supplied later. Midnight is only a technical sorting/filtering
-            // value; the visible card and its unknown-time notice stay intact.
+            // supplied later. Andreas approved retaining midnight as the
+            // technical sorting/filtering value; the visible card and its
+            // unknown-time notice stay intact and a boundary test locks it.
             $date = sprintf('%s-%s-%s 00:00:00', $dateMatch[3], $dateMatch[2], $dateMatch[1]);
             $report['warnings'][] = "$type card $number ($anchor): no visible time; technical date value set to 00:00.";
         } else {
@@ -620,6 +660,9 @@ function migrateEventCards(string $type, string $source, string $site, array &$r
             $report['warnings'][] = "$type card $number: anchor missing; generated from title/date.";
         }
 
+        // Keep the legacy anchor as public slug even if its embedded date is
+        // wrong. Existing external links must not break; the actual event
+        // date above and the dated filename remain authoritative.
         $slug = slugify($anchor);
         if (isset($usedSlugs[$slug])) {
             $usedSlugs[$slug]++;
@@ -701,6 +744,36 @@ function cleanPreviousEventFiles(string $reportPath, string $site): void
     }
 }
 
+function migrateJavascript(string $source, string $site, array &$report): void
+{
+    $legacy = file_get_contents($source.'/js/nav.js');
+    $additions = file_get_contents(__DIR__.'/hbbk-nav-additions.js');
+    if ($legacy === false || $additions === false) {
+        throw new RuntimeException('Could not read legacy or additional JavaScript.');
+    }
+
+    $newline = str_contains($legacy, "\r\n") ? "\r\n" : "\n";
+    $additions = str_replace(["\r\n", "\r"], "\n", $additions);
+    $additions = str_replace("\n", $newline, $additions);
+    $content = $legacy.$newline.$newline.$additions;
+    $target = $site.'/public/js/nav.js';
+    if (! is_dir(dirname($target))) {
+        mkdir(dirname($target), 0777, true);
+    }
+    if (file_put_contents($target, $content) === false) {
+        throw new RuntimeException("Could not write $target");
+    }
+
+    $report['assets']['js'] = [
+        'files' => 1,
+        'bytes' => strlen($content),
+        'skipped_os_files' => 0,
+        'legacy_bytes' => strlen($legacy),
+        'sha256_legacy' => hash('sha256', $legacy),
+        'sha256_target' => hash('sha256', $content),
+    ];
+}
+
 function copyTree(string $from, string $to, string $name, array &$report): void
 {
     $count = 0;
@@ -772,6 +845,7 @@ try {
         copyTree($source.'/'.$from, $site.'/public/'.$to, $from, $report);
     }
     copyTree($source.'/cal', $site.'/public/assets/cal', 'cal', $report);
+    migrateJavascript($source, $site, $report);
 
     foreach (['favicon.ico', 'icon.svg', 'apple-touch-icon.png', 'android-chrome-192x192.png', 'android-chrome-512x512.png', 'manifest.webmanifest'] as $file) {
         copy($source.'/'.$file, $site.'/public/'.$file);

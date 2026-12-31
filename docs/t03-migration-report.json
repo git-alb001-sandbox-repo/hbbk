@@ -44,7 +44,7 @@
         "events-buchen": {
             "title": "hbbk - Events buchen",
             "template": "events-buchen.md",
-            "bytes": 24261
+            "bytes": 24325
         },
         "extremismus": {
             "title": "hbbk - Religiöser Extremismus",
@@ -926,6 +926,14 @@
             "bytes": 68511,
             "skipped_os_files": 0
         },
+        "js": {
+            "files": 1,
+            "bytes": 9665,
+            "skipped_os_files": 0,
+            "legacy_bytes": 4974,
+            "sha256_legacy": "16fa62e34cd0da5af469e28cca7de67e085ce4a04492ab0974762ac75bd31fa3",
+            "sha256_target": "dbb67596ac571eae7337479238dfe163657f11a5f7df41b9fa7ebfb3203ae4dd"
+        },
         "favicon.ico": {
             "files": 1,
             "bytes": 8254,
@@ -960,6 +968,7 @@
         "css_sha256_target": "b2ec6bc3672758fed6c51f4a2866d73124691b6e1cda8ad1ce74b6d0b2490091"
     },
     "url_fixes": {
+        "https://hbbk-bodensee.org/events#criminal -> /event/criminal-2": 1,
         "img/STERBEN-1q -> img/STERBEN-1q.png": 1,
         "img/logo-kritisches-denken.webp -> img/logos/logo-kritisches-denken.webp": 4,
         "img/tours/202605_SkepKon/SK3-UB-0-thumb.JPG -> img/tours/202605_SkepKon/SK3-UB-0-thumb.jpeg": 1,
@@ -975,7 +984,8 @@
         "img/tours/202606_Ebenalp/PXL_20260613_125324974-thumb.JPG -> img/tours/202606_Ebenalp/PXL_20260613_125324974-thumb.jpg": 1,
         "img/tours/202606_Ebenalp/PXL_20260613_125324974.JPG -> img/tours/202606_Ebenalp/PXL_20260613_125324974.jpg": 1,
         "img/tours/202606_Ebenalp/PXL_20260613_125759885-thumb.JPG -> img/tours/202606_Ebenalp/PXL_20260613_125759885-thumb.jpg": 1,
-        "img/tours/202606_Ebenalp/PXL_20260613_125759885.JPG -> img/tours/202606_Ebenalp/PXL_20260613_125759885.jpg": 1
+        "img/tours/202606_Ebenalp/PXL_20260613_125759885.JPG -> img/tours/202606_Ebenalp/PXL_20260613_125759885.jpg": 1,
+        "mailto:info@hbbk-bodensee -> mailto:info@hbbk-bodensee.org": 16
     },
     "warnings": [
         "future card 6 (film-2027-03-16): no visible time; technical date value set to 00:00.",

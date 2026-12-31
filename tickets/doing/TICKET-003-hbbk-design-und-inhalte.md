@@ -135,3 +135,30 @@ Tab-Leiste der Events-Seite entfällt; ihre Funktion übernehmen /events,
 - [ ] Bildpfad-Fixes wirken als dokumentierte Konverter-Regeln.
 - [ ] Screenshots aller Seiten (Desktop + mobil), Link-Check,
       Heute-Grenzfall und TICKET-002-Tests grün dokumentiert.
+
+## Bearbeitungsstand CLI
+
+- Technische Migration und Verifikation sind abgeschlossen; Details und
+  Nachweise stehen in `docs/t03-verifikation.md` und
+  `docs/t03-screenshots/README.md`.
+- Finaler Testlauf: 30 Tests / 1.758 Assertions grün, Pint und npm-Build
+  ebenfalls grün. Enthalten sind 27 Pages, 84 Events, die realen
+  Heute-Grenzfälle, Formular-/Mail-Tests, Link- und Browser-Checks sowie
+  54 Desktop-/Mobil-Screenshot-Vergleiche. Die Testausgabe liegt in
+  `docs/t03-phpunit.txt`.
+- Review-Fixes: `nav.js` ist jetzt reproduzierbar aus Altsite plus
+  versionierter Ergänzung ableitbar; der Event-Querverweis nutzt eindeutig
+  `/event/criminal-2`. Alle 16 Buchungsempfänger wurden nach Andreas’
+  Freigabe zentral auf `info@hbbk-bodensee.org` korrigiert.
+- Andreas hat die technische Mitternachtsregel für das Event mit offener
+  Uhrzeit ausdrücklich bestätigt; ein eigener Grenzfalltest sichert sie.
+  Zwei Legacy-Slugs mit abweichendem Datumstext bleiben aus
+  Kompatibilitätsgründen erhalten und sind ebenfalls getestet.
+- `alt-site/` bleibt nachweislich unverändert; `.env` und neue Secrets
+  wurden nicht committed. Drei Legacy-Warnungen sind dokumentiert. Den
+  vorhandenen Legacy-Turnstile-Secret muss Andreas in Cloudflare rotieren;
+  Referenz und Git-Historie bleiben nach seiner Entscheidung unverändert.
+- Die unabhängige Review-Nachprüfung ist abgeschlossen: keine
+  codebezogenen Blocker mehr. Offen bleiben die externe Secret-Rotation,
+  die produktive Mailprüfung und Andreas’ fachliche Abnahme. Status und
+  Acceptance-Häkchen bleiben bis zu dieser Abnahme bewusst offen.

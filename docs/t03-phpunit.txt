@@ -1,0 +1,44 @@
+> @php artisan config:clear --ansi
+
+   INFO  Configuration cache cleared successfully.
+
+> @php artisan test
+
+   PASS  Tests\Feature\EventsTest
+  ✓ main page shows only current and future events in ascending order    0.53s
+  ✓ archive shows only past events in descending order                   0.34s
+  ✓ today boundary assigns each event to exactly one listing             0.37s
+  ✓ month groups use german names and date order                         0.37s
+  ✓ static pages and navigation are separate from event entries          0.44s
+  ✓ future and past event detail routes are public                       0.25s
+  ✓ draft event is neither listed nor routed                             0.48s
+  ✓ time dependent listings use berlin time without static cache         0.21s
+  ✓ ics blueprint validates calendar mime types                          0.19s
+  ✓ ics asset is linked on listing and detail pages                      0.29s
+
+   PASS  Tests\Feature\FormsTest
+  ✓ contact endpoint rejects non post requests                           0.05s
+  ✓ contact validation and turnstile failures do not send mail           0.04s
+  ✓ contact form verifies turnstile and sends the expected mail          0.03s
+  ✓ membership validation redisplays errors and old input                0.12s
+  ✓ membership turnstile failure is visible and sends no mail            0.13s
+  ✓ membership form sends all data                                       0.03s
+  ✓ membership success replaces the form                                 0.12s
+  ✓ legacy membership get redirects to the clean url                     0.02s
+
+   PASS  Tests\Feature\MigrationTest
+  ✓ all 27 pages are present and routable with legacy titles             0.54s
+  ✓ legacy php page urls redirect to the clean urls                      0.05s
+  ✓ exactly 84 events are migrated and all detail routes work            0.88s
+  ✓ future and archive listings contain the real source cards            0.29s
+  ✓ real event moves to archive immediately after its start time         0.60s
+  ✓ unknown event time uses the approved midnight boundary               0.44s
+  ✓ homepage event anchors and tour image fixes resolve                  0.20s
+  ✓ legacy event cross link uses an unambiguous detail route             0.13s
+  ✓ legacy event slugs remain compatible when their anchor date differs  0.13s
+  ✓ javascript is reproducible and keeps required functions              0.02s
+  ✓ booking page has 16 mailto links and no event cards                  0.12s
+  ✓ all migrated assets are byte identical to the reference              1.38s
+
+  Tests:    30 passed (1758 assertions)
+  Duration: 8.93s

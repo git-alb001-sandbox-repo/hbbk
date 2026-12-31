@@ -144,6 +144,36 @@ class MigrationTest extends TestCase
         }
     }
 
+    public function test_unknown_event_time_uses_the_approved_midnight_boundary(): void
+    {
+        $entry = Entry::query()
+            ->where('collection', 'events')
+            ->where('slug', 'film-2027-03-16')
+            ->first();
+        $this->assertNotNull($entry);
+        $this->assertSame(
+            '2027-03-16 00:00:00',
+            $entry->date()->copy()->setTimezone('Europe/Berlin')->format('Y-m-d H:i:s')
+        );
+
+        $anchor = 'id="film-2027-03-16"';
+        foreach ([
+            '2027-03-16 00:00:00' => [true, false],
+            '2027-03-16 00:00:01' => [false, true],
+        ] as $now => [$inFuture, $inArchive]) {
+            Carbon::setTestNow(Carbon::parse($now, 'Europe/Berlin'));
+
+            $future = $this->get('/events')->assertOk();
+            $archive = $this->get('/events-archiv')->assertOk();
+            $inFuture
+                ? $future->assertSee($anchor, false)
+                : $future->assertDontSee($anchor, false);
+            $inArchive
+                ? $archive->assertSee($anchor, false)
+                : $archive->assertDontSee($anchor, false);
+        }
+    }
+
     public function test_homepage_event_anchors_and_tour_image_fixes_resolve(): void
     {
         $this->get('/')->assertOk();
@@ -161,6 +191,57 @@ class MigrationTest extends TestCase
             ->assertDontSee('SK3-UB-0-thumb.JPG', false);
     }
 
+    public function test_legacy_event_cross_link_uses_an_unambiguous_detail_route(): void
+    {
+        $this->get('/event/vortrag-2026-10-06')
+            ->assertOk()
+            ->assertSee('href="/event/criminal-2"', false)
+            ->assertDontSee('https://hbbk-bodensee.org/events#criminal', false);
+
+        $this->get('/event/criminal-2')
+            ->assertOk()
+            ->assertSee('11.11.2025')
+            ->assertSee('Kriminalität: Es wird immer schlimmer, oder?');
+    }
+
+    public function test_legacy_event_slugs_remain_compatible_when_their_anchor_date_differs(): void
+    {
+        foreach ([
+            'heidenspass-2026-04-09' => '2026-04-03 22:00:00',
+            'bilderbuchkino-2026-05-03' => '2026-03-05 16:00:00',
+        ] as $slug => $date) {
+            $entry = Entry::query()
+                ->where('collection', 'events')
+                ->where('slug', $slug)
+                ->first();
+            $this->assertNotNull($entry);
+            $this->assertSame(
+                $date,
+                $entry->date()->copy()->setTimezone('Europe/Berlin')->format('Y-m-d H:i:s')
+            );
+            $this->get('/event/'.$slug)
+                ->assertOk()
+                ->assertSee('id="'.$slug.'"', false);
+        }
+    }
+
+    public function test_javascript_is_reproducible_and_keeps_required_functions(): void
+    {
+        $legacy = file_get_contents($this->project.'/alt-site/js/nav.js');
+        $additions = file_get_contents($this->project.'/statamic-site/scripts/hbbk-nav-additions.js');
+        $target = file_get_contents($this->project.'/statamic-site/public/js/nav.js');
+        $newline = str_contains($legacy, "\r\n") ? "\r\n" : "\n";
+        $additions = str_replace(["\r\n", "\r"], "\n", $additions);
+        $additions = str_replace("\n", $newline, $additions);
+
+        $this->assertSame($legacy.$newline.$newline.$additions, $target);
+        $this->assertStringContainsString('function sendMail(', $target);
+        $this->assertStringContainsString("querySelectorAll('.event-card')", $target);
+        $this->assertStringContainsString('Erfolgs-/Fehler-Toasts', $target);
+        $this->assertStringNotContainsString('data-tab', $target);
+        $this->assertSame(1, $this->report['assets']['js']['files']);
+    }
+
     public function test_booking_page_has_16_mailto_links_and_no_event_cards(): void
     {
         $response = $this->get('/events-buchen')->assertOk();
@@ -172,6 +253,8 @@ class MigrationTest extends TestCase
         $xp = new DOMXPath($doc);
 
         $this->assertSame(16, $xp->query('//a[starts-with(@href, "mailto:")]')->length);
+        $this->assertSame(16, $xp->query('//a[starts-with(@href, "mailto:info@hbbk-bodensee.org?")]')->length);
+        $this->assertSame(0, $xp->query('//a[starts-with(@href, "mailto:info@hbbk-bodensee?")]')->length);
         $this->assertSame(0, $xp->query('//*[contains(concat(" ", normalize-space(@class), " "), " event-card ")]')->length);
         $response->assertSee('Bilderbuchkino')->assertSee('Vorträge');
     }

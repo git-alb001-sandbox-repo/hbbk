@@ -232,8 +232,9 @@ foreach ($external as $reference) {
             && (! str_contains($mailto, 'subject=') || ! str_contains($mailto, 'body='))) {
             $report['errors'][] = 'Incomplete booking mailto referenced from '.$reference['source'];
         }
-        if (str_starts_with($mailto, 'mailto:info@hbbk-bodensee?')) {
-            $report['warnings'][] = 'Legacy booking recipient without domain retained at '.$reference['source'];
+        if (str_contains($reference['source'], '/events-buchen')
+            && ! str_starts_with($mailto, 'mailto:info@hbbk-bodensee.org?')) {
+            $report['errors'][] = 'Unexpected booking recipient referenced from '.$reference['source'];
         }
     }
 }
